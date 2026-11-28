@@ -3,14 +3,14 @@
 **交付物已在公開 GitHub 倉庫（匿名可取回，commit 已標明）**，倉庫 README 內嵌 12 個組件畫板的渲染圖與 166 項變量清單，可不依賴 Figma 帳號直接核對每個畫板內容：
 
 https://github.com/irene1997124-maker/S3-BRAND-002-figma-skin
-commit：`3bd69c49d963b5e4a576961f78e9c2ac5339058d`
+commit：`bd7fd3538f0d32d2a8628a618d14bfb692424222`
 
 以下係該 Figma 檔案嘅完整內容說明與核對方法。
 
 一、交付物位置
 
 **公開 GitHub 倉庫（可匿名取回，全部交付物都在此）**：https://github.com/irene1997124-maker/S3-BRAND-002-figma-skin
-　commit：`3bd69c49d963b5e4a576961f78e9c2ac5339058d`
+　commit：`bd7fd3538f0d32d2a8628a618d14bfb692424222`
 Figma 組件頁（含全部狀態）：https://www.figma.com/design/xHCD10JyxGpTOh21g1U0CC/x（檔案 key `xHCD10JyxGpTOh21g1U0CC`，共享權限為任何有連結者可檢視）
 
 GitHub 倉庫內容（26 個檔案，對應下述交付物）：
