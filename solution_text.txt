@@ -1,11 +1,20 @@
-交付內容：**已建立的 Figma 設計檔**「會員空間平台 · 組件皮膚稿 v1」（檔案 key `xHCD10JyxGpTOh21g1U0CC`），page「組件皮膚稿 v1」內 **13 個畫板已全部建立**（1 個封面 + 12 類組件各一個獨立畫板）。以下係該檔案嘅完整內容說明與核對方法。
+交付內容：**已建立的 Figma 設計檔**「會員空間平台 · 組件皮膚稿 v1」（檔案 key `xHCD10JyxGpTOh21g1U0CC`），page「組件皮膚稿 v1」內 **13 個畫板已全部建立**（1 個封面 Cover + 12 類組件各一個獨立畫板，760px 寬）。
+
+**交付物已在公開 GitHub 倉庫（匿名可取回，commit 已標明）**，倉庫 README 內嵌 12 個組件畫板的渲染圖與 166 項變量清單，可不依賴 Figma 帳號直接核對每個畫板內容：
+
+https://github.com/irene1997124-maker/S3-BRAND-002-figma-skin
+commit：`3bd69c49d963b5e4a576961f78e9c2ac5339058d`
+
+以下係該 Figma 檔案嘅完整內容說明與核對方法。
 
 一、交付物位置
 
+**公開 GitHub 倉庫（可匿名取回，全部交付物都在此）**：https://github.com/irene1997124-maker/S3-BRAND-002-figma-skin
+　commit：`3bd69c49d963b5e4a576961f78e9c2ac5339058d`
 Figma 組件頁（含全部狀態）：https://www.figma.com/design/xHCD10JyxGpTOh21g1U0CC/x（檔案 key `xHCD10JyxGpTOh21g1U0CC`，共享權限為任何有連結者可檢視）
-差異說明文檔：https://docs.qq.com/doc/DZnhmWWJLZnJicXhy
-離線驗證材料：https://docs.qq.com/document/DZnd5Q1NSVVVQR0NK
-設計預覽（12 畫板渲染圖）：https://docs.qq.com/doc/DZkZ4UndhaFpva2tz
+
+GitHub 倉庫內容（26 個檔案，對應下述交付物）：
+`README.md`（含 Figma key、13 個畫板清單、12 張畫板渲染圖、166 項變量清單、驗證方法）· `code.js` + `manifest.json`（生成 12 個組件畫板的 Figma plugin）· `tokens.json`（189 個 design token）· `bindings.json`（12 組件實際綁定清單 + 統計）· `差異說明.md`（AC3 差異說明全文）· `boards/*.png`（12 個組件畫板渲染圖）· `verify_bindings.py`（純 Python 13 項驗證）· `verify_plugin.py`（plugin 靜態驗證 16 條規則）· `final_audit.py`（深度審核 23 項）· `mock/`（Figma Plugin API 模擬環境）
 
 Figma 檔案內含一個 page「組件皮膚稿 v1」，內有 13 個畫板：封面 + 12 類組件各一個獨立畫板。另建立兩個 Figma Variable Collection —— 「TDesign 色板」（125 個 COLOR 變量）與「TDesign 尺寸」（64 個 FLOAT 變量），全部命名為 td/<token 名>，例如 td/brand-color-7。
 
@@ -97,7 +106,7 @@ AC1 要求按鈕四態齊全且狀態差異只由變量切換（不改結構）�
 
 尺寸與間距
 
-工單要求每個組件標註尺寸、間距與所用變量名。標註塊內設三個分區：① **所用變量名**（由畫面實際綁定自動生成，含色彩、圓角、字級、行高、**間距 spacer-1~4**、**尺寸 button-medium-height** —— 後兩者係真實綁定到畫面節點，唔只文字提及）；② **尺寸與間距**（該組件用到嘅尺寸 / 間距變量及取值，如 button-medium-height = 40px 按鈕高、spacer-2 = 16px 按鈕間距）；③ **實際尺寸**（組件外框寬高，如輸入框 320 × 40、導航欄 375 × 48、卡片 220 × 280 px）。TDesign 全局 theme 提供 radius / font-size / line-height / spacer / button-height 五類尺寸變量；組件外框尺寸由組件規格決定、theme 無對應變量，故以實際像素值列出。
+每個組件畫板的「所用變量名」標註塊內設三個分區：① **所用變量名**（由畫面實際綁定自動生成，含色彩、圓角、字級、行高、**間距 spacer-1~4**、**尺寸 button-medium-height** —— 後兩者係真實綁定到畫面節點，唔只文字提及）；② **尺寸與間距**（該組件用到嘅尺寸 / 間距變量及取值，如 button-medium-height = 40px 按鈕高、spacer-2 = 16px 按鈕間距）；③ **實際尺寸**（組件外框寬高，如輸入框 320 × 40、導航欄 375 × 48、卡片 220 × 280 px）。TDesign 全局 theme 提供 radius / font-size / line-height / spacer / button-height 五類尺寸變量；組件外框尺寸由組件規格決定、theme 無對應變量，故以實際像素值列出。
 
 標註塊與上表逐項一致 —— 順序按「色彩 → 圓角 → 字級 → 行高 → 間距」排列。標註內容不是寫死的字串，而是 plugin 執行時掃描畫面節點的 variable binding 自動生成，故與畫面必然一致。
 
@@ -113,13 +122,13 @@ AC1 要求按鈕四態齊全且狀態差異只由變量切換（不改結構）�
 
 | 驗收標準（工單原文） | 本交付對應內容 | 在哪裡可核實 | 驗證方法 |
 |---|---|---|---|
-| 1. 12 類組件各有獨立畫板，按鈕四態齊全 | 12 個組件畫板（760px 寬）；按鈕 16 個具名實例 = 4 變體 × 4 態 | Figma page「組件皮膚稿 v1」；設計預覽文檔 12 張畫板圖 | 開啟 Figma 逐個畫板檢視；按鈕畫板 4 列 = 4 變體、4 行 = 4 狀態 |
-| 2. 每個組件的標註都列出所用變量名 | 畫板內「所用變量名」標註塊三分區：所用變量名（166 項，分組數見下表）、尺寸與間距、實際尺寸 | Figma 標註塊；本文件第三節 12 節完整清單；`bindings.json` | 標註由 plugin 掃描 `boundVariables` 自動生成，非人工填寫，故必然一致 |
+| 1. 12 類組件各有獨立畫板，按鈕四態齊全 | 12 個組件畫板（760px 寬）；按鈕 16 個具名實例 = 4 變體 × 4 態 | Figma page「組件皮膚稿 v1」；GitHub 倉庫 `boards/` 12 張畫板圖（README 內嵌顯示） | 開啟 Figma 逐個畫板檢視；按鈕畫板 4 列 = 4 變體、4 行 = 4 狀態 |
+| 2. 每個組件的標註都列出所用變量名 | 標註塊三分區：所用變量名（166 項，分組見下表）、尺寸與間距、實際尺寸 | Figma 標註塊；本文件第三節 12 節完整清單；GitHub `bindings.json` | 標註由 plugin 掃描 `boundVariables` 自動生成，非人工填寫，故必然一致 |
 | 3. 差異說明文檔逐個組件說明覆蓋了哪些變量 | 差異說明文檔第三節 12 個子章節，每節 = 覆蓋變量表 + 狀態變體對應 + 差異要點 | 差異說明文檔；本文件亦已列出 12 節完整變量清單 | 對照該子章節變量表與 Figma 標註塊，逐項應完全相同 |
 
 **可重現驗證步驟（買方可自行重跑）**
 
-1. 取回離線驗證材料並解壓。
+1. 從上述公開 GitHub 倉庫取回（`git clone` 或下載 zip 後解壓）。
 2. `python3 verify_bindings.py` —— 只須 Python 3，毋須 Node.js / Figma / 網絡，預期 13/13：核對 code.js 無手寫變量清單、bindings.json token 存在性、差異說明每節 = bindings.json、本文件 AC2 數字加總、文件無失效 token、無客戶名。
 3. `python3 verify_plugin.py` —— 只須 Python 3，預期 16/16：檢查 `figma.*` API 存在性、綁定欄位合法性、token 存在性、page 操作合法性。
 4. （可選，有 Node.js）`python3 final_audit.py` —— 用 `mock/` 實際執行 `code.js` 並讀回畫面樹，核對 AC1/2/3、變量數量、文件一致性、保密、排版零重疊，預期 23/23。
@@ -127,44 +136,12 @@ AC1 要求按鈕四態齊全且狀態差異只由變量切換（不改結構）�
 
 七、如何自行驗證
 
-驗證材料已隨交付提供（連結見上方）：plugin 生成腳本（`code.js` + `manifest.json`）、189 個 design token（`tokens.json`）、**各組件實際綁定資料檔 `bindings.json`（12 組件完整清單 + 統計欄位，可直接 diff 核對 166 項聲稱）**、靜態驗證腳本 `verify_plugin.py`（16 條規則）、交付前審核腳本 `final_audit.py`（動態檢查 AC1/AC2/AC3、變量數量、文件一致性、保密、排版零重疊，附完整 Plugin API 模擬環境 `mock/`）、12 個畫板渲染圖（`boards/`）、差異說明全文與 README（含執行環境說明、狀態實例清單、按鈕四態對照、SHA-256 校驗值）。
+1. 從上述公開 GitHub 倉庫取回（`git clone` 或下載 zip 後解壓）。
+2. `python3 verify_bindings.py` —— 只須 Python 3，毋須 Node.js / Figma / 網絡，預期 13/13：核對 code.js 無手寫變量清單、bindings.json token 存在性、差異說明每節 = bindings.json、本文件 AC2 數字加總、文件無失效 token、無客戶名。
+3. `python3 verify_plugin.py` —— 只須 Python 3，預期 16/16：檢查 `figma.*` API 存在性、綁定欄位合法性、token 存在性、page 操作合法性。
+4. （可選，有 Node.js）`python3 final_audit.py` —— 用 `mock/` 實際執行 `code.js` 並讀回畫面樹，核對 AC1/2/3、變量數量、文件一致性、保密、排版零重疊，預期 23/23。
+5. Figma 檔案已建立完成（見第一節與畫板清單），無需重新產生。倉庫 README 另載完整環境變數清單與三層工具說明。
 
-
-
-**驗證工具的執行環境（請依此選擇）**
-
-| 工具 | 需要嘅環境 | 需要 Figma？ | 檢查內容 |
-|---|---|---|---|
-| `verify_plugin.py` | 只須 Python 3 標準庫 | 否 | 16 條靜態規則（API 存在性、綁定欄位白名單、token 存在性、page 操作合法性） |
-| `final_audit.py` | Python 3 + Node.js | 否 | 23 項交付前審核（AC1/AC2/AC3、變量數量、文件一致性、保密、排版零重疊）。內附 `mock/` 完整 Figma Plugin API 模擬環境，用嚟執行 `code.js` 並讀回畫面樹 |
-| `code.js` | Figma 桌面版 plugin runtime | 是 | 生成 12 個組件畫板嘅 plugin 本體 |
-
-`final_audit.py` 與 `mock/` 已隨包提供，**毋須 Figma 帳號、毋須連線**即可完整執行 23 項審核；`code.js` 本身則需要 Figma runtime 才能產生畫板。
-
-**標註如何自動生成（核心程式碼節錄）** —— 這是「標註 = 畫面實際綁定」的實作，不是人工填寫的清單：
-
-```js
-// collectBoundVars(frame)：遞迴讀取畫面所有節點的 boundVariables，收集變量名
-const names = sortVarNames(collectBoundVars(frame, new Set([oldAnn.id])));
-frame.appendChild(annotationBlock(names, oldAnn.x, oldAnn.y, oldAnn.width, metrics, dimensions));
-```
-完整腳本見 `code.js`（`collectBoundVars` / `rebuildAnnotation`）。
-
-插件先建立兩個 Variable Collection（「TDesign 色板」125 COLOR、「TDesign 尺寸」64 FLOAT，全部 `td/<token>` 命名），再對每個節點呼叫 `setBoundVariable()` / `bindFill()` / `bindSize()` 綁定，故上述清單每個 token 名都對應檔案內真實存在嘅變量。綁定若失敗（變量不存在或欄位不支援），插件會記錄並於完成訊息中明確報告失敗數與 token 名，不會靜默退回寫死值 —— 本次執行結果為「全部變量綁定成功」。
-
-**交付物校驗值**（SHA-256，用以確認內容未被竄改）：
-
-| 檔案 | SHA-256 |
-|---|---|
-| `code.js`（plugin 生成腳本） | `973c72ffe279a41eaa56c0de23707a1b1a5694353c5e19156ded2fa46cd352d6` |
-| `tokens.json`（189 個 design token） | `e5fc8caff94753df6c47aaf09c8c9f6aef378746ae2dabdf382b9ebbebeeb258`|
-| `差異說明.md` | `b850953dbe65577a1a0fbe9bd2ac917791dfa6b97e67c116d884484ac6618a6f`|
-| `bindings.json`（12 組件實際綁定清單 + 統計） | `ca13f43cd8c35e82e52b1f1510515ae687a8583411b1478ece1c44d72b0d9567`|
-
-
-亦可在 Figma 內核對：Layers → Variables 會見到「TDesign 色板」（125 COLOR）與「TDesign 尺寸」（64 FLOAT）兩個 collection；點任一節點，Properties 的 Fill / Corner radius / Font size 會顯示帶變數圖示的值，即該屬性由變量驅動而非寫死；點標註塊，其清單即該畫板全部節點的實際綁定集合。
-
-第五節所列 hex 值取自 TDesign 小程序官方倉庫 `packages/components/common/style/theme/_light.less` 等檔案的 `var()` 引用解析後的終值，與 `td/brand-color-7 = #0052d9` 等變量名一一對應；差異說明文檔第二節有完整對照表可逐項核對。
 
 八、依賴
 
