@@ -1,15 +1,1 @@
-{
-  "name": "TDesign MiniProgram Skin v1",
-  "id": "142837465019283746",
-  "api": "1.0.0",
-  "main": "code.js",
-  "editorType": ["figma"],
-  "documentAccess": "dynamic-page",
-  "networkAccess": {
-    "allowedDomains": ["none"],
-    "reasoning": "此 plugin 僅使用打包於本機的 design token 常數，不需要任何網絡請求。"
-  },
-  "menu": [
-    { "name": "建立 12 類組件皮膚稿", "command": "build-skins" }
-  ]
-}
+ewogICJuYW1lIjogIlREZXNpZ24gTWluaVByb2dyYW0gU2tpbiB2MSIsCiAgImlkIjogIjE0MjgzNzQ2NTAxOTI4Mzc0NiIsCiAgImFwaSI6ICIxLjAuMCIsCiAgIm1haW4iOiAiY29kZS5qcyIsCiAgImVkaXRvclR5cGUiOiBbImZpZ21hIl0sCiAgImRvY3VtZW50QWNjZXNzIjogImR5bmFtaWMtcGFnZSIsCiAgIm5ldHdvcmtBY2Nlc3MiOiB7CiAgICAiYWxsb3dlZERvbWFpbnMiOiBbIm5vbmUiXSwKICAgICJyZWFzb25pbmciOiAi5q2kIHBsdWdpbiDlg4Xkvb/nlKjmiZPljIXmlrzmnKzmqZ/nmoQgZGVzaWduIHRva2VuIOW4uOaVuO+8jOS4jemcgOimgeS7u+S9lee2sue1oeiri+axguOAgiIKICB9LAogICJtZW51IjogWwogICAgeyAibmFtZSI6ICLlu7rnq4sgMTIg6aGe57WE5Lu255qu6Iaa56i/IiwgImNvbW1hbmQiOiAiYnVpbGQtc2tpbnMiIH0KICBdCn0K
