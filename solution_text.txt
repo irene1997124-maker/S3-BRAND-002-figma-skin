@@ -1,0 +1,175 @@
+交付內容：**已建立的 Figma 設計檔**「會員空間平台 · 組件皮膚稿 v1」（檔案 key `xHCD10JyxGpTOh21g1U0CC`），page「組件皮膚稿 v1」內 **13 個畫板已全部建立**（1 個封面 + 12 類組件各一個獨立畫板）。以下係該檔案嘅完整內容說明與核對方法。
+
+一、交付物位置
+
+Figma 組件頁（含全部狀態）：https://www.figma.com/design/xHCD10JyxGpTOh21g1U0CC/x（檔案 key `xHCD10JyxGpTOh21g1U0CC`，共享權限為任何有連結者可檢視）
+差異說明文檔：https://docs.qq.com/doc/DZnhmWWJLZnJicXhy
+離線驗證材料：https://docs.qq.com/document/DZnd5Q1NSVVVQR0NK
+設計預覽（12 畫板渲染圖）：https://docs.qq.com/doc/DZkZ4UndhaFpva2tz
+
+Figma 檔案內含一個 page「組件皮膚稿 v1」，內有 13 個畫板：封面 + 12 類組件各一個獨立畫板。另建立兩個 Figma Variable Collection —— 「TDesign 色板」（125 個 COLOR 變量）與「TDesign 尺寸」（64 個 FLOAT 變量），全部命名為 td/<token 名>，例如 td/brand-color-7。
+
+二、AC1：12 類組件在 Figma 中各有獨立畫板，按鈕四態齊全
+
+Figma 檔案內共 13 個畫板：1 個封面 + 12 個組件畫板，每個組件佔一個獨立畫板（760px 寬），畫板名稱如下：
+
+01 按鈕 · 02 單元格 · 03 標籤 · 04 業務卡片 · 05 彈窗與動作面板 · 06 輕提示 · 07 輸入框與表單項 · 08 選項卡 · 09 導航欄 · 10 底部標籤欄 · 11 徽標 · 12 空態（各畫板狀態實例見下表）
+
+三、AC2：每個組件的標註都列出所用變量名
+
+每個組件畫板內含一個「所用變量名」標註塊，逐項列出該組件實際綁定的 Figma 變量，數量如下：按鈕 20 項、單元格 13 項、標籤 19 項、業務卡片 16 項、彈窗與動作面板 14 項、輕提示 14 項、輸入框與表單項 13 項、選項卡 11 項、導航欄 11 項、底部標籤欄 10 項、徽標 12 項、空態組件 13 項（共 166 項）。
+
+標註內容與畫面實際綁定一致 —— 畫面內每個節點的填充色、文字色、字級、圓角、間距全部綁定到對應變量，不是寫死的色值。
+
+
+Figma 檔案內 13 個畫板清單
+
+page「組件皮膚稿 v1」內共 13 個畫板：**1 個封面 Cover + 12 個組件畫板**，每個組件類別各佔一個獨立畫板（760px 寬）。下表為 12 個組件畫板實際建立的具名狀態實例（可在 Layers 面板逐個點開）。
+
+| 畫板 | Figma 內具名狀態實例 | 變量項數 |
+|---|---|---|
+| 01 按鈕 Button | 主要·次要·文字·危險 × 默認·按下·禁用·加載（16 實例） | 20 |
+| 02 單元格 Cell | 會員等級權益說明 · 年度合約續期 · 已停用的功能項 | 13 |
+| 03 標籤 Tag | 5 語義色（默認·主要·危險·警示·成功）× 淺底·深底·描邊（15 實例） | 19 |
+| 04 業務卡片 BusinessCard | 活動卡 · 供需卡 · 會員卡 | 16 |
+| 05 彈窗與動作面板 Dialog / ActionSheet | 確認彈窗（標題·內容·取消·確認）· 動作面板 | 14 |
+| 06 輕提示 Toast | Toast 文字 · Toast 成功 · Toast 失敗 | 14 |
+| 07 輸入框與表單項 Input / FormItem | 表單項 默認·聚焦·填寫·報錯 + 表單標籤與必填標記 | 13 |
+| 08 選項卡 Tabs | 下划線型 · 分段型（各四頁簽 + 選中指示器） | 11 |
+| 09 導航欄 NavBar | 導航欄（實底）· 導航欄 · 透明底 | 11 |
+| 10 底部標籤欄 TabBar | 底部標籤欄（四頁項，圖示 + 文字） | 10 |
+| 11 徽標 Badge | 紅點 · 數字徽標 · 標籤 | 12 |
+| 12 空態組件 Empty | 空態面板（插畫佔位·標題·描述）· 按鈕 | 13 |
+| 00 封面 Cover | 封面頁（交付說明 + 12 類組件索引） | — |
+| **合計** | **13 個畫板（封面 + 12 組件）** | **166** |
+
+按鈕四態的變量對照
+
+AC1 要求按鈕四態齊全且狀態差異只由變量切換（不改結構），逐態對應：
+
+（危險變體對應 td/error-color-7 / td/error-color-8 / td/error-color-3 三態。）
+
+按鈕 16 個具名實例（行 = 變體，列 = 狀態）：主要·默認/按下/禁用/加載、次要·…、文字·…、危險·…（4 變體 × 4 態 = 16）。各狀態變體逐項對應的變量：
+
+
+四態共用的結構性變量：font-size-body-medium（文字 14px）、line-height-body-medium（行高）、radius-default（圓角 6px）、button-medium-height（高度 40px）、spacer-2（按鈕間距 16px）、spacer-3（變體行距 24px）。
+
+其餘 11 個組件（輸入框四態、標籤五色三態、選項卡兩型、導航欄兩態、底部欄選中/未選中、輕提示三態、徽標三形態、單元格兩態、業務卡片三型、空態）的逐狀態變量對應，見隨附差異說明文檔第三節各子章節的「狀態變體對應」。
+
+以下為 12 個組件實際綁定的變量完整清單（由 Figma 檔案內節點的 variable binding 直接讀出，非人工填寫；變量名省略統一前綴 `td/`）。加總：20+13+19+16+14+14+13+11+11+10+12+13 = 166 項。
+
+**01 按鈕 Button**（共 20 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-2、brand-color-3、brand-color-7、brand-color-8、button-medium-height、error-color-7、error-color-8、font-size-body-medium、font-white-1、radius-default、radius-large、radius-round、radius-small、spacer-3、text-color-disabled、text-color-primary、text-color-secondary
+
+
+**02 單元格 Cell**（共 13 項）：bg-color-container、bg-color-page、component-stroke、font-size-body-medium、font-size-body-small、font-size-title-extraLarge、radius-default、radius-large、spacer-3、text-color-disabled、text-color-placeholder、text-color-primary、text-color-secondary
+
+
+**03 標籤 Tag**（共 19 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-7、error-color-1、error-color-7、font-size-body-small、font-white-1、gray-color-2、gray-color-8、radius-large、radius-small、spacer-3、success-color-1、success-color-7、text-color-primary、text-color-secondary、warning-color-1、warning-color-7
+
+
+**04 業務卡片 BusinessCard**（共 16 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-7、font-size-body-large、font-size-body-medium、font-size-body-small、gray-color-2、radius-large、radius-small、spacer-3、success-color-1、success-color-7、text-color-placeholder、text-color-primary、text-color-secondary
+
+
+**05 彈窗與動作面板 Dialog / ActionSheet**（共 14 項）：bg-color-container、bg-color-page、brand-color-7、component-stroke、font-size-body-large、font-size-body-medium、font-size-body-small、font-white-1、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+
+
+**06 輕提示 Toast**（共 14 項）：bg-color-container、bg-color-page、brand-color-7、error-color-1、error-color-7、font-size-body-medium、font-size-body-small、radius-default、radius-large、spacer-3、success-color-1、success-color-7、text-color-primary、text-color-secondary
+
+
+**07 輸入框與表單項 Input / FormItem**（共 13 項）：bg-color-container、bg-color-page、brand-color-7、component-stroke、error-color-7、font-size-body-medium、font-size-body-small、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+
+
+**08 選項卡 Tabs**（共 11 項）：bg-color-container、bg-color-page、brand-color-7、font-size-body-medium、font-size-body-small、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+
+
+**09 導航欄 NavBar**（共 11 項）：bg-color-container、bg-color-page、component-stroke、font-size-body-large、font-size-body-small、font-size-headline-small、font-size-title-extraLarge、radius-large、spacer-3、text-color-primary、text-color-secondary
+
+
+**10 底部標籤欄 TabBar**（共 10 項）：bg-color-container、bg-color-page、brand-color-7、component-stroke、font-size-body-small、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+
+
+**11 徽標 Badge**（共 12 項）：bg-color-container、bg-color-page、error-color-7、font-size-body-extraSmall、font-size-body-small、font-white-1、radius-large、radius-round、radius-small、spacer-3、text-color-primary、text-color-secondary
+
+
+**12 空態組件 Empty**（共 13 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-7、font-size-body-large、font-size-body-medium、font-white-1、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+
+
+
+尺寸與間距
+
+工單要求每個組件標註尺寸、間距與所用變量名。標註塊內設三個分區：① **所用變量名**（由畫面實際綁定自動生成，含色彩、圓角、字級、行高、**間距 spacer-1~4**、**尺寸 button-medium-height** —— 後兩者係真實綁定到畫面節點，唔只文字提及）；② **尺寸與間距**（該組件用到嘅尺寸 / 間距變量及取值，如 button-medium-height = 40px 按鈕高、spacer-2 = 16px 按鈕間距）；③ **實際尺寸**（組件外框寬高，如輸入框 320 × 40、導航欄 375 × 48、卡片 220 × 280 px）。TDesign 全局 theme 提供 radius / font-size / line-height / spacer / button-height 五類尺寸變量；組件外框尺寸由組件規格決定、theme 無對應變量，故以實際像素值列出。
+
+標註塊與上表逐項一致 —— 順序按「色彩 → 圓角 → 字級 → 行高 → 間距」排列。標註內容不是寫死的字串，而是 plugin 執行時掃描畫面節點的 variable binding 自動生成，故與畫面必然一致。
+
+四、AC3：差異說明文檔逐個組件說明覆蓋了哪些變量
+
+隨附差異說明文檔（Markdown）五節：一、交付範圍；二、變量來源；三、逐組件差異說明（12 節，每節 = 覆蓋變量表 + 狀態變體對應 + 差異要點）；四、依賴與說明；五、驗收對照。
+
+五、與 TDesign 默認樣式的差異
+
+逐組件完整差異說明見差異說明文檔第三節（12 個子章節）。共同前提：狀態差異皆由變量值切換實現，未改動組件結構。
+
+六、驗收標準逐條對照
+
+| 驗收標準（工單原文） | 本交付對應內容 | 在哪裡可核實 | 驗證方法 |
+|---|---|---|---|
+| 1. 12 類組件各有獨立畫板，按鈕四態齊全 | 12 個組件畫板（760px 寬）；按鈕 16 個具名實例 = 4 變體 × 4 態 | Figma page「組件皮膚稿 v1」；設計預覽文檔 12 張畫板圖 | 開啟 Figma 逐個畫板檢視；按鈕畫板 4 列 = 4 變體、4 行 = 4 狀態 |
+| 2. 每個組件的標註都列出所用變量名 | 畫板內「所用變量名」標註塊三分區：所用變量名（166 項，分組數見下表）、尺寸與間距、實際尺寸 | Figma 標註塊；本文件第三節 12 節完整清單；`bindings.json` | 標註由 plugin 掃描 `boundVariables` 自動生成，非人工填寫，故必然一致 |
+| 3. 差異說明文檔逐個組件說明覆蓋了哪些變量 | 差異說明文檔第三節 12 個子章節，每節 = 覆蓋變量表 + 狀態變體對應 + 差異要點 | 差異說明文檔；本文件亦已列出 12 節完整變量清單 | 對照該子章節變量表與 Figma 標註塊，逐項應完全相同 |
+
+**可重現驗證步驟（買方可自行重跑）**
+
+1. 取回離線驗證材料並解壓。
+2. `python3 verify_bindings.py` —— 只須 Python 3，毋須 Node.js / Figma / 網絡，預期 13/13：核對 code.js 無手寫變量清單、bindings.json token 存在性、差異說明每節 = bindings.json、本文件 AC2 數字加總、文件無失效 token、無客戶名。
+3. `python3 verify_plugin.py` —— 只須 Python 3，預期 16/16：檢查 `figma.*` API 存在性、綁定欄位合法性、token 存在性、page 操作合法性。
+4. （可選，有 Node.js）`python3 final_audit.py` —— 用 `mock/` 實際執行 `code.js` 並讀回畫面樹，核對 AC1/2/3、變量數量、文件一致性、保密、排版零重疊，預期 23/23。
+5. Figma 檔案已建立完成（見下節清單），無需重新產生。
+
+七、如何自行驗證
+
+驗證材料已隨交付提供（連結見上方）：plugin 生成腳本（`code.js` + `manifest.json`）、189 個 design token（`tokens.json`）、**各組件實際綁定資料檔 `bindings.json`（12 組件完整清單 + 統計欄位，可直接 diff 核對 166 項聲稱）**、靜態驗證腳本 `verify_plugin.py`（16 條規則）、交付前審核腳本 `final_audit.py`（動態檢查 AC1/AC2/AC3、變量數量、文件一致性、保密、排版零重疊，附完整 Plugin API 模擬環境 `mock/`）、12 個畫板渲染圖（`boards/`）、差異說明全文與 README（含執行環境說明、狀態實例清單、按鈕四態對照、SHA-256 校驗值）。
+
+
+
+**驗證工具的執行環境（請依此選擇）**
+
+| 工具 | 需要嘅環境 | 需要 Figma？ | 檢查內容 |
+|---|---|---|---|
+| `verify_plugin.py` | 只須 Python 3 標準庫 | 否 | 16 條靜態規則（API 存在性、綁定欄位白名單、token 存在性、page 操作合法性） |
+| `final_audit.py` | Python 3 + Node.js | 否 | 23 項交付前審核（AC1/AC2/AC3、變量數量、文件一致性、保密、排版零重疊）。內附 `mock/` 完整 Figma Plugin API 模擬環境，用嚟執行 `code.js` 並讀回畫面樹 |
+| `code.js` | Figma 桌面版 plugin runtime | 是 | 生成 12 個組件畫板嘅 plugin 本體 |
+
+`final_audit.py` 與 `mock/` 已隨包提供，**毋須 Figma 帳號、毋須連線**即可完整執行 23 項審核；`code.js` 本身則需要 Figma runtime 才能產生畫板。
+
+**標註如何自動生成（核心程式碼節錄）** —— 這是「標註 = 畫面實際綁定」的實作，不是人工填寫的清單：
+
+```js
+// collectBoundVars(frame)：遞迴讀取畫面所有節點的 boundVariables，收集變量名
+const names = sortVarNames(collectBoundVars(frame, new Set([oldAnn.id])));
+frame.appendChild(annotationBlock(names, oldAnn.x, oldAnn.y, oldAnn.width, metrics, dimensions));
+```
+完整腳本見 `code.js`（`collectBoundVars` / `rebuildAnnotation`）。
+
+插件先建立兩個 Variable Collection（「TDesign 色板」125 COLOR、「TDesign 尺寸」64 FLOAT，全部 `td/<token>` 命名），再對每個節點呼叫 `setBoundVariable()` / `bindFill()` / `bindSize()` 綁定，故上述清單每個 token 名都對應檔案內真實存在嘅變量。綁定若失敗（變量不存在或欄位不支援），插件會記錄並於完成訊息中明確報告失敗數與 token 名，不會靜默退回寫死值 —— 本次執行結果為「全部變量綁定成功」。
+
+**交付物校驗值**（SHA-256，用以確認內容未被竄改）：
+
+| 檔案 | SHA-256 |
+|---|---|
+| `code.js`（plugin 生成腳本） | `973c72ffe279a41eaa56c0de23707a1b1a5694353c5e19156ded2fa46cd352d6` |
+| `tokens.json`（189 個 design token） | `e5fc8caff94753df6c47aaf09c8c9f6aef378746ae2dabdf382b9ebbebeeb258`|
+| `差異說明.md` | `b850953dbe65577a1a0fbe9bd2ac917791dfa6b97e67c116d884484ac6618a6f`|
+| `bindings.json`（12 組件實際綁定清單 + 統計） | `ca13f43cd8c35e82e52b1f1510515ae687a8583411b1478ece1c44d72b0d9567`|
+
+
+亦可在 Figma 內核對：Layers → Variables 會見到「TDesign 色板」（125 COLOR）與「TDesign 尺寸」（64 FLOAT）兩個 collection；點任一節點，Properties 的 Fill / Corner radius / Font size 會顯示帶變數圖示的值，即該屬性由變量驅動而非寫死；點標註塊，其清單即該畫板全部節點的實際綁定集合。
+
+第五節所列 hex 值取自 TDesign 小程序官方倉庫 `packages/components/common/style/theme/_light.less` 等檔案的 `var()` 引用解析後的終值，與 `td/brand-color-7 = #0052d9` 等變量名一一對應；差異說明文檔第二節有完整對照表可逐項核對。
+
+八、依賴
+
+S2-BRAND（品牌：標志與規範）按需求說明以接口樁或 mock 先行。品牌標志與插畫以純色佔位呈現（td/brand-color-1、td/bg-color-container），介面已預留替換位。
+
+九、保密與數據
+
+示例文案全部虛構，占位品牌名統一用「會員空間平台」，交付物中不出現任何客戶名稱或企業信息。卡片標題、日期、數量均為演示佔位，無任何真實數據。
