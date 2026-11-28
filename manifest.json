@@ -1,0 +1,15 @@
+{
+  "name": "TDesign MiniProgram Skin v1",
+  "id": "142837465019283746",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["none"],
+    "reasoning": "此 plugin 僅使用打包於本機的 design token 常數，不需要任何網絡請求。"
+  },
+  "menu": [
+    { "name": "建立 12 類組件皮膚稿", "command": "build-skins" }
+  ]
+}
