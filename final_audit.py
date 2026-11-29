@@ -52,7 +52,7 @@ def main():
     print("S3-BRAND-002 交付前最終審核")
     print("=" * 72)
 
-    tokens = load_json(os.path.join(DIR, 'tokens.json'))
+    tokens = load_json(os.path.join(DIR, '03-tokens.json'))
     alltok = set(tokens['colors']) | set(tokens['sizes'])
 
     # ---------- AC1 ----------
@@ -99,7 +99,7 @@ def main():
 
     # ---------- AC3 ----------
     print("\n【AC3】差異說明文檔逐組件說明覆蓋變量")
-    doc = open(os.path.join(DIR, '差異說明.md'), encoding='utf-8').read()
+    doc = open(os.path.join(DIR, '01-difference-spec.md'), encoding='utf-8').read()
     secs = re.split(r'^### ', doc, flags=re.M)[1:]
     check('差異說明有 12 個組件章節', len(secs) == 12, f'實際 {len(secs)}')
     top_sections = re.findall(r'^## ', doc, re.M)
@@ -134,14 +134,27 @@ def main():
         return open(fp, encoding='utf-8').read() if os.path.exists(fp) else None
 
     st = maybe_read('solution_text.md')
-    txt = maybe_read('solution_text.txt')
+    txt = maybe_read('08-solution-text.txt')
     actual_total = sum(len(b.get('markedVars', [])) for b in boards)
     if txt is not None:
-        check('solution_text.txt 寫 64 個 FLOAT', '64 個 FLOAT' in txt)
-        check(f'solution_text.txt 同步最新 AC2 數字（共 {actual_total} 項）', f'共 {actual_total} 項' in txt)
+        # 標書內逐組件變量項數（`**NN 名稱**（N 項）：…`）—— 與畫面實際綁定交叉核對
+        doc_counts = {}
+        for l in txt.split('\n'):
+            mm = re.match(r'^\*\*(\d\d) [^\*]+\*\*（(\d+) 項）', l)
+            if mm:
+                doc_counts[mm.group(1)] = int(mm.group(2))
+        check('solution_text.txt 列出 12 組件的變量項數', len(doc_counts) == 12,
+              '實際 %d' % len(doc_counts))
+        check(f'solution_text.txt 12 組件變量項數加總 = {actual_total}',
+              sum(doc_counts.values()) == actual_total, '實際 %d' % sum(doc_counts.values()))
+        # token 數量聲明：125 COLOR + 64 FLOAT = 189
+        check('solution_text.txt 聲明 189 個 design token（125 COLOR + 64 FLOAT）',
+              ('125 COLOR' in txt or '125 個 COLOR' in txt)
+              and ('64 FLOAT' in txt or '64 個 FLOAT' in txt))
     if st is not None:
-        check('solution_text.md 寫 64 個 FLOAT', '64 個 FLOAT' in st)
-    for p in ['差異說明.md', 'solution_text.md', 'solution_text.txt']:
+        check('solution_text.md 聲明 125 COLOR + 64 FLOAT',
+              ('125 COLOR' in st or '125 個 COLOR' in st) and ('64 FLOAT' in st or '64 個 FLOAT' in st))
+    for p in ['01-difference-spec.md', 'solution_text.md', '08-solution-text.txt']:
         d = maybe_read(p)
         if d is None:
             continue
@@ -154,7 +167,7 @@ def main():
     banned = ['g1s', 'banitore', '便利妥', 'manuela', 'diamant', 'wandola', '搵到啦',
               'fiyaa', '數據寶', 'G1S Service']
     leak = []
-    for p in ['差異說明.md', 'solution_text.txt']:
+    for p in ['01-difference-spec.md', '08-solution-text.txt']:
         fp = os.path.join(DIR, p)
         if not os.path.exists(fp):
             continue
