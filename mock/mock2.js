@@ -1,1 +1,126 @@
-Ly8g5pu05Zq05qC85ZiFIG1vY2vvvJrmqKHmk6wgRmlnbWEg55yf5a+m6ZmQ5Yi2CmNvbnN0IGNhbGxzID0geyBjcmVhdGVGcmFtZTowLCBjcmVhdGVUZXh0OjAsIGNyZWF0ZVJlY3RhbmdsZTowLCBjcmVhdGVWYXJpYWJsZTowLCBzZXRCb3VuZFZhcmlhYmxlOjAsIHNldEJvdW5kVmFyaWFibGVGb3JQYWludDowLCBzZXRWYWx1ZUZvck1vZGU6MCB9OwpsZXQgaWRTZXE9MDsKY2xhc3MgTm9kZSB7CiAgY29uc3RydWN0b3IodHlwZSl7IHRoaXMudHlwZT10eXBlOyB0aGlzLmlkPSgrK2lkU2VxKSsnOicraWRTZXE7IHRoaXMubmFtZT0nJzsgdGhpcy5jaGlsZHJlbj1bXTsgdGhpcy5maWxscz1bXTsgdGhpcy5zdHJva2VzPVtdOwogICAgdGhpcy54PTA7IHRoaXMueT0wOyB0aGlzLndpZHRoPTEwMDsgdGhpcy5oZWlnaHQ9MzA7IHRoaXMuY29ybmVyUmFkaXVzPTA7IHRoaXMub3BhY2l0eT0xOwogICAgdGhpcy5fZm9udFNpemU9MTI7IHRoaXMuX2NoYXJzPScnOyB0aGlzLmZvbnROYW1lPXtmYW1pbHk6J0ludGVyJyxzdHlsZTonUmVndWxhcid9OwogICAgdGhpcy5fdGV4dEF1dG9SZXNpemU9J0hFSUdIVCc7IHRoaXMuY2xpcHNDb250ZW50PWZhbHNlOyB0aGlzLnZpc2libGU9dHJ1ZTsgdGhpcy5zdHJva2VXZWlnaHQ9MDsgdGhpcy5fYj17fTsgdGhpcy5wYXJlbnQ9bnVsbDsgdGhpcy5yZW1vdmVkPWZhbHNlOyB0aGlzLl9yZWNhbGMoKTsgfQogIHNldCBjaGFyYWN0ZXJzKHYpeyB0aGlzLl9jaGFycz12OyB0aGlzLl9yZWNhbGMoKTsgfQogIGdldCB0ZXh0QXV0b1Jlc2l6ZSgpeyByZXR1cm4gdGhpcy5fdGV4dEF1dG9SZXNpemU7IH0KICBzZXQgdGV4dEF1dG9SZXNpemUodil7IHRoaXMuX3RleHRBdXRvUmVzaXplPXY7IHRoaXMuX3JlY2FsYygpOyB9CiAgZ2V0IGNoYXJhY3RlcnMoKXsgcmV0dXJuIHRoaXMuX2NoYXJzfHwnJzsgfQogIGdldCBmb250U2l6ZSgpeyByZXR1cm4gdGhpcy5fZm9udFNpemU7IH0KICBzZXQgZm9udFNpemUodil7IHRoaXMuX2ZvbnRTaXplPXY7IHRoaXMuX3JlY2FsYygpOyB9CiAgcmVzaXplKHcsaCl7IGlmKHR5cGVvZiB3IT09J251bWJlcid8fHR5cGVvZiBoIT09J251bWJlcicpIHRocm93IG5ldyBFcnJvcigncmVzaXplIOWPg+aVuOmdnuazlTogJyt3KycsJytoKTsKICAgIHRoaXMud2lkdGg9dzsgdGhpcy5oZWlnaHQ9aDsgdGhpcy5fcmVjYWxjKCk7IHJldHVybiB0aGlzOyB9CiAgX3JlY2FsYygpewogICAgaWYodGhpcy50eXBlIT09J1RFWFQnKSByZXR1cm47CiAgICBjb25zdCBzPXRoaXMuY2hhcmFjdGVyc3x8Jyc7CiAgICAvLyDkuK3ml6Xpn5PlrZflhYPntIQgZm9udFNpemUg6ZeK77yMQVNDSUkg57SEIDAuNTXDlwogICAgbGV0IHVuaXRzPTA7CiAgICBmb3IoY29uc3QgY2ggb2Ygcyl7IHVuaXRzICs9IC9bXHU0ZTAwLVx1OWZmZlx1MzAwMC1cdTMwM2ZcdWZmMDAtXHVmZmVmXS8udGVzdChjaCkgPyAxIDogMC41NTsgfQogICAgY29uc3QgbmF0dXJhbCA9IHVuaXRzICogKHRoaXMuX2ZvbnRTaXplfHwxMik7CiAgICBpZih0aGlzLnRleHRBdXRvUmVzaXplPT09J05PTkUnKXsKICAgICAgLy8g5Zu65a6a5a+s5bqm77yIY2xpcCAvIGZpeGVkLXdpdGgtTk9ORe+8ie+8muaMieWvrOW6puaPm+ihjOioiOihjOaVuAogICAgICBjb25zdCBwZXJMaW5lID0gTWF0aC5tYXgoMSwgTWF0aC5mbG9vcigodGhpcy53aWR0aHx8bmF0dXJhbCkvKHRoaXMuX2ZvbnRTaXplfHwxMikpKTsKICAgICAgY29uc3QgbGluZXMgPSBNYXRoLm1heCgxLCBNYXRoLmNlaWwodW5pdHMvcGVyTGluZSkpOwogICAgICB0aGlzLmhlaWdodCA9IGxpbmVzICogTWF0aC5jZWlsKCh0aGlzLl9mb250U2l6ZXx8MTIpKjEuNSk7CiAgICB9IGVsc2UgewogICAgICAvLyBIRUlHSFQgLyBXSURUSF9BTkRfSEVJR0hU77ya5a+s5bqm6Ieq54S277yI5ZSU5o+b6KGM77yJ77yM6auY5bqm5LiA6KGMCiAgICAgIHRoaXMud2lkdGggPSBuYXR1cmFsOwogICAgICB0aGlzLmhlaWdodCA9IE1hdGguY2VpbCgodGhpcy5fZm9udFNpemV8fDEyKSoxLjUpOwogICAgfQogIH0KICBhcHBlbmRDaGlsZChjKXsKICAgIGlmKCFjKSB0aHJvdyBuZXcgRXJyb3IoJ2FwcGVuZENoaWxkKG51bGwpJyk7CiAgICAvLyDnnJ/lr6YgRmlnbWHvvJphcHBlbmRDaGlsZCDmnIPoh6rli5XlsIfnr4Dpu57nlLHoiIogcGFyZW50IOenu+mZpAogICAgLy8g77yI5LiA5YCL56+A6bue5Y+q5Y+v5Lul5pyJ5LiA5YCLIHBhcmVudO+8ieOAgm1vY2sg5LmL5YmN5ryP5ZKX5ZGi5q2l77yMCiAgICAvLyDku6TlkIzkuIDnr4Dpu57lkIzmmYLlh7rnj77llrrlhanlgIsgcGFyZW5077yM5Luk5a+p6KiI6KaL5Yiw5YGH6YeN55aK44CCCiAgICBpZiAoYy5wYXJlbnQgJiYgYy5wYXJlbnQuY2hpbGRyZW4pIHsKICAgICAgY29uc3QgaSA9IGMucGFyZW50LmNoaWxkcmVuLmluZGV4T2YoYyk7CiAgICAgIGlmIChpID49IDApIGMucGFyZW50LmNoaWxkcmVuLnNwbGljZShpLCAxKTsKICAgIH0KICAgIHRoaXMuY2hpbGRyZW4ucHVzaChjKTsgYy5wYXJlbnQ9dGhpczsgcmV0dXJuIGM7CiAgfQogIHJlbW92ZSgpewogICAgLy8g5qih5pOsIEZpZ21h77ya5ZSU5YeG56e76Zmk55uu5YmN5ZWf55So5Lit55qEIHBhZ2UKICAgIGlmICh0aGlzLnR5cGU9PT0nUEFHRScgJiYgZ2xvYmFsLmZpZ21hLl9jdXJyZW50UGFnZT09PXRoaXMpIHsKICAgICAgdGhyb3cgbmV3IEVycm9yKCdpbiByZW1vdmU6IFJlbW92aW5nIHRoaXMgbm9kZSBpcyBub3QgYWxsb3dlZCcpOwogICAgfQogICAgdGhpcy5yZW1vdmVkID0gdHJ1ZTsKICAgIGlmICh0aGlzLnBhcmVudCAmJiB0aGlzLnBhcmVudC5jaGlsZHJlbikgewogICAgICBjb25zdCBpID0gdGhpcy5wYXJlbnQuY2hpbGRyZW4uaW5kZXhPZih0aGlzKTsKICAgICAgaWYgKGk+PTApIHRoaXMucGFyZW50LmNoaWxkcmVuLnNwbGljZShpLDEpOwogICAgfQogIH0KICBzZXRCb3VuZFZhcmlhYmxlKGYsdil7IGlmKCF2KSB0aHJvdyBuZXcgRXJyb3IoJ3NldEJvdW5kVmFyaWFibGUg5pS25YiwIG51bGwgdmFyaWFibGU6ICcrZik7CiAgICAvLyDlmrTmoLzvvJrlj6rlh4blrpjmlrkgVmFyaWFibGVCaW5kYWJsZU5vZGVGaWVsZCAvIFZhcmlhYmxlQmluZGFibGVUZXh0RmllbGQg5YWn5ZiF5qyE5L2NCiAgICAvLyDms6jmhI/vvJp0b3BMZWZ0UmFkaXVzIOetiSBwZXItY29ybmVyIOashOS9jeWUlOWtmOWcqOaWvCBGaWdtYSBQbHVnaW4gQVBJ77yIQ29ybmVyTWl4aW4g5Y+q5pyJIGNvcm5lclJhZGl1cyArIGNvcm5lclNtb290aGluZ++8iQogICAgY29uc3QgQUxMT1dFRCA9IG5ldyBTZXQoWydoZWlnaHQnLCd3aWR0aCcsJ2NoYXJhY3RlcnMnLCdpdGVtU3BhY2luZycsJ3BhZGRpbmdMZWZ0JywncGFkZGluZ1JpZ2h0JywncGFkZGluZ1RvcCcsJ3BhZGRpbmdCb3R0b20nLCd2aXNpYmxlJywnY29ybmVyUmFkaXVzJywnbWluV2lkdGgnLCdtYXhXaWR0aCcsJ21pbkhlaWdodCcsJ21heEhlaWdodCcsJ2NvdW50ZXJBeGlzU3BhY2luZycsJ3N0cm9rZVdlaWdodCcsJ3N0cm9rZVRvcFdlaWdodCcsJ3N0cm9rZVJpZ2h0V2VpZ2h0Jywnc3Ryb2tlQm90dG9tV2VpZ2h0Jywnc3Ryb2tlTGVmdFdlaWdodCcsJ29wYWNpdHknLCdncmlkUm93R2FwJywnZ3JpZENvbHVtbkdhcCcsJ2ZvbnRGYW1pbHknLCdmb250U2l6ZScsJ2ZvbnRTdHlsZScsJ2ZvbnRXZWlnaHQnLCdsZXR0ZXJTcGFjaW5nJywnbGluZUhlaWdodCcsJ3BhcmFncmFwaFNwYWNpbmcnLCdwYXJhZ3JhcGhJbmRlbnQnLCdwYXJhZ3JhcGhTcGFjaW5nSW5kZW50J10pOwogICAgaWYoIUFMTE9XRUQuaGFzKGYpKSB0aHJvdyBuZXcgRXJyb3IoJ+S4jeaUr+aPtOeahOe2geWumuashOS9je+8iOWUlOWtmOWcqOaWvCBGaWdtYSBQbHVnaW4gQVBJ77yJOiAnK2YpOwogICAgdGhpcy5fYltmXT17dHlwZTonVkFSSUFCTEVfQUxJQVMnLGlkOnYuaWQsdmFyaWFibGVJZDp2LmlkLG5hbWU6di5uYW1lfTsgY2FsbHMuc2V0Qm91bmRWYXJpYWJsZSsrOyB9CiAgZ2V0IGJvdW5kVmFyaWFibGVzKCl7CiAgICBjb25zdCBvdXQgPSBPYmplY3QuYXNzaWduKHt9LCB0aGlzLl9iKTsKICAgIC8vIOeUsSBmaWxscyAvIHN0cm9rZXMg5LiK5ZiFIHBhaW50IOe2geWumuaOqOWwjuWHuiBjb2xvciBhbGlhcwogICAgY29uc3QgY29sb3JzID0ge307CiAgICBjb25zdCBjb2xsZWN0PShhcnIsa2V5KT0+ewogICAgICAoYXJyfHxbXSkuZm9yRWFjaChwPT57IGlmKHAgJiYgcC5fX2JvdW5kVmFyKSBjb2xvcnNba2V5XT17dHlwZTonVkFSSUFCTEVfQUxJQVMnLGlkOid2OicrcC5fX2JvdW5kVmFyLG5hbWU6cC5fX2JvdW5kVmFyfTsgfSk7CiAgICB9OwogICAgY29sbGVjdCh0aGlzLmZpbGxzLCdmaWxscycpOyBjb2xsZWN0KHRoaXMuc3Ryb2tlcywnc3Ryb2tlcycpOwogICAgaWYoY29sb3JzLmZpbGxzKSBvdXQuZmlsbHMgPSBjb2xvcnMuZmlsbHM7CiAgICBpZihjb2xvcnMuc3Ryb2tlcykgb3V0LnN0cm9rZXMgPSBjb2xvcnMuc3Ryb2tlczsKICAgIHJldHVybiBvdXQ7CiAgfQp9CmNvbnN0IGRvY05vZGUgPSB7CiAgY2hpbGRyZW46IFtdLAogIGZpbmRDaGlsZHJlbihjYil7IHJldHVybiAodGhpcy5jaGlsZHJlbnx8W10pLmZpbHRlcihjYik7IH0sCn07Cmdsb2JhbC5maWdtYSA9IHsKICByb290OiBkb2NOb2RlLAogIF9jdXJyZW50UGFnZTogbnVsbCwKICBnZXQgY3VycmVudFBhZ2UoKXsgcmV0dXJuIHRoaXMuX2N1cnJlbnRQYWdlOyB9LAogIHNldCBjdXJyZW50UGFnZSh2KXsgY29uc3QgZT1uZXcgRXJyb3IoJ2luIHNldEN1cnJlbnRQYWdlOiBDYW5ub3QgY2FsbCB3aXRoIGRvY3VtZW50QWNjZXNzOiBkeW5hbWljLXBhZ2UuIFVzZSBmaWdtYS5zZXRDdXJyZW50UGFnZUFzeW5jIGluc3RlYWQuJyk7CiAgICBjb25zb2xlLmxvZygnPj4+IGN1cnJlbnRQYWdlIHNldHRlciDooqvop7jnmbwsIHN0YWNrOlxuJyArIG5ldyBFcnJvcigpLnN0YWNrLnNwbGl0KCdcbicpLnNsaWNlKDEsNSkuam9pbignXG4nKSk7CiAgICB0aHJvdyBlOyB9LAogIHZpZXdwb3J0OntzY3JvbGxBbmRab29tSW50b1ZpZXcobm9kZXMpeyBpZighQXJyYXkuaXNBcnJheShub2RlcykpIHRocm93IG5ldyBFcnJvcignQ2FsbCB0byBzY3JvbGxBbmRab29tSW50b1ZpZXcgZXhwZWN0ZWQgYW4gYXJyYXknKTsgfX0sCiAgbG9hZEZvbnRBc3luYzogYXN5bmMgKGYpPT57IGlmKCFmfHwhZi5mYW1pbHkpIHRocm93IG5ldyBFcnJvcignYmFkIGZvbnQnKTsgfSwKICBsb2FkQWxsUGFnZXNBc3luYzogYXN5bmMgKCk9PnsgY2FsbHMubG9hZEFsbFBhZ2VzPShjYWxscy5sb2FkQWxsUGFnZXN8fDApKzE7IH0sCiAgc2V0Q3VycmVudFBhZ2VBc3luYzogYXN5bmMgKHApPT57IGlmKCFwKSB0aHJvdyBuZXcgRXJyb3IoJ3NldEN1cnJlbnRQYWdlQXN5bmMobnVsbCknKTsKICAgIGlmKCFwLnR5cGUgfHwgcC50eXBlIT09J1BBR0UnKSB0aHJvdyBuZXcgRXJyb3IoJ3NldEN1cnJlbnRQYWdlQXN5bmMg5pS25Yiw6Z2eIFBBR0U6ICcrcC50eXBlKTsKICAgIGdsb2JhbC5maWdtYS5fY3VycmVudFBhZ2UgPSBwOyBjYWxscy5zZXRDdXJyZW50UGFnZT0oY2FsbHMuc2V0Q3VycmVudFBhZ2V8fDApKzE7IH0sCiAgbm90aWZ5KG0peyBjb25zb2xlLmxvZygnW25vdGlmeV0nLG0pOyB9LAogIGNsb3NlUGx1Z2luKG0peyBjb25zb2xlLmxvZygnW2Nsb3NlXScsbSk7IGdsb2JhbC5fX21zZz1tOyB9LAogIGNyZWF0ZUZyYW1lKCl7IGNhbGxzLmNyZWF0ZUZyYW1lKys7IGNvbnN0IG49bmV3IE5vZGUoJ0ZSQU1FJyk7IHJldHVybiBuOyB9LAogIGNyZWF0ZVRleHQoKXsgY2FsbHMuY3JlYXRlVGV4dCsrOyByZXR1cm4gbmV3IE5vZGUoJ1RFWFQnKTsgfSwKICBjcmVhdGVSZWN0YW5nbGUoKXsgY2FsbHMuY3JlYXRlUmVjdGFuZ2xlKys7IHJldHVybiBuZXcgTm9kZSgnUkVDVEFOR0xFJyk7IH0sCiAgY3JlYXRlUGFnZSgpeyBjb25zdCBwPW5ldyBOb2RlKCdQQUdFJyk7IHAucGFyZW50PWdsb2JhbC5maWdtYS5yb290OyBnbG9iYWwuZmlnbWEucm9vdC5jaGlsZHJlbi5wdXNoKHApOyByZXR1cm4gcDsgfSwKICB2YXJpYWJsZXM6ewogICAgY29sbGVjdGlvbnM6W10sIHZhcnM6W10sCiAgICBhc3luYyBnZXRMb2NhbFZhcmlhYmxlQ29sbGVjdGlvbnNBc3luYygpeyByZXR1cm4gdGhpcy5jb2xsZWN0aW9uczsgfSwKICAgIGFzeW5jIGdldExvY2FsVmFyaWFibGVzQXN5bmMoKXsgcmV0dXJuIHRoaXMudmFyczsgfSwKICAgIGNyZWF0ZVZhcmlhYmxlQ29sbGVjdGlvbihuYW1lKXsgY29uc3QgYz17aWQ6J0MnKygrK2lkU2VxKSxuYW1lLGRlZmF1bHRNb2RlSWQ6J00xJyxtb2Rlczpbe21vZGVJZDonTTEnLG5hbWU6J01vZGUgMSd9XX07IHRoaXMuY29sbGVjdGlvbnMucHVzaChjKTsgcmV0dXJuIGM7IH0sCiAgICBjcmVhdGVWYXJpYWJsZShuYW1lLGNvbGwsdHlwZSl7IGNvbnN0IHY9e2lkOidWJysoKytpZFNlcSksbmFtZSx0eXBlLHZhcmlhYmxlQ29sbGVjdGlvbklkOmNvbGwuaWQsdmFsdWVzQnlNb2RlOnt9LAogICAgICBzZXRWYWx1ZUZvck1vZGUobW9kZSx2YWwpeyBpZih2YWw9PT11bmRlZmluZWR8fHZhbD09PW51bGwpIHRocm93IG5ldyBFcnJvcignc2V0VmFsdWVGb3JNb2RlIOWAvOmdnuazlTogJytuYW1lKTsKICAgICAgICBpZih0eXBlPT09J0NPTE9SJyl7IGNvbnN0IGNoPVsncicsJ2cnLCdiJywnYSddOyBmb3IoY29uc3QgYyBvZiBjaCl7IGNvbnN0IHYyPXZhbFtjXTsgaWYodjIhPT11bmRlZmluZWQgJiYgKHR5cGVvZiB2MiE9PSdudW1iZXInfHx2MjwwfHx2Mj4xKSkgdGhyb3cgbmV3IEVycm9yKCdDT0xPUiDmrITkvY3otornlYwgJytjKyc6ICcrbmFtZSsnICcrSlNPTi5zdHJpbmdpZnkodmFsKSk7IH0gaWYodHlwZW9mIHZhbC5yIT09J251bWJlcicpIHRocm93IG5ldyBFcnJvcignQ09MT1Ig57y6IHI6ICcrbmFtZSk7IH0KICAgICAgICBpZih0eXBlPT09J0ZMT0FUJyYmKHR5cGVvZiB2YWwhPT0nbnVtYmVyJ3x8dmFsPD0wKSkgdGhyb3cgbmV3IEVycm9yKCdGTE9BVCDlgLzpnZ7ms5U6ICcrbmFtZSsnICcrdmFsKTsKICAgICAgICB0aGlzLnZhbHVlc0J5TW9kZVttb2RlXT12YWw7IGNhbGxzLnNldFZhbHVlRm9yTW9kZSsrOyB9fTsgdGhpcy52YXJzLnB1c2godik7IGNhbGxzLmNyZWF0ZVZhcmlhYmxlKys7IHJldHVybiB2OyB9LAogICAgc2V0Qm91bmRWYXJpYWJsZUZvclBhaW50KHBhaW50LGZpZWxkLHYpeyBpZihmaWVsZCE9PSdjb2xvcicpIHRocm93IG5ldyBFcnJvcigiSW52YWxpZCBlbnVtIHZhbHVlLiBFeHBlY3RlZCAnY29sb3InIGdvdCAiK2ZpZWxkKTsKICAgICAgaWYoIXYpIHRocm93IG5ldyBFcnJvcignbnVsbCB2YXJpYWJsZScpOwogICAgICAvLyDoqJjpjIQgcGFpbnQg5LiK5ZiF57aB5a6a77yI55So5pa85a+p5qC45a+m6Zqb57aB5a6a77yJ4oCU4oCUIOimgeWKoOWWuui/lOWbnuWYhSBib3VuZCDkuIoKICAgICAgcGFpbnQuX19ib3VuZFZhciA9IHYubmFtZTsKICAgICAgY29uc3QgYm91bmQgPSB7dHlwZTonU09MSUQnLCBjb2xvcjogcGFpbnQuY29sb3IsIGJvdW5kVmFyaWFibGVzOntjb2xvcjp7dHlwZTonVkFSSUFCTEVfQUxJQVMnLGlkOnYuaWR9fX07CiAgICAgIGlmIChwYWludC5vcGFjaXR5ICE9PSB1bmRlZmluZWQpIGJvdW5kLm9wYWNpdHkgPSBwYWludC5vcGFjaXR5OwogICAgICAvLyDmqKHmk6wgRmlnbWHvvJpib3VuZCBwYWludCDkv4IgZnJvemVu77yM5pS5IG9wYWNpdHkg5pyD5ouLICJpbiBvcGFjaXR5OiAnb3BhY2l0eScgaXMgcmVhZC1vbmx5IgogICAgICBPYmplY3QuZGVmaW5lUHJvcGVydHkoYm91bmQsICdvcGFjaXR5JywgewogICAgICAgIGdldCgpeyByZXR1cm4gdGhpcy5fb3A7IH0sCiAgICAgICAgc2V0KHZhbCl7IHRocm93IG5ldyBFcnJvcigiaW4gb3BhY2l0eTogJ29wYWNpdHknIGlzIHJlYWQtb25seSIpOyB9LAogICAgICAgIGNvbmZpZ3VyYWJsZTogdHJ1ZSwKICAgICAgfSk7CiAgICAgIE9iamVjdC5kZWZpbmVQcm9wZXJ0eShib3VuZCwgJ19vcCcsIHsgdmFsdWU6IHBhaW50Lm9wYWNpdHksIHdyaXRhYmxlOiB0cnVlLCBlbnVtZXJhYmxlOiBmYWxzZSB9KTsKICAgICAgYm91bmQuX19ib3VuZFZhciA9IHYubmFtZTsKICAgICAgY2FsbHMuc2V0Qm91bmRWYXJpYWJsZUZvclBhaW50Kys7IHJldHVybiBib3VuZDsgfSwKICB9LAp9Owptb2R1bGUuZXhwb3J0cz17Y2FsbHN9Owo=
+// 更嚴格嘅 mock：模擬 Figma 真實限制
+const calls = { createFrame:0, createText:0, createRectangle:0, createVariable:0, setBoundVariable:0, setBoundVariableForPaint:0, setValueForMode:0 };
+let idSeq=0;
+class Node {
+  constructor(type){ this.type=type; this.id=(++idSeq)+':'+idSeq; this.name=''; this.children=[]; this.fills=[]; this.strokes=[];
+    this.x=0; this.y=0; this.width=100; this.height=30; this.cornerRadius=0; this.opacity=1;
+    this._fontSize=12; this._chars=''; this.fontName={family:'Inter',style:'Regular'};
+    this._textAutoResize='HEIGHT'; this.clipsContent=false; this.visible=true; this.strokeWeight=0; this._b={}; this.parent=null; this.removed=false; this._recalc(); }
+  set characters(v){ this._chars=v; this._recalc(); }
+  get textAutoResize(){ return this._textAutoResize; }
+  set textAutoResize(v){ this._textAutoResize=v; this._recalc(); }
+  get characters(){ return this._chars||''; }
+  get fontSize(){ return this._fontSize; }
+  set fontSize(v){ this._fontSize=v; this._recalc(); }
+  resize(w,h){ if(typeof w!=='number'||typeof h!=='number') throw new Error('resize 參數非法: '+w+','+h);
+    this.width=w; this.height=h; this._recalc(); return this; }
+  _recalc(){
+    if(this.type!=='TEXT') return;
+    const s=this.characters||'';
+    // 中日韓字元約 fontSize 闊，ASCII 約 0.55×
+    let units=0;
+    for(const ch of s){ units += /[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]/.test(ch) ? 1 : 0.55; }
+    const natural = units * (this._fontSize||12);
+    if(this.textAutoResize==='NONE'){
+      // 固定寬度（clip / fixed-with-NONE）：按寬度換行計行數
+      const perLine = Math.max(1, Math.floor((this.width||natural)/(this._fontSize||12)));
+      const lines = Math.max(1, Math.ceil(units/perLine));
+      this.height = lines * Math.ceil((this._fontSize||12)*1.5);
+    } else {
+      // HEIGHT / WIDTH_AND_HEIGHT：寬度自然（唔換行），高度一行
+      this.width = natural;
+      this.height = Math.ceil((this._fontSize||12)*1.5);
+    }
+  }
+  appendChild(c){
+    if(!c) throw new Error('appendChild(null)');
+    // 真實 Figma：appendChild 會自動將節點由舊 parent 移除
+    // （一個節點只可以有一個 parent）。mock 之前漏咗呢步，
+    // 令同一節點同時出現喺兩個 parent，令審計見到假重疊。
+    if (c.parent && c.parent.children) {
+      const i = c.parent.children.indexOf(c);
+      if (i >= 0) c.parent.children.splice(i, 1);
+    }
+    this.children.push(c); c.parent=this; return c;
+  }
+  remove(){
+    // 模擬 Figma：唔准移除目前啟用中的 page
+    if (this.type==='PAGE' && global.figma._currentPage===this) {
+      throw new Error('in remove: Removing this node is not allowed');
+    }
+    this.removed = true;
+    if (this.parent && this.parent.children) {
+      const i = this.parent.children.indexOf(this);
+      if (i>=0) this.parent.children.splice(i,1);
+    }
+  }
+  setBoundVariable(f,v){ if(!v) throw new Error('setBoundVariable 收到 null variable: '+f);
+    // 嚴格：只准官方 VariableBindableNodeField / VariableBindableTextField 內嘅欄位
+    // 注意：topLeftRadius 等 per-corner 欄位唔存在於 Figma Plugin API（CornerMixin 只有 cornerRadius + cornerSmoothing）
+    const ALLOWED = new Set(['height','width','characters','itemSpacing','paddingLeft','paddingRight','paddingTop','paddingBottom','visible','cornerRadius','minWidth','maxWidth','minHeight','maxHeight','counterAxisSpacing','strokeWeight','strokeTopWeight','strokeRightWeight','strokeBottomWeight','strokeLeftWeight','opacity','gridRowGap','gridColumnGap','fontFamily','fontSize','fontStyle','fontWeight','letterSpacing','lineHeight','paragraphSpacing','paragraphIndent','paragraphSpacingIndent']);
+    if(!ALLOWED.has(f)) throw new Error('不支援的綁定欄位（唔存在於 Figma Plugin API）: '+f);
+    this._b[f]={type:'VARIABLE_ALIAS',id:v.id,variableId:v.id,name:v.name}; calls.setBoundVariable++; }
+  get boundVariables(){
+    const out = Object.assign({}, this._b);
+    // 由 fills / strokes 上嘅 paint 綁定推導出 color alias
+    const colors = {};
+    const collect=(arr,key)=>{
+      (arr||[]).forEach(p=>{ if(p && p.__boundVar) colors[key]={type:'VARIABLE_ALIAS',id:'v:'+p.__boundVar,name:p.__boundVar}; });
+    };
+    collect(this.fills,'fills'); collect(this.strokes,'strokes');
+    if(colors.fills) out.fills = colors.fills;
+    if(colors.strokes) out.strokes = colors.strokes;
+    return out;
+  }
+}
+const docNode = {
+  children: [],
+  findChildren(cb){ return (this.children||[]).filter(cb); },
+};
+global.figma = {
+  root: docNode,
+  _currentPage: null,
+  get currentPage(){ return this._currentPage; },
+  set currentPage(v){ const e=new Error('in setCurrentPage: Cannot call with documentAccess: dynamic-page. Use figma.setCurrentPageAsync instead.');
+    console.log('>>> currentPage setter 被觸發, stack:\n' + new Error().stack.split('\n').slice(1,5).join('\n'));
+    throw e; },
+  viewport:{scrollAndZoomIntoView(nodes){ if(!Array.isArray(nodes)) throw new Error('Call to scrollAndZoomIntoView expected an array'); }},
+  loadFontAsync: async (f)=>{ if(!f||!f.family) throw new Error('bad font'); },
+  loadAllPagesAsync: async ()=>{ calls.loadAllPages=(calls.loadAllPages||0)+1; },
+  setCurrentPageAsync: async (p)=>{ if(!p) throw new Error('setCurrentPageAsync(null)');
+    if(!p.type || p.type!=='PAGE') throw new Error('setCurrentPageAsync 收到非 PAGE: '+p.type);
+    global.figma._currentPage = p; calls.setCurrentPage=(calls.setCurrentPage||0)+1; },
+  notify(m){ console.log('[notify]',m); },
+  closePlugin(m){ console.log('[close]',m); global.__msg=m; },
+  createFrame(){ calls.createFrame++; const n=new Node('FRAME'); return n; },
+  createText(){ calls.createText++; return new Node('TEXT'); },
+  createRectangle(){ calls.createRectangle++; return new Node('RECTANGLE'); },
+  createPage(){ const p=new Node('PAGE'); p.parent=global.figma.root; global.figma.root.children.push(p); return p; },
+  variables:{
+    collections:[], vars:[],
+    async getLocalVariableCollectionsAsync(){ return this.collections; },
+    async getLocalVariablesAsync(){ return this.vars; },
+    createVariableCollection(name){ const c={id:'C'+(++idSeq),name,defaultModeId:'M1',modes:[{modeId:'M1',name:'Mode 1'}]}; this.collections.push(c); return c; },
+    createVariable(name,coll,type){ const v={id:'V'+(++idSeq),name,type,variableCollectionId:coll.id,valuesByMode:{},
+      setValueForMode(mode,val){ if(val===undefined||val===null) throw new Error('setValueForMode 值非法: '+name);
+        if(type==='COLOR'){ const ch=['r','g','b','a']; for(const c of ch){ const v2=val[c]; if(v2!==undefined && (typeof v2!=='number'||v2<0||v2>1)) throw new Error('COLOR 欄位越界 '+c+': '+name+' '+JSON.stringify(val)); } if(typeof val.r!=='number') throw new Error('COLOR 缺 r: '+name); }
+        if(type==='FLOAT'&&(typeof val!=='number'||val<=0)) throw new Error('FLOAT 值非法: '+name+' '+val);
+        this.valuesByMode[mode]=val; calls.setValueForMode++; }}; this.vars.push(v); calls.createVariable++; return v; },
+    setBoundVariableForPaint(paint,field,v){ if(field!=='color') throw new Error("Invalid enum value. Expected 'color' got "+field);
+      if(!v) throw new Error('null variable');
+      // 記錄 paint 上嘅綁定（用於審核實際綁定）—— 要加喺返回嘅 bound 上
+      paint.__boundVar = v.name;
+      const bound = {type:'SOLID', color: paint.color, boundVariables:{color:{type:'VARIABLE_ALIAS',id:v.id}}};
+      if (paint.opacity !== undefined) bound.opacity = paint.opacity;
+      // 模擬 Figma：bound paint 係 frozen，改 opacity 會拋 "in opacity: 'opacity' is read-only"
+      Object.defineProperty(bound, 'opacity', {
+        get(){ return this._op; },
+        set(val){ throw new Error("in opacity: 'opacity' is read-only"); },
+        configurable: true,
+      });
+      Object.defineProperty(bound, '_op', { value: paint.opacity, writable: true, enumerable: false });
+      bound.__boundVar = v.name;
+      calls.setBoundVariableForPaint++; return bound; },
+  },
+};
+module.exports={calls};
