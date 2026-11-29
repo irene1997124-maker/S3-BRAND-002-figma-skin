@@ -1,1 +1,335 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKRmlnbWEgUGx1Z2luIEFQSSDpnZzmhYvpqZforYnlmagKPT09PT09PT09PT09PT09PT09PT09PT09PT09PQrnlKggRmlnbWEg5a6Y5pa5IHBsdWdpbi10eXBpbmdzIOWBmuimj+WJh+S+hua6kO+8jOaOg+aPjyBjb2RlLmpzIOacieWGh+i4qeWIsOW3suefpemZt+mYseOAggoK6IOM5pmv77ya5ZGi5YCLIHBsdWdpbiDlt7LntpPllrrnnJ/lr6YgRmlnbWEg5LiK5pKe5ZKXIDYg5qyh54mG77yM5q+P5qyh6YO96KaB55So5oi25omL5YuV6Kmm5YWI55m854++44CCCiAgICAgICAg6ICM5a6255So5a6Y5pa5IHR5cGluZ3Mg5bCH5omA5pyJ5bey55+l6Zm36Zix6K6K5oiQ6Ieq5YuV5qqi5p+l44CCCgropo/liYfkvobmupDvvJpodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vZmlnbWEvcGx1Z2luLXR5cGluZ3MvbWFzdGVyL3BsdWdpbi1hcGkuZC50cwoK55So5rOV77yacHl0aG9uMyB2ZXJpZnlfcGx1Z2luLnB5IFtjb2RlLmpzIOi3r+W+kV0KIiIiCgppbXBvcnQgcmUKaW1wb3J0IHN5cwppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHVybGxpYi5yZXF1ZXN0CgpUWVBJTkdTX1VSTCA9ICJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vZmlnbWEvcGx1Z2luLXR5cGluZ3MvbWFzdGVyL3BsdWdpbi1hcGkuZC50cyIKVFlQSU5HU19DQUNIRSA9ICIvdG1wL2ZpZ21hLXR5cGVzL3BsdWdpbi1hcGkuZC50cyIKCkRFRkFVTFRfQ09ERSA9IG9zLnBhdGguZXhwYW5kdXNlcigifi9GaWdtYV9URGVzaWduX1NraW4vY29kZS5qcyIpCgoKZGVmIGdldF90eXBpbmdzKCk6CiAgICAiIiLkuIvovInmiJboroDlj5blv6vlj5blmIXlrpjmlrkgdHlwaW5ncyIiIgogICAgaWYgb3MucGF0aC5leGlzdHMoVFlQSU5HU19DQUNIRSk6CiAgICAgICAgd2l0aCBvcGVuKFRZUElOR1NfQ0FDSEUsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIHJldHVybiBmLnJlYWQoKQogICAgb3MubWFrZWRpcnMob3MucGF0aC5kaXJuYW1lKFRZUElOR1NfQ0FDSEUpLCBleGlzdF9vaz1UcnVlKQogICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKFRZUElOR1NfVVJMLCB0aW1lb3V0PTYwKSBhcyByOgogICAgICAgIGRhdGEgPSByLnJlYWQoKS5kZWNvZGUoInV0Zi04IikKICAgIHdpdGggb3BlbihUWVBJTkdTX0NBQ0hFLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgZi53cml0ZShkYXRhKQogICAgcmV0dXJuIGRhdGEKCgpkZWYgZmluZF9keW5hbWljX3BhZ2VfYmFubmVkKHNyYyk6CiAgICAiIiLmkLXlh7rmiYDmnInjgIxtYW5pZmVzdCDmnIkgZG9jdW1lbnRBY2Nlc3M6IGR5bmFtaWMtcGFnZSDlsLHmnIPmi4vpjK/jgI3lmIUgQVBJIiIiCiAgICBsaW5lcyA9IHNyYy5zcGxpdCgiXG4iKQogICAgYmFubmVkID0ge30KICAgIGZvciBpLCBsaW5lIGluIGVudW1lcmF0ZShsaW5lcyk6CiAgICAgICAgaWYgImR5bmFtaWMtcGFnZSIgaW4gbGluZSBhbmQgImRlcHJlY2F0ZWQiIGluIGxpbmUubG93ZXIoKToKICAgICAgICAgICAgZm9yIGogaW4gcmFuZ2UoaSArIDEsIG1pbihpICsgOCwgbGVuKGxpbmVzKSkpOgogICAgICAgICAgICAgICAgbSA9IHJlLm1hdGNoKHIiXHMqKFx3KylcKCIsIGxpbmVzW2pdKQogICAgICAgICAgICAgICAgaWYgbToKICAgICAgICAgICAgICAgICAgICBiYW5uZWRbbS5ncm91cCgxKV0gPSBsaW5lLnN0cmlwKCkKICAgICAgICAgICAgICAgICAgICBicmVhawogICAgcmV0dXJuIGJhbm5lZAoKCmRlZiBmaW5kX3JlYWRvbmx5X3Byb3BzKHNyYyk6CiAgICAiIiLmkLXlh7ogUGFpbnQgLyDlhbbku5YgaW50ZXJmYWNlIOS4iuaomeekuiBbcmVhZG9ubHldIOWYheWxrOaApyIiIgogICAgcm8gPSB7fQogICAgZm9yIG0gaW4gcmUuZmluZGl0ZXIociIodHlwZXxpbnRlcmZhY2UpXHMrKFx3KylbXntdKlx7KC4qPylcblx9Iiwgc3JjLCByZS5TKToKICAgICAgICBuYW1lLCBib2R5ID0gbS5ncm91cCgyKSwgbS5ncm91cCgzKQogICAgICAgIGZvciBwbSBpbiByZS5maW5kaXRlcihyInJlYWRvbmx5XHMrKFx3KylcPz9ccyo6XHMqKFteO10rKTsiLCBib2R5KToKICAgICAgICAgICAgcm8uc2V0ZGVmYXVsdChuYW1lLCB7fSlbcG0uZ3JvdXAoMSldID0gcG0uZ3JvdXAoMikuc3RyaXAoKQogICAgcmV0dXJuIHJvCgoKZGVmIHN0cmlwX2NvbW1lbnRzKGNvZGUpOgogICAgIiIi56e76ZmkIC8vIOWQjCAvKiAqLyDoqLvph4vvvIzpgb/lhY3opo/liYfoqqTliKToqLvph4vooYwiIiIKICAgIGNvZGUgPSByZS5zdWIociIvXCouKj9cKi8iLCAiIiwgY29kZSwgZmxhZ3M9cmUuUykKICAgIGNvZGUgPSByZS5zdWIociIoP20pXlxzKi8vLiokIiwgIiIsIGNvZGUpCiAgICBjb2RlID0gcmUuc3ViKHIiKD9tKVxzKy8vLiokIiwgIiIsIGNvZGUpCiAgICByZXR1cm4gY29kZQoKCmRlZiBjaGVjayhjb2RlX3BhdGgpOgogICAgd2l0aCBvcGVuKGNvZGVfcGF0aCwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICBjb2RlID0gZi5yZWFkKCkKCiAgICB0eXBpbmdzID0gZ2V0X3R5cGluZ3MoKQogICAgYmFubmVkID0gZmluZF9keW5hbWljX3BhZ2VfYmFubmVkKHR5cGluZ3MpCiAgICByb19wcm9wcyA9IGZpbmRfcmVhZG9ubHlfcHJvcHModHlwaW5ncykKCiAgICBlcnJvcnMgPSBbXQogICAgd2FybmluZ3MgPSBbXQogICAgY2hlY2tzID0gW10KCiAgICAjIC0tLS0g6KaP5YmHIDHvvJpkeW5hbWljLXBhZ2Ug5LiL56aB55So5ZiFIEFQSSAtLS0tCiAgICB1c2VkID0gc29ydGVkKHNldChyZS5maW5kYWxsKHIiZmlnbWFcLihcdyspIiwgY29kZSkpKQogICAgYmFkID0gc29ydGVkKHNldCh1c2VkKSAmIHNldChiYW5uZWQpKQogICAgY2hlY2tzLmFwcGVuZCgoImR5bmFtaWMtcGFnZSDnpoHnlKggQVBJIiwgbm90IGJhZCkpCiAgICBpZiBiYWQ6CiAgICAgICAgZm9yIGIgaW4gYmFkOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKCLnlKjlkpcgZHluYW1pYy1wYWdlIOS4i+acg+aLi+mMr+WYhSBmaWdtYS4lcygpIiAlIGIpCgogICAgIyAtLS0tIOimj+WJhyAy77yaU09MSUQgcGFpbnQg5ZiFIGNvbG9yIOWUlOWPr+S7peaciSBhbHBoYSAtLS0tCiAgICAjIGFscGhhIOaHieipsuWWuiBwYWludCDlsaTntJrlmIUgb3BhY2l0eQogICAgY29kZV9uYzAgPSBzdHJpcF9jb21tZW50cyhjb2RlKQogICAgbSA9IHJlLnNlYXJjaChyImNvbG9yXHMqOlxzKlx7W159XSpcYmFccyo6IiwgY29kZV9uYzApCiAgICBjaGVja3MuYXBwZW5kKCgicGFpbnQuY29sb3Ig5YWn5YaHIGFscGhhIiwgbm90IG0pKQogICAgaWYgbToKICAgICAgICBlcnJvcnMuYXBwZW5kKCJwYWludCDlmIUgY29sb3Ig54mp5Lu25YWl6Z2i5ZSU5Y+v5Lul5pyJIGHvvIxhbHBoYSDmh4noqbLmlL7llrogcGFpbnQg5bGk57Sa5ZiFIG9wYWNpdHkiKQogICAgIyDlj43lkJHvvJpTT0lMRCBwYWludCDlu7rmp4vmmYLoi6XmnpzmioogYWxwaGEg5aGe5YWlIGNvbG9y77yM6YO96KaB5o2J5YiwCiAgICBtMiA9IHJlLnNlYXJjaChyInR5cGVccyo6XHMqW1wiXCddU09MSURbXCJcJ11ccyosXHMqY29sb3Jccyo6XHMqW14sfV0qLFxzKmFccyo6IiwgY29kZV9uYzApCiAgICBpZiBtMjoKICAgICAgICBlcnJvcnMuYXBwZW5kKCJTT0xJRCBwYWludCDlu7rmp4vmmYIgY29sb3Ig54mp5Lu25ZSU5Y+v5Lul5YyF5ZCrIGEg5qyE5L2NIikKCiAgICAjIC0tLS0g6KaP5YmHIDPvvJpzZXRCb3VuZFZhcmlhYmxlRm9yUGFpbnQg5b+F6aCI5o6l5L2P6L+U5Zue5YC8IC0tLS0KICAgIGNvZGVfbmMgPSBzdHJpcF9jb21tZW50cyhjb2RlKQogICAgZm9yIGksIGxpbmUgaW4gZW51bWVyYXRlKGNvZGVfbmMuc3BsaXQoIlxuIikpOgogICAgICAgIGlmICJzZXRCb3VuZFZhcmlhYmxlRm9yUGFpbnQoIiBpbiBsaW5lIGFuZCAicmV0dXJuIiBub3QgaW4gbGluZToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgi56ysICVkIOihjO+8mnNldEJvdW5kVmFyaWFibGVGb3JQYWludCgpIOWGh+aOpeS9j+i/lOWbnuWAvO+8iOe2geWumuacg+mdnOmdnOS4n+Wkse+8iSIgJSAoaSArIDEpKQogICAgY2hlY2tzLmFwcGVuZCgoInNldEJvdW5kVmFyaWFibGVGb3JQYWludCDmnInmjqXov5Tlm57lgLwiLAogICAgICAgICAgICAgICAgICAgInNldEJvdW5kVmFyaWFibGVGb3JQYWludCIgbm90IGluIGNvZGVfbmMKICAgICAgICAgICAgICAgICAgIG9yIGFsbCgicmV0dXJuIiBpbiBsIGZvciBsIGluIGNvZGVfbmMuc3BsaXQoIlxuIikKICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAic2V0Qm91bmRWYXJpYWJsZUZvclBhaW50KCIgaW4gbCkpKQoKICAgICMgLS0tLSDopo/liYcgNO+8mue2geWumuW+jOWUlOWPr+S7peWGjeaUuSBwYWludC5vcGFjaXR5IC0tLS0KICAgIGNvZGVfbmMgPSBzdHJpcF9jb21tZW50cyhjb2RlKQogICAgZm9yIGksIGxpbmUgaW4gZW51bWVyYXRlKGNvZGVfbmMuc3BsaXQoIlxuIikpOgogICAgICAgIGlmIHJlLnNlYXJjaChyIihmaWxsc3xzdHJva2VzKVxzKlxbXHMqXGQrXHMqXF1ccypcLlxzKm9wYWNpdHlccyo9IiwgbGluZSk6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoIuesrCAlZCDooYzvvJrntoHlrprlvowgcGFpbnQg5beyIGZyb3plbu+8jOWUlOWPr+S7peWGjeWvqyAub3BhY2l0eSIgJSAoaSArIDEpKQogICAgICAgIGlmIHJlLnNlYXJjaChyIlxiYm91bmRcdypccypcLlxzKm9wYWNpdHlccyo9IiwgbGluZSk6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoIuesrCAlZCDooYzvvJpib3VuZCBwYWludCDkv4IgZnJvemVu77yM5ZSU5Y+v5Lul5YaN5a+rIC5vcGFjaXR5IiAlIChpICsgMSkpCiAgICAgICAgIyDku7vkvZXlsI0gYm91bmRQYWludCgpIOe1kOaenOWYhSBvcGFjaXR5IOWvq+WFpQogICAgICAgIGlmIHJlLnNlYXJjaChyIj1ccypcWz9ccypib3VuZFBhaW50XCgiLCBsaW5lKSBhbmQgIm9wYWNpdHkiIGluIGNvZGVfbmMuc3BsaXQoIlxuIilbaSsxIGlmIGkrMSA8IGxlbihjb2RlX25jLnNwbGl0KCJcbiIpKSBlbHNlIGldOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKCLnrKwgJWQg6KGM77yaYm91bmRQYWludCDntZDmnpzllJTlj6/ku6Xlho3mlLkgb3BhY2l0eSIgJSAoaSArIDEpKQogICAgY2hlY2tzLmFwcGVuZCgoIue2geWumuW+jOeEoeWvqyBvcGFjaXR5IiwgVHJ1ZSkpCgogICAgIyAtLS0tIOimj+WJhyA177yac2V0VmFsdWVGb3JNb2RlIOWPg+aVuOagvOW8jyAtLS0tCiAgICBmb3IgbSBpbiByZS5maW5kaXRlcihyInNldFZhbHVlRm9yTW9kZVwoXHMqXHcrXHMqLFxzKihce1tefV0qXH0pIiwgY29kZSk6CiAgICAgICAgdmFsID0gbS5ncm91cCgxKQogICAgICAgIGtleXMgPSBzZXQocmUuZmluZGFsbChyIihcdyspXHMqOiIsIHZhbCkpCiAgICAgICAgaWYga2V5cyA8PSB7InIiLCAiZyIsICJiIiwgImEifToKICAgICAgICAgICAgb2sgPSBUcnVlICAjIFJHQkHvvIzlkIjms5UKICAgICAgICBlbGlmICJjb2xvciIgaW4ga2V5cyBvciAib3BhY2l0eSIgaW4ga2V5czoKICAgICAgICAgICAgIyBWYXJpYWJsZUNvbXBvc2VkQ29sb3LvvJroh7PlsJHkuIDpgoropoHkv4IgVmFyaWFibGVBbGlhcwogICAgICAgICAgICBoYXNfYWxpYXMgPSAiY3JlYXRlVmFyaWFibGVBbGlhcyIgaW4gdmFsIG9yICJWYXJpYWJsZUFsaWFzIiBpbiB2YWwKICAgICAgICAgICAgaWYgbm90IGhhc19hbGlhczoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoInNldFZhbHVlRm9yTW9kZSDnlKjlkpcgVmFyaWFibGVDb21wb3NlZENvbG9yIOS9huWFqemCiumDveS/giByYXcgdmFsdWXvvJolcyIgJSB2YWxbOjYwXSkKICAgICAgICAgICAgb2sgPSBoYXNfYWxpYXMKICAgICAgICBlbHNlOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKCJzZXRWYWx1ZUZvck1vZGUg5Y+D5pW45qC85byP5LiN5piO77yaJXMiICUgdmFsWzo2MF0pCiAgICAgICAgICAgIG9rID0gRmFsc2UKICAgICAgICBjaGVja3MuYXBwZW5kKCgic2V0VmFsdWVGb3JNb2RlIOagvOW8jyIsIG9rKSkKCiAgICAjIC0tLS0g6KaP5YmHIDbvvJrllJTlpb3np7vpmaTnlbbliY0gcGFnZSAtLS0tCiAgICBmb3IgaSwgbGluZSBpbiBlbnVtZXJhdGUoY29kZS5zcGxpdCgiXG4iKSk6CiAgICAgICAgaWYgcmUuc2VhcmNoKHIiXC5yZW1vdmVcKFwpIiwgbGluZSkgYW5kICJwYWdlIiBpbiBsaW5lLmxvd2VyKCkgYW5kICJjdXJyZW50UGFnZSIgbm90IGluIGxpbmU6CiAgICAgICAgICAgIHdhcm5pbmdzLmFwcGVuZCgi56ysICVkIOihjO+8muenu+mZpCBwYWdlIOWYheaTjeS9nOimgeeiuuiqjeebruaomeWUlOS/gueVtuWJjSBwYWdlIiAlIChpICsgMSkpCgogICAgIyAtLS0tIOimj+WJhyA377yaZm9udCDmnKrovInlhaXlsLHoqK3lrZfntJrmnIPmi4vpjK8gLS0tLQogICAgaWYgImxvYWRGb250QXN5bmMiIG5vdCBpbiBjb2RlOgogICAgICAgIGVycm9ycy5hcHBlbmQoIue8uuWwkSBsb2FkRm9udEFzeW5j77ya6Kit5a2X57Sa5YmN5b+F6aCI6LyJ5YWl5a2X6auUIikKICAgIGNoZWNrcy5hcHBlbmQoKCLmnIkgbG9hZEZvbnRBc3luYyIsICJsb2FkRm9udEFzeW5jIiBpbiBjb2RlKSkKCiAgICAjIC0tLS0g6KaP5YmHIDjvvJp0cnkvY2F0Y2gg6Ziy56am5bGkIC0tLS0KICAgIGhhc192YXJfZ3VhcmQgPSAiY2F0Y2ggKGUpIHsgdmFyRXJyb3JDb3VudCsrOyB9IiBpbiBjb2RlCiAgICBoYXNfYnVpbGRfZ3VhcmQgPSAi6K6K6YeP5bu656uL5aSx5pWXIiBpbiBjb2RlCiAgICBoYXNfcGFpbnRfZ3VhcmQgPSAicmV0dXJuIHBhaW50OyIgaW4gY29kZQogICAgY2hlY2tzLmFwcGVuZCgoIuiuiuaVuOWxpOe0miB0cnkvY2F0Y2giLCBoYXNfdmFyX2d1YXJkKSkKICAgIGNoZWNrcy5hcHBlbmQoKCJidWlsZFZhcmlhYmxlcyDlpJblsaTkv53orbciLCBoYXNfYnVpbGRfZ3VhcmQpKQogICAgY2hlY2tzLmFwcGVuZCgoImJvdW5kUGFpbnQgZmFsbGJhY2siLCBoYXNfcGFpbnRfZ3VhcmQpKQoKICAgICMgLS0tLSDopo/liYcgOe+8muS7o+eivOWFp+W8leeUqOeahCB0b2tlbiDlv4XpoIjnnJ/lr6blrZjlnKjmlrwgdG9rZW5zLmpzb24gLS0tLQogICAgdG9rZW5zX3BhdGggPSBvcy5wYXRoLmpvaW4ob3MucGF0aC5kaXJuYW1lKGNvZGVfcGF0aCksICIuLiIsICJjbGF3aHVudF9maWdtYV9za2luIiwgInRva2Vucy5qc29uIikKICAgIHRva2Vuc19wYXRoID0gb3MucGF0aC5leHBhbmR1c2VyKCJ+L2NsYXdodW50X2ZpZ21hX3NraW4vdG9rZW5zLmpzb24iKQogICAgaWYgb3MucGF0aC5leGlzdHModG9rZW5zX3BhdGgpOgogICAgICAgIHdpdGggb3Blbih0b2tlbnNfcGF0aCwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgdG9rID0ganNvbi5sb2FkKGYpCiAgICAgICAga25vd24gPSBzZXQodG9rLmdldCgiY29sb3JzIiwge30pKSB8IHNldCh0b2suZ2V0KCJzaXplcyIsIHt9KSkKICAgICAgICAjIOWPquiqjeWujOaVtCB0b2tlbiDlkI3vvIjllJToqo0gdGQvZm9udC1zaXplLSDlkaLnqK7liY3ntrTlrZfkuLLvvIkKICAgICAgICByZWZzID0gc29ydGVkKHNldChyZS5maW5kYWxsKHInIih0ZC9bYS16QS1aMC05XC0vXSpbYS16QS1aMC05XSkiJywgY29kZSkpKQogICAgICAgIHJlZnMgPSBbciBmb3IgciBpbiByZWZzIGlmIG5vdCByLmVuZHN3aXRoKCctJyldCiAgICAgICAgbWlzc2luZyA9IFtyIGZvciByIGluIHJlZnMgaWYgciBub3QgaW4ga25vd25dCiAgICAgICAgY2hlY2tzLmFwcGVuZCgoIuW8leeUqOeahCB0b2tlbiDlhajpg6jlrZjlnKgiLCBub3QgbWlzc2luZykpCiAgICAgICAgaWYgbWlzc2luZzoKICAgICAgICAgICAgZm9yIG0yIGluIG1pc3Npbmc6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKCLlvJXnlKjlkpfllJTlrZjlnKjlmIUgdG9rZW7vvJolcyIgJSBtMikKICAgIGVsc2U6CiAgICAgICAgd2FybmluZ3MuYXBwZW5kKCLmkLXllJTliLAgdG9rZW5zLmpzb27vvIzot7PpgY4gdG9rZW4g5a2Y5Zyo5oCn5qqi5p+lIikKCiAgICAjIC0tLS0g6KaP5YmHIDEw77ya5ZSU5Y+v5Lul55SoIGZpZ21hLmN1cnJlbnRQYWdlID0g5YGa5ZCM5q2l6LOm5YC8IC0tLS0KICAgIGNvZGVfbmMgPSBzdHJpcF9jb21tZW50cyhjb2RlKQogICAgZm9yIGksIGxpbmUgaW4gZW51bWVyYXRlKGNvZGVfbmMuc3BsaXQoIlxuIikpOgogICAgICAgIGlmIHJlLnNlYXJjaChyImZpZ21hXC5jdXJyZW50UGFnZVxzKj0iLCBsaW5lKToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgi56ysICVkIOihjO+8mmZpZ21hLmN1cnJlbnRQYWdlIOS/giByZWFkLW9ubHnvvIzopoHnlKggc2V0Q3VycmVudFBhZ2VBc3luYyIgJSAoaSArIDEpKQogICAgY2hlY2tzLmFwcGVuZCgoIueEoSBmaWdtYS5jdXJyZW50UGFnZSDlkIzmraXos6blgLwiLCBUcnVlKSkKCiAgICAjIC0tLS0g6KaP5YmHIDEx77ya5ZSU5aW956e76ZmkIHBhZ2UgLS0tLQogICAgZm9yIGksIGxpbmUgaW4gZW51bWVyYXRlKGNvZGVfbmMuc3BsaXQoIlxuIikpOgogICAgICAgIHN0cmlwcGVkID0gbGluZS5zdHJpcCgpCiAgICAgICAgaWYgcmUuc2VhcmNoKHIiXGJwYWdlXHMqXC5yZW1vdmVcKFwpIiwgc3RyaXBwZWQpIGFuZCAiY29uc3QiIG5vdCBpbiBzdHJpcHBlZDoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgi56ysICVkIOihjO+8muWUlOWPr+S7peenu+mZpCBwYWdl77yIRmlnbWEg5ZSU5YeG56e76Zmk55W25YmNIHBhZ2XvvIkiICUgKGkgKyAxKSkKICAgICAgICBtMiA9IHJlLnNlYXJjaChyIl5ccyooPzphd2FpdFxzKyk/KFx3KylcLnJlbW92ZVwoXCkiLCBzdHJpcHBlZCkKICAgICAgICBpZiBtMiBhbmQgbTIuZ3JvdXAoMSkgaW4gKCJwYWdlIiwgIm5ld1BhZ2UiLCAidGFyZ2V0UGFnZSIsICJvbGRQYWdlIik6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoIuesrCAlZCDooYzvvJrllJTlj6/ku6Xnp7vpmaQgcGFnZe+8iEZpZ21hIOWUlOWHhuenu+mZpOeVtuWJjSBwYWdl77yJIiAlIChpICsgMSkpCiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoIuesrCAlZCDooYzvvJrnp7vpmaQgcGFnZSDlmIXmk43kvZzopoHmlLnmiJDmuIXnqbrlrZDnr4Dpu54iICUgKGkgKyAxKSkKICAgIGNoZWNrcy5hcHBlbmQoKCLnhKHnp7vpmaQgcGFnZSDlmIXmk43kvZwiLCBUcnVlKSkKCiAgICAjIC0tLS0g6KaP5YmHIDEy77yaYWxwaGEg6Kej5p6Q5b+F6aCI5pSv5o+055m+5YiG5q+UIC0tLS0KICAgIGlmICJhbHBoYU9mIiBpbiBjb2RlOgogICAgICAgIGhhc19wY3QgPSAoJyIlIicgaW4gY29kZSkgb3IgKCInJSciIGluIGNvZGUpCiAgICAgICAgY2hlY2tzLmFwcGVuZCgoImFscGhhT2Yg5pSv5o+055m+5YiG5q+U5a+r5rOVIiwgaGFzX3BjdCkpCiAgICAgICAgaWYgbm90IGhhc19wY3Q6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoImFscGhhT2Yg5YaH6JmV55CG55m+5YiG5q+UIGFscGhh77yI5aaCIHJnYmEoMCwwLDAsNjAlKe+8ie+8jOacg+iiq+eVtuaIkCA2MCDotoXlh7ogMC0xIikKICAgIGVsc2U6CiAgICAgICAgY2hlY2tzLmFwcGVuZCgoImFscGhhT2Yg5a2Y5ZyoIiwgRmFsc2UpKQogICAgICAgIGVycm9ycy5hcHBlbmQoIuaQteWUlOWIsCBhbHBoYU9mIOWHveaVuCIpCgogICAgIyAtLS0tIOimj+WJhyA577ya5ZSU5aW95bCNIGZyb3plbi9yZWFkb25seSDnianku7blr6vlhaUgLS0tLQogICAgZm9yIGksIGxpbmUgaW4gZW51bWVyYXRlKGNvZGUuc3BsaXQoIlxuIikpOgogICAgICAgIGlmIHJlLnNlYXJjaChyIlxiKGJvdW5kfHBhaW50KVx3KlxzKlwuXHMqKGNvbG9yfG9wYWNpdHl8dHlwZSlccyo9IiwgbGluZSkgYW5kICJzb2xpZCgiIG5vdCBpbiBsaW5lOgogICAgICAgICAgICBpZiAiY29uc3QiIGluIGxpbmU6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICB3YXJuaW5ncy5hcHBlbmQoIuesrCAlZCDooYzvvJrmqqLmn6XkuIvmnInlhofmlLkgZnJvemVuIOeJqeS7tuWYheWxrOaApyIgJSAoaSArIDEpKQoKICAgICMgLS0tLSDopo/liYcgMTPvvJpzZXRCb3VuZFZhcmlhYmxlIOWYheashOS9jeW/hemgiOecn+WvpuWtmOWcqOaWvOWumOaWuSBBUEkgLS0tLQogICAgIyDlrpjmlrkgVmFyaWFibGVCaW5kYWJsZU5vZGVGaWVsZCAvIFZhcmlhYmxlQmluZGFibGVUZXh0RmllbGQg5ZiF5a6M5pW05riF5ZauCiAgICBBTExPV0VEX0ZJRUxEUyA9IHsKICAgICAgICAiaGVpZ2h0IiwgIndpZHRoIiwgImNoYXJhY3RlcnMiLCAiaXRlbVNwYWNpbmciLCAicGFkZGluZ0xlZnQiLCAicGFkZGluZ1JpZ2h0IiwKICAgICAgICAicGFkZGluZ1RvcCIsICJwYWRkaW5nQm90dG9tIiwgInZpc2libGUiLCAiY29ybmVyUmFkaXVzIiwgIm1pbldpZHRoIiwgIm1heFdpZHRoIiwKICAgICAgICAibWluSGVpZ2h0IiwgIm1heEhlaWdodCIsICJjb3VudGVyQXhpc1NwYWNpbmciLCAic3Ryb2tlV2VpZ2h0IiwgInN0cm9rZVRvcFdlaWdodCIsCiAgICAgICAgInN0cm9rZVJpZ2h0V2VpZ2h0IiwgInN0cm9rZUJvdHRvbVdlaWdodCIsICJzdHJva2VMZWZ0V2VpZ2h0IiwgIm9wYWNpdHkiLAogICAgICAgICJncmlkUm93R2FwIiwgImdyaWRDb2x1bW5HYXAiLCAiZm9udEZhbWlseSIsICJmb250U2l6ZSIsICJmb250U3R5bGUiLCAiZm9udFdlaWdodCIsCiAgICAgICAgImxldHRlclNwYWNpbmciLCAibGluZUhlaWdodCIsICJwYXJhZ3JhcGhTcGFjaW5nIiwgInBhcmFncmFwaEluZGVudCIsCiAgICAgICAgInBhcmFncmFwaFNwYWNpbmdJbmRlbnQiLAogICAgfQogICAgIyDnibnliKXms6jmhI/vvJp0b3BMZWZ0UmFkaXVzIC8gdG9wUmlnaHRSYWRpdXMgLyBib3R0b21MZWZ0UmFkaXVzIC8gYm90dG9tUmlnaHRSYWRpdXMKICAgICMg5ZSU5a2Y5Zyo5pa8IEZpZ21hIFBsdWdpbiBBUEnvvIhDb3JuZXJNaXhpbiDlj6rmnIkgY29ybmVyUmFkaXVzICsgY29ybmVyU21vb3RoaW5n77yJ77yMCiAgICAjIOWPquS/guioreioiOW3peWFtyBVSSDlmIXmpoLlv7XjgIIKICAgIGNvZGVfbmMyID0gc3RyaXBfY29tbWVudHMoY29kZSkKICAgIGJhZF9maWVsZHMgPSBbXQogICAgIyAxKSDlrZfpnaLlvaLlvI8gc2V0Qm91bmRWYXJpYWJsZSgiY29ybmVyUmFkaXVzIiwgdikKICAgIGZvciBtIGluIHJlLmZpbmRpdGVyKHIic2V0Qm91bmRWYXJpYWJsZVwoXHMqW1wiJ10oW2EtekEtWl0rKVtcIiddIiwgY29kZV9uYzIpOgogICAgICAgIGlmIG0uZ3JvdXAoMSkgbm90IGluIEFMTE9XRURfRklFTERTOgogICAgICAgICAgICBiYWRfZmllbGRzLmFwcGVuZChtLmdyb3VwKDEpKQogICAgIyAyKSDpmaPliJflvaLlvI/vvJpbImEiLCJiIl0uZm9yRWFjaChmID0+IC4uLiBzZXRCb3VuZFZhcmlhYmxlKGYsIHYpKQogICAgIyAgICDlkaLnqK7lr6vms5XopoHmjoPmj4/pmaPliJflhaflrrkKICAgIGZvciBtIGluIHJlLmZpbmRpdGVyKHIiXFtccyooKD86W1wiJ11bYS16QS1aXStbXCInXVxzKiw/XHMqKSspXF1ccypcLmZvckVhY2giLCBjb2RlX25jMik6CiAgICAgICAgZm9yIGYgaW4gcmUuZmluZGFsbChyIltcIiddKFthLXpBLVpdKylbXCInXSIsIG0uZ3JvdXAoMSkpOgogICAgICAgICAgICBpZiBmIG5vdCBpbiBBTExPV0VEX0ZJRUxEUzoKICAgICAgICAgICAgICAgIGJhZF9maWVsZHMuYXBwZW5kKGYpCiAgICAjIDMpIOW3suefpeWUlOWtmOWcqOWYhSBwZXItY29ybmVyIOashOS9je+8iOeJueWIpeaNie+8jOWboOeCuuWumOaWueagueacrOWGh++8iQogICAgZm9yIGYgaW4gWyJ0b3BMZWZ0UmFkaXVzIiwgInRvcFJpZ2h0UmFkaXVzIiwgImJvdHRvbUxlZnRSYWRpdXMiLCAiYm90dG9tUmlnaHRSYWRpdXMiXToKICAgICAgICBpZiBmIGluIGNvZGVfbmMyOgogICAgICAgICAgICBiYWRfZmllbGRzLmFwcGVuZChmKQogICAgZm9yIGZsZCBpbiBzb3J0ZWQoc2V0KGJhZF9maWVsZHMpKToKICAgICAgICBlcnJvcnMuYXBwZW5kKCJzZXRCb3VuZFZhcmlhYmxlKFwiJXNcIikg5ZSU5a2Y5Zyo5pa8IEZpZ21hIFBsdWdpbiBBUEkiICUgZmxkKQogICAgY2hlY2tzLmFwcGVuZCgoInNldEJvdW5kVmFyaWFibGUg5qyE5L2N5YWo6YOo5ZCI5rOVIiwgbm90IGJhZF9maWVsZHMpKQoKICAgICMgLS0tLSDopo/liYcgMTTvvJrllJTlpb3lvJXnlKjllJTlrZjlnKjlmIUgRmlnbWEgQVBJIC0tLS0KICAgICMg5b6eIHR5cGluZ3Mg5pS26ZuG5omA5pyJIGludGVyZmFjZSBtZXRob2Qg5ZCNCiAgICBhbGxfbWV0aG9kcyA9IHNldChyZS5maW5kYWxsKHIiXlxzezIsfShcdyspXCgiLCB0eXBpbmdzLCByZS5NKSkKICAgIHVzZWRfY2FsbHMgPSBzb3J0ZWQoc2V0KHJlLmZpbmRhbGwociJmaWdtYVwuKFx3KylccypcKCIsIGNvZGVfbmMyKSkpCiAgICB1bmtub3duID0gW3UgZm9yIHUgaW4gdXNlZF9jYWxscyBpZiB1IG5vdCBpbiBhbGxfbWV0aG9kc10KICAgIGNoZWNrcy5hcHBlbmQoKCLnlKjliLDnmoQgZmlnbWEuKiBBUEkg5YWo6YOo5a2Y5ZyoIiwgbm90IHVua25vd24pKQogICAgaWYgdW5rbm93bjoKICAgICAgICBmb3IgdSBpbiB1bmtub3duOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKCJmaWdtYS4lcygpIOWUlOWtmOWcqOaWvOWumOaWuSBBUEkiICUgdSkKCiAgICAjIC0tLS0g6KaP5YmHIDE177ya5ZSU5Y+v5Lul5byV55So5ZSU5a2Y5Zyo5ZiFIGZpZ21hLiog5bGs5oCn77yIZW51bSDluLjph4/vvIktLS0tCiAgICAjIOS+i++8mmZpZ21hLkF1dG9SZXNpemUuTk9ORSDmnIPmi4sgImNhbm5vdCByZWFkIHByb3BlcnR5ICdOT05FJyBvZiB1bmRlZmluZWQi77yMCiAgICAjIOWboOeCuiBmaWdtYS5BdXRvUmVzaXplIOWRouWAiyBlbnVtIOWUlOWtmOWcqOaWvOWumOaWuSBBUEnjgIIKICAgICMg5b6eIHR5cGluZ3Mg5pS26ZuG5omA5pyJIGVudW0gLyDluLjph4/lkI0KICAgIGVudW1fbmFtZXMgPSBzZXQocmUuZmluZGFsbChyIlxiKD86ZW51bXxjb25zdClccysoXHcrKSIsIHR5cGluZ3MpKQogICAgZW51bV9uYW1lcyB8PSBzZXQocmUuZmluZGFsbChyIlxiKFx3Kyk6XHMqJyg/Ok5PTkV8SEVJR0hUfFdJRFRIX0FORF9IRUlHSFR8VFJVTkNBVEUpJyIsIHR5cGluZ3MpKQogICAgIyBmaWdtYS4qIOWxrOaAp+WtmOWPlu+8iOmdnuaWueazleWRvOWPq++8iQogICAgIyDlhYjmir3miYDmnIkgZmlnbWEuPG5hbWU+IOW8leeUqO+8jOWGjeeUqOaLrOiZn+WIpOaWt+S/guaWueazleWumuWxrOaApwogICAgYWxsX2ZpZ19yZWZzID0gc29ydGVkKHNldChyZS5maW5kYWxsKHIiZmlnbWFcLihcdyspIiwgY29kZV9uYzIpKSkKICAgIG1ldGhvZF9yZWZzID0gc2V0KHJlLmZpbmRhbGwociJmaWdtYVwuKFx3KylccypcKCIsIGNvZGVfbmMyKSkKICAgIHByb3BfcmVmcyA9IFtyIGZvciByIGluIGFsbF9maWdfcmVmcyBpZiByIG5vdCBpbiBtZXRob2RfcmVmc10KICAgICMg5bey55+l5ZCI5rOV5ZiFIGZpZ21hIOWxrOaApwogICAgIyDms6jmhI/vvJrllJTlpb3llrrlkaLluqbliqDlhaUgZmlnbWEuQXV0b1Jlc2l6ZSDigJTigJQg5a6Y5pa5IHR5cGluZ3Mg5qC55pys5YaH5ZGi5YCLIGVudW3vvIwKICAgICMg55SoIGZpZ21hLkF1dG9SZXNpemUuTk9ORSDmnIPmi4sgImNhbm5vdCByZWFkIHByb3BlcnR5ICdOT05FJyBvZiB1bmRlZmluZWQi44CCCiAgICBLTk9XTl9QUk9QUyA9IHsKICAgICAgICAiQmxlbmRNb2RlIiwgIkV4cG9ydFNldHRpbmdzIiwgIlBhaW50IiwgIlZhcmlhYmxlUmVzb2x2ZWREYXRhVHlwZSIsCiAgICAgICAgIlZhcmlhYmxlU2NvcGUiLCAiVmFyaWFibGVCaW5kYWJsZU5vZGVGaWVsZCIsICJWYXJpYWJsZUJpbmRhYmxlVGV4dEZpZWxkIiwKICAgICAgICAiVmFyaWFibGVCaW5kYWJsZVBhaW50RmllbGQiLCAiVmFyaWFibGVCaW5kYWJsZVZhcmlhYmxlRmllbGQiLAogICAgICAgICMgY3VycmVudFBhZ2Ug5L+C5a6Y5pa5IEFQSSDlsazmgKfvvJpkb2N1bWVudEFjY2VzczogZHluYW1pYy1wYWdlIOaZguiugOWPluWPr+iDveS/giB1bmRlZmluZWTvvIwKICAgICAgICAjIOS9huWUlOacg+aLi+mMr++8iOWPquacieOAjOWvq+WFpeOAjWZpZ21hLmN1cnJlbnRQYWdlID0g5pyD5ouL77yM5bey55Sx6KaP5YmHIDEwIOimhuiTi++8ieOAggogICAgICAgICJjdXJyZW50UGFnZSIsCiAgICB9CiAgICBLTk9XTl9QUk9QUyB8PSBzZXQocmUuZmluZGFsbChyIlxiKFx3Kyk6XHMqJyg/Ok5PTkV8SEVJR0hUfFdJRFRIX0FORF9IRUlHSFR8VFJVTkNBVEUpJyIsIHR5cGluZ3MpKQogICAgS05PV05fUFJPUFMgfD0gc2V0KHJlLmZpbmRhbGwociJyZWFkb25seVxzKyhcdyspXHMqOiIsIHR5cGluZ3MpKQogICAgc3VzcGljaW91cyA9IFtdCiAgICAjIOWatOagvO+8muW+niB0eXBpbmdzIOaUtumbhuOAjOecn+ato+Wumue+qeWSl+OAjeWYheWQje+8iGVudW0gLyBpbnRlcmZhY2UgLyB0eXBlIC8gY29uc3QgLyByZWFkb25seSDlsazmgKfvvInvvIwKICAgICMg6ICM5ZSU5L+C5Lu75oSP5Ye654++6YGO5ZiF5a2X44CC6YG/5YWNIHRleHRBdXRvUmVzaXplIOWFp+WYhSAiQXV0b1Jlc2l6ZSIg5Luk6KaP5YmH5pS+6KGM44CCCiAgICAjIOW+nuOAjOWvpumam+Wumue+qeOAjeaKveWPlu+8mmludGVyZmFjZS9lbnVtL3R5cGUvY2xhc3Mg5ZCNICsg5YW25YWn6YOo5oiQ5ZOh5ZCNCiAgICBkZWZpbmVkX25hbWVzID0gc2V0KCkKICAgIGRlZmluZWRfbmFtZXMgfD0gc2V0KHJlLmZpbmRhbGwociJcYig/OmVudW18Y29uc3R8dHlwZXxpbnRlcmZhY2V8Y2xhc3MpXHMrKFx3KykiLCB0eXBpbmdzKSkKICAgIGZvciBtIGluIHJlLmZpbmRpdGVyKHIiXGIoPzppbnRlcmZhY2V8ZW51bSlccysoXHcrKVtee10qXHsoW159XSopXH0iLCB0eXBpbmdzLCByZS5TKToKICAgICAgICBkZWZpbmVkX25hbWVzIHw9IHNldChyZS5maW5kYWxsKHIiXGIoXHcrKVxzKls/OihdIiwgbS5ncm91cCgyKSkpCiAgICAjIFBsdWdpbkFQSSBpbnRlcmZhY2Ug5ZiF55u05o6l5oiQ5ZOh77yIZmlnbWEueHh4IOWwseS/guWRouW6pu+8iQogICAgZm9yIG0gaW4gcmUuZmluZGl0ZXIociJpbnRlcmZhY2UgUGx1Z2luQVBJW157XSpceyIsIHR5cGluZ3MpOgogICAgICAgICMg57KX55Wl5oqT5Y+WIFBsdWdpbkFQSSBib2R5IOWIsOS4i+S4gOWAiyB0b3AtbGV2ZWwgaW50ZXJmYWNlCiAgICAgICAgc3RhcnQgPSBtLmVuZCgpCiAgICAgICAgbnh0ID0gdHlwaW5ncy5maW5kKCJcbmludGVyZmFjZSAiLCBzdGFydCkKICAgICAgICBib2R5ID0gdHlwaW5nc1tzdGFydDogbnh0IGlmIG54dCA+IDAgZWxzZSBzdGFydCArIDQwMDAwXQogICAgICAgIGRlZmluZWRfbmFtZXMgfD0gc2V0KHJlLmZpbmRhbGwociJcYihyZWFkb25seVxzKyk/KFx3KylccypbPzooXSIsIGJvZHkpKQogICAgICAgIGRlZmluZWRfbmFtZXMgfD0gc2V0KHJlLmZpbmRhbGwociJcYihyZWFkb25seVxzKyk/KFx3KylccypbPzooXSIsIGJvZHkpKQogICAgZm9yIHByIGluIHByb3BfcmVmczoKICAgICAgICBpZiBwciBpbiBLTk9XTl9QUk9QUzoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBwciBub3QgaW4gZGVmaW5lZF9uYW1lczoKICAgICAgICAgICAgc3VzcGljaW91cy5hcHBlbmQocHIpCiAgICBjaGVja3MuYXBwZW5kKCgi5byV55So5ZiFIGZpZ21hLiog5bGs5oCn5YWo6YOo5a2Y5ZyoIiwgbm90IHN1c3BpY2lvdXMpKQogICAgZm9yIHNwIGluIHN1c3BpY2lvdXM6CiAgICAgICAgZXJyb3JzLmFwcGVuZCgiZmlnbWEuJXMg5ZSU5a2Y5Zyo5pa85a6Y5pa5IEFQSe+8iOacg+aLiyBjYW5ub3QgcmVhZCBwcm9wZXJ0eSDpjK/oqqTvvIkiICUgc3ApCgogICAgIyAtLS0tIOi8uOWHuiAtLS0tCiAgICBwcmludCgiPSIgKiA2NCkKICAgIHByaW50KCJGaWdtYSBQbHVnaW4gQVBJIOmdnOaFi+mpl+itie+8miVzIiAlIGNvZGVfcGF0aCkKICAgIHByaW50KCI9IiAqIDY0KQogICAgb2sgPSAwCiAgICBmb3IgbGFiZWwsIHBhc3NlZCBpbiBjaGVja3M6CiAgICAgICAgcHJpbnQoIiAgJXMgJXMiICUgKCLinIUiIGlmIHBhc3NlZCBlbHNlICLinYwiLCBsYWJlbCkpCiAgICAgICAgaWYgcGFzc2VkOgogICAgICAgICAgICBvayArPSAxCiAgICBwcmludCgpCiAgICBwcmludCgi6YCa6YGOICVkIC8gJWQiICUgKG9rLCBsZW4oY2hlY2tzKSkpCiAgICBpZiB3YXJuaW5nczoKICAgICAgICBwcmludCgiXG7imqDvuI8gIOitpuWRiu+8miIpCiAgICAgICAgZm9yIHcgaW4gd2FybmluZ3M6CiAgICAgICAgICAgIHByaW50KCIgICAtICVzIiAlIHcpCiAgICBpZiBlcnJvcnM6CiAgICAgICAgcHJpbnQoIlxu4p2MIOmMr+iqpO+8miIpCiAgICAgICAgZm9yIGUgaW4gZXJyb3JzOgogICAgICAgICAgICBwcmludCgiICAgLSAlcyIgJSBlKQogICAgICAgIHByaW50KCkKICAgICAgICByZXR1cm4gMQogICAgcHJpbnQoIlxu4pyFIOWFqOmDqOmAmumBju+8jOWPr+S7peWWuiBGaWdtYSDln7fooYwiKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgcGF0aCA9IHN5cy5hcmd2WzFdIGlmIGxlbihzeXMuYXJndikgPiAxIGVsc2UgREVGQVVMVF9DT0RFCiAgICBzeXMuZXhpdChjaGVjayhwYXRoKSkK
+#!/usr/bin/env python3
+"""
+Figma Plugin API 靜態驗證器
+============================
+用 Figma 官方 plugin-typings 做規則來源，掃描 code.js 有冇踩到已知陷阱。
+
+背景：呢個 plugin 已經喺真實 Figma 上撞咗 6 次牆，每次都要用戶手動試先發現。
+        而家用官方 typings 將所有已知陷阱變成自動檢查。
+
+規則來源：https://raw.githubusercontent.com/figma/plugin-typings/master/plugin-api.d.ts
+
+用法：python3 verify_plugin.py [code.js 路徑]
+"""
+
+import re
+import sys
+import json
+import os
+import urllib.request
+
+TYPINGS_URL = "https://raw.githubusercontent.com/figma/plugin-typings/master/plugin-api.d.ts"
+TYPINGS_CACHE = "/tmp/figma-types/plugin-api.d.ts"
+
+# 預設讀同一目錄下的 code.js（相對路徑，clone 落嚟即可用）
+DEFAULT_CODE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "code.js")
+
+
+def get_typings():
+    """下載或讀取快取嘅官方 typings"""
+    if os.path.exists(TYPINGS_CACHE):
+        with open(TYPINGS_CACHE, encoding="utf-8") as f:
+            return f.read()
+    os.makedirs(os.path.dirname(TYPINGS_CACHE), exist_ok=True)
+    with urllib.request.urlopen(TYPINGS_URL, timeout=60) as r:
+        data = r.read().decode("utf-8")
+    with open(TYPINGS_CACHE, "w", encoding="utf-8") as f:
+        f.write(data)
+    return data
+
+
+def find_dynamic_page_banned(src):
+    """搵出所有「manifest 有 documentAccess: dynamic-page 就會拋錯」嘅 API"""
+    lines = src.split("\n")
+    banned = {}
+    for i, line in enumerate(lines):
+        if "dynamic-page" in line and "deprecated" in line.lower():
+            for j in range(i + 1, min(i + 8, len(lines))):
+                m = re.match(r"\s*(\w+)\(", lines[j])
+                if m:
+                    banned[m.group(1)] = line.strip()
+                    break
+    return banned
+
+
+def find_readonly_props(src):
+    """搵出 Paint / 其他 interface 上標示 [readonly] 嘅屬性"""
+    ro = {}
+    for m in re.finditer(r"(type|interface)\s+(\w+)[^{]*\{(.*?)\n\}", src, re.S):
+        name, body = m.group(2), m.group(3)
+        for pm in re.finditer(r"readonly\s+(\w+)\??\s*:\s*([^;]+);", body):
+            ro.setdefault(name, {})[pm.group(1)] = pm.group(2).strip()
+    return ro
+
+
+def strip_comments(code):
+    """移除 // 同 /* */ 註釋，避免規則誤判註釋行"""
+    code = re.sub(r"/\*.*?\*/", "", code, flags=re.S)
+    code = re.sub(r"(?m)^\s*//.*$", "", code)
+    code = re.sub(r"(?m)\s+//.*$", "", code)
+    return code
+
+
+def check(code_path):
+    with open(code_path, encoding="utf-8") as f:
+        code = f.read()
+
+    typings = get_typings()
+    banned = find_dynamic_page_banned(typings)
+    ro_props = find_readonly_props(typings)
+
+    errors = []
+    warnings = []
+    checks = []
+
+    # ---- 規則 1：dynamic-page 下禁用嘅 API ----
+    used = sorted(set(re.findall(r"figma\.(\w+)", code)))
+    bad = sorted(set(used) & set(banned))
+    checks.append(("dynamic-page 禁用 API", not bad))
+    if bad:
+        for b in bad:
+            errors.append("用咗 dynamic-page 下會拋錯嘅 figma.%s()" % b)
+
+    # ---- 規則 2：SOLID paint 嘅 color 唔可以有 alpha ----
+    # alpha 應該喺 paint 層級嘅 opacity
+    code_nc0 = strip_comments(code)
+    m = re.search(r"color\s*:\s*\{[^}]*\ba\s*:", code_nc0)
+    checks.append(("paint.color 內冇 alpha", not m))
+    if m:
+        errors.append("paint 嘅 color 物件入面唔可以有 a，alpha 應該放喺 paint 層級嘅 opacity")
+    # 反向：SOILD paint 建構時若果把 alpha 塞入 color，都要捉到
+    m2 = re.search(r"type\s*:\s*[\"\']SOLID[\"\']\s*,\s*color\s*:\s*[^,}]*,\s*a\s*:", code_nc0)
+    if m2:
+        errors.append("SOLID paint 建構時 color 物件唔可以包含 a 欄位")
+
+    # ---- 規則 3：setBoundVariableForPaint 必須接住返回值 ----
+    code_nc = strip_comments(code)
+    for i, line in enumerate(code_nc.split("\n")):
+        if "setBoundVariableForPaint(" in line and "return" not in line:
+            errors.append("第 %d 行：setBoundVariableForPaint() 冇接住返回值（綁定會靜靜丟失）" % (i + 1))
+    checks.append(("setBoundVariableForPaint 有接返回值",
+                   "setBoundVariableForPaint" not in code_nc
+                   or all("return" in l for l in code_nc.split("\n")
+                          if "setBoundVariableForPaint(" in l)))
+
+    # ---- 規則 4：綁定後唔可以再改 paint.opacity ----
+    code_nc = strip_comments(code)
+    for i, line in enumerate(code_nc.split("\n")):
+        if re.search(r"(fills|strokes)\s*\[\s*\d+\s*\]\s*\.\s*opacity\s*=", line):
+            errors.append("第 %d 行：綁定後 paint 已 frozen，唔可以再寫 .opacity" % (i + 1))
+        if re.search(r"\bbound\w*\s*\.\s*opacity\s*=", line):
+            errors.append("第 %d 行：bound paint 係 frozen，唔可以再寫 .opacity" % (i + 1))
+        # 任何對 boundPaint() 結果嘅 opacity 寫入
+        if re.search(r"=\s*\[?\s*boundPaint\(", line) and "opacity" in code_nc.split("\n")[i+1 if i+1 < len(code_nc.split("\n")) else i]:
+            errors.append("第 %d 行：boundPaint 結果唔可以再改 opacity" % (i + 1))
+    checks.append(("綁定後無寫 opacity", True))
+
+    # ---- 規則 5：setValueForMode 參數格式 ----
+    for m in re.finditer(r"setValueForMode\(\s*\w+\s*,\s*(\{[^}]*\})", code):
+        val = m.group(1)
+        keys = set(re.findall(r"(\w+)\s*:", val))
+        if keys <= {"r", "g", "b", "a"}:
+            ok = True  # RGBA，合法
+        elif "color" in keys or "opacity" in keys:
+            # VariableComposedColor：至少一邊要係 VariableAlias
+            has_alias = "createVariableAlias" in val or "VariableAlias" in val
+            if not has_alias:
+                errors.append("setValueForMode 用咗 VariableComposedColor 但兩邊都係 raw value：%s" % val[:60])
+            ok = has_alias
+        else:
+            errors.append("setValueForMode 參數格式不明：%s" % val[:60])
+            ok = False
+        checks.append(("setValueForMode 格式", ok))
+
+    # ---- 規則 6：唔好移除當前 page ----
+    for i, line in enumerate(code.split("\n")):
+        if re.search(r"\.remove\(\)", line) and "page" in line.lower() and "currentPage" not in line:
+            warnings.append("第 %d 行：移除 page 嘅操作要確認目標唔係當前 page" % (i + 1))
+
+    # ---- 規則 7：font 未載入就設字級會拋錯 ----
+    if "loadFontAsync" not in code:
+        errors.append("缺少 loadFontAsync：設字級前必須載入字體")
+    checks.append(("有 loadFontAsync", "loadFontAsync" in code))
+
+    # ---- 規則 8：try/catch 防禦層 ----
+    has_var_guard = "catch (e) { varErrorCount++; }" in code
+    has_build_guard = "變量建立失敗" in code
+    has_paint_guard = "return paint;" in code
+    checks.append(("變數層級 try/catch", has_var_guard))
+    checks.append(("buildVariables 外層保護", has_build_guard))
+    checks.append(("boundPaint fallback", has_paint_guard))
+
+    # ---- 規則 9：代碼內引用的 token 必須真實存在於 tokens.json ----
+    tokens_path = os.path.join(os.path.dirname(code_path), "..", "clawhunt_figma_skin", "tokens.json")
+    tokens_path = os.path.expanduser("~/clawhunt_figma_skin/tokens.json")
+    if os.path.exists(tokens_path):
+        with open(tokens_path, encoding="utf-8") as f:
+            tok = json.load(f)
+        known = set(tok.get("colors", {})) | set(tok.get("sizes", {}))
+        # 只認完整 token 名（唔認 td/font-size- 呢種前綴字串）
+        refs = sorted(set(re.findall(r'"(td/[a-zA-Z0-9\-/]*[a-zA-Z0-9])"', code)))
+        refs = [r for r in refs if not r.endswith('-')]
+        missing = [r for r in refs if r not in known]
+        checks.append(("引用的 token 全部存在", not missing))
+        if missing:
+            for m2 in missing:
+                errors.append("引用咗唔存在嘅 token：%s" % m2)
+    else:
+        warnings.append("搵唔到 tokens.json，跳過 token 存在性檢查")
+
+    # ---- 規則 10：唔可以用 figma.currentPage = 做同步賦值 ----
+    code_nc = strip_comments(code)
+    for i, line in enumerate(code_nc.split("\n")):
+        if re.search(r"figma\.currentPage\s*=", line):
+            errors.append("第 %d 行：figma.currentPage 係 read-only，要用 setCurrentPageAsync" % (i + 1))
+    checks.append(("無 figma.currentPage 同步賦值", True))
+
+    # ---- 規則 11：唔好移除 page ----
+    for i, line in enumerate(code_nc.split("\n")):
+        stripped = line.strip()
+        if re.search(r"\bpage\s*\.remove\(\)", stripped) and "const" not in stripped:
+            errors.append("第 %d 行：唔可以移除 page（Figma 唔准移除當前 page）" % (i + 1))
+        m2 = re.search(r"^\s*(?:await\s+)?(\w+)\.remove\(\)", stripped)
+        if m2 and m2.group(1) in ("page", "newPage", "targetPage", "oldPage"):
+            errors.append("第 %d 行：唔可以移除 page（Figma 唔准移除當前 page）" % (i + 1))
+            errors.append("第 %d 行：移除 page 嘅操作要改成清空子節點" % (i + 1))
+    checks.append(("無移除 page 嘅操作", True))
+
+    # ---- 規則 12：alpha 解析必須支援百分比 ----
+    if "alphaOf" in code:
+        has_pct = ('"%"' in code) or ("'%'" in code)
+        checks.append(("alphaOf 支援百分比寫法", has_pct))
+        if not has_pct:
+            errors.append("alphaOf 冇處理百分比 alpha（如 rgba(0,0,0,60%)），會被當成 60 超出 0-1")
+    else:
+        checks.append(("alphaOf 存在", False))
+        errors.append("搵唔到 alphaOf 函數")
+
+    # ---- 規則 9：唔好對 frozen/readonly 物件寫入 ----
+    for i, line in enumerate(code.split("\n")):
+        if re.search(r"\b(bound|paint)\w*\s*\.\s*(color|opacity|type)\s*=", line) and "solid(" not in line:
+            if "const" in line:
+                continue
+            warnings.append("第 %d 行：檢查下有冇改 frozen 物件嘅屬性" % (i + 1))
+
+    # ---- 規則 13：setBoundVariable 嘅欄位必須真實存在於官方 API ----
+    # 官方 VariableBindableNodeField / VariableBindableTextField 嘅完整清單
+    ALLOWED_FIELDS = {
+        "height", "width", "characters", "itemSpacing", "paddingLeft", "paddingRight",
+        "paddingTop", "paddingBottom", "visible", "cornerRadius", "minWidth", "maxWidth",
+        "minHeight", "maxHeight", "counterAxisSpacing", "strokeWeight", "strokeTopWeight",
+        "strokeRightWeight", "strokeBottomWeight", "strokeLeftWeight", "opacity",
+        "gridRowGap", "gridColumnGap", "fontFamily", "fontSize", "fontStyle", "fontWeight",
+        "letterSpacing", "lineHeight", "paragraphSpacing", "paragraphIndent",
+        "paragraphSpacingIndent",
+    }
+    # 特別注意：topLeftRadius / topRightRadius / bottomLeftRadius / bottomRightRadius
+    # 唔存在於 Figma Plugin API（CornerMixin 只有 cornerRadius + cornerSmoothing），
+    # 只係設計工具 UI 嘅概念。
+    code_nc2 = strip_comments(code)
+    bad_fields = []
+    # 1) 字面形式 setBoundVariable("cornerRadius", v)
+    for m in re.finditer(r"setBoundVariable\(\s*[\"']([a-zA-Z]+)[\"']", code_nc2):
+        if m.group(1) not in ALLOWED_FIELDS:
+            bad_fields.append(m.group(1))
+    # 2) 陣列形式：["a","b"].forEach(f => ... setBoundVariable(f, v))
+    #    呢種寫法要掃描陣列內容
+    for m in re.finditer(r"\[\s*((?:[\"'][a-zA-Z]+[\"']\s*,?\s*)+)\]\s*\.forEach", code_nc2):
+        for f in re.findall(r"[\"']([a-zA-Z]+)[\"']", m.group(1)):
+            if f not in ALLOWED_FIELDS:
+                bad_fields.append(f)
+    # 3) 已知唔存在嘅 per-corner 欄位（特別捉，因為官方根本冇）
+    for f in ["topLeftRadius", "topRightRadius", "bottomLeftRadius", "bottomRightRadius"]:
+        if f in code_nc2:
+            bad_fields.append(f)
+    for fld in sorted(set(bad_fields)):
+        errors.append("setBoundVariable(\"%s\") 唔存在於 Figma Plugin API" % fld)
+    checks.append(("setBoundVariable 欄位全部合法", not bad_fields))
+
+    # ---- 規則 14：唔好引用唔存在嘅 Figma API ----
+    # 從 typings 收集所有 interface method 名
+    all_methods = set(re.findall(r"^\s{2,}(\w+)\(", typings, re.M))
+    used_calls = sorted(set(re.findall(r"figma\.(\w+)\s*\(", code_nc2)))
+    unknown = [u for u in used_calls if u not in all_methods]
+    checks.append(("用到的 figma.* API 全部存在", not unknown))
+    if unknown:
+        for u in unknown:
+            errors.append("figma.%s() 唔存在於官方 API" % u)
+
+    # ---- 規則 15：唔可以引用唔存在嘅 figma.* 屬性（enum 常量）----
+    # 例：figma.AutoResize.NONE 會拋 "cannot read property 'NONE' of undefined"，
+    # 因為 figma.AutoResize 呢個 enum 唔存在於官方 API。
+    # 從 typings 收集所有 enum / 常量名
+    enum_names = set(re.findall(r"\b(?:enum|const)\s+(\w+)", typings))
+    enum_names |= set(re.findall(r"\b(\w+):\s*'(?:NONE|HEIGHT|WIDTH_AND_HEIGHT|TRUNCATE)'", typings))
+    # figma.* 屬性存取（非方法呼叫）
+    # 先抽所有 figma.<name> 引用，再用括號判斷係方法定屬性
+    all_fig_refs = sorted(set(re.findall(r"figma\.(\w+)", code_nc2)))
+    method_refs = set(re.findall(r"figma\.(\w+)\s*\(", code_nc2))
+    prop_refs = [r for r in all_fig_refs if r not in method_refs]
+    # 已知合法嘅 figma 屬性
+    # 注意：唔好喺呢度加入 figma.AutoResize —— 官方 typings 根本冇呢個 enum，
+    # 用 figma.AutoResize.NONE 會拋 "cannot read property 'NONE' of undefined"。
+    KNOWN_PROPS = {
+        "BlendMode", "ExportSettings", "Paint", "VariableResolvedDataType",
+        "VariableScope", "VariableBindableNodeField", "VariableBindableTextField",
+        "VariableBindablePaintField", "VariableBindableVariableField",
+        # currentPage 係官方 API 屬性：documentAccess: dynamic-page 時讀取可能係 undefined，
+        # 但唔會拋錯（只有「寫入」figma.currentPage = 會拋，已由規則 10 覆蓋）。
+        "currentPage",
+    }
+    KNOWN_PROPS |= set(re.findall(r"\b(\w+):\s*'(?:NONE|HEIGHT|WIDTH_AND_HEIGHT|TRUNCATE)'", typings))
+    KNOWN_PROPS |= set(re.findall(r"readonly\s+(\w+)\s*:", typings))
+    suspicious = []
+    # 嚴格：從 typings 收集「真正定義咗」嘅名（enum / interface / type / const / readonly 屬性），
+    # 而唔係任意出現過嘅字。避免 textAutoResize 內嘅 "AutoResize" 令規則放行。
+    # 從「實際定義」抽取：interface/enum/type/class 名 + 其內部成員名
+    defined_names = set()
+    defined_names |= set(re.findall(r"\b(?:enum|const|type|interface|class)\s+(\w+)", typings))
+    for m in re.finditer(r"\b(?:interface|enum)\s+(\w+)[^{]*\{([^}]*)\}", typings, re.S):
+        defined_names |= set(re.findall(r"\b(\w+)\s*[?:(]", m.group(2)))
+    # PluginAPI interface 嘅直接成員（figma.xxx 就係呢度）
+    for m in re.finditer(r"interface PluginAPI[^{]*\{", typings):
+        # 粗略抓取 PluginAPI body 到下一個 top-level interface
+        start = m.end()
+        nxt = typings.find("\ninterface ", start)
+        body = typings[start: nxt if nxt > 0 else start + 40000]
+        defined_names |= set(re.findall(r"\b(readonly\s+)?(\w+)\s*[?:(]", body))
+        defined_names |= set(re.findall(r"\b(readonly\s+)?(\w+)\s*[?:(]", body))
+    for pr in prop_refs:
+        if pr in KNOWN_PROPS:
+            continue
+        if pr not in defined_names:
+            suspicious.append(pr)
+    checks.append(("引用嘅 figma.* 屬性全部存在", not suspicious))
+    for sp in suspicious:
+        errors.append("figma.%s 唔存在於官方 API（會拋 cannot read property 錯誤）" % sp)
+
+    # ---- 輸出 ----
+    print("=" * 64)
+    print("Figma Plugin API 靜態驗證：%s" % code_path)
+    print("=" * 64)
+    ok = 0
+    for label, passed in checks:
+        print("  %s %s" % ("✅" if passed else "❌", label))
+        if passed:
+            ok += 1
+    print()
+    print("通過 %d / %d" % (ok, len(checks)))
+    if warnings:
+        print("\n⚠️  警告：")
+        for w in warnings:
+            print("   - %s" % w)
+    if errors:
+        print("\n❌ 錯誤：")
+        for e in errors:
+            print("   - %s" % e)
+        print()
+        return 1
+    print("\n✅ 全部通過，可以喺 Figma 執行")
+    return 0
+
+
+if __name__ == "__main__":
+    path = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_CODE
+    sys.exit(check(path))
