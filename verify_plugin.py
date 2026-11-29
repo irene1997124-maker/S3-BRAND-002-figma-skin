@@ -160,7 +160,7 @@ def check(code_path):
     checks.append(("boundPaint fallback", has_paint_guard))
 
     # ---- 規則 9：代碼內引用的 token 必須真實存在於 tokens.json ----
-    tokens_path = os.path.join(os.path.dirname(code_path), "..", "clawhunt_figma_skin", "tokens.json")
+    tokens_path = os.path.join(os.path.dirname(code_path), "..", "clawhunt_figma_skin", "03-tokens.json")
     tokens_path = os.path.expanduser("~/clawhunt_figma_skin/tokens.json")
     if os.path.exists(tokens_path):
         with open(tokens_path, encoding="utf-8") as f:
