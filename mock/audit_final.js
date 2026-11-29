@@ -1,1 +1,58 @@
-Y29uc3QgeyBjYWxscyB9ID0gcmVxdWlyZSgnLi9tb2NrMi5qcycpOwpjb25zdCBmcz1yZXF1aXJlKCdmcycpLCB2bT1yZXF1aXJlKCd2bScpOwpjb25zdCBmaWdtYT1nbG9iYWwuZmlnbWE7IGZpZ21hLmNvbW1hbmQ9J2J1aWxkLXNraW5zJzsKY29uc3QgY3R4PXtmaWdtYSxjb25zb2xlLHNldFRpbWVvdXQsUHJvbWlzZSxyZXF1aXJlfTsgY3R4Lmdsb2JhbFRoaXM9Y3R4Owp2bS5jcmVhdGVDb250ZXh0KGN0eCk7CnZtLnJ1bkluQ29udGV4dChmcy5yZWFkRmlsZVN5bmMocHJvY2Vzcy5lbnYuSE9NRSsnL2NsYXdodW50X2ZpZ21hX3NraW4vcGx1Z2luL2NvZGUuanMnLCd1dGY4JyksY3R4LHtmaWxlbmFtZTonY29kZS5qcyd9KTsKc2V0VGltZW91dCgoKT0+ewogIGNvbnN0IFY9ZmlnbWEudmFyaWFibGVzLnZhcnM7CiAgY29uc3QgYWxsUGFnZXM9ZmlnbWEucm9vdC5maW5kQ2hpbGRyZW4oKCk9PnRydWUpOwogIGNvbnN0IGZyYW1lcz1bXTsgYWxsUGFnZXMuZm9yRWFjaChwZz0+KHBnLmNoaWxkcmVufHxbXSkuZm9yRWFjaChjPT57IGlmKGMudHlwZT09PSdGUkFNRScgJiYgL15cZFxkIC8udGVzdChjLm5hbWUpKSBmcmFtZXMucHVzaChjKTsgfSkpOwogIGNvbnN0IHBhZ2VzPWZpZ21hLnJvb3QuZmluZENoaWxkcmVuKCgpPT50cnVlKTsKICBsZXQgcGFzcz0wLCBmYWlsPVtdOwogIGNvbnN0IGNoaz0oYyxsKT0+eyBpZihjKSBwYXNzKys7IGVsc2UgZmFpbC5wdXNoKGwpOyB9OwoKICBjaGsoVi5maWx0ZXIodj0+di50eXBlPT09J0NPTE9SJykubGVuZ3RoPT09MTI1LCcxMjUgQ09MT1Ig6K6K6YePJyk7CiAgY2hrKFYuZmlsdGVyKHY9PnYudHlwZT09PSdGTE9BVCcpLmxlbmd0aD09PTY0LCc2NCBGTE9BVCDororph48nKTsKICBjaGsoVi5ldmVyeSh2PT5PYmplY3Qua2V5cyh2LnZhbHVlc0J5TW9kZSkubGVuZ3RoPjApLCfmiYDmnInororph4/mnInlgLwnKTsKICAvLyBhbHBoYSDlhajpg6jlkIjms5UKICBsZXQgYmFkQWxwaGE9MDsKICBWLmZpbHRlcih2PT52LnR5cGU9PT0nQ09MT1InKS5mb3JFYWNoKHY9PnsgY29uc3QgdmFsPXYudmFsdWVzQnlNb2RlWydNMSddOwogICAgaWYodmFsLmEhPT11bmRlZmluZWQgJiYgKHZhbC5hPDB8fHZhbC5hPjEpKSB7IGJhZEFscGhhKys7IGNvbnNvbGUubG9nKCcgIOKdjCBhbHBoYSDotornlYw6Jyx2Lm5hbWUsdmFsLmEpOyB9IH0pOwogIGNoayhiYWRBbHBoYT09PTAsJ+aJgOaciSBhbHBoYSDllrogMC0xJyk7CiAgY2hrKGZyYW1lcy5sZW5ndGg9PT0xMiwnMTIg5YCL57WE5Lu255Wr5p2/Jyk7CiAgY2hrKHBhZ2VzLmxlbmd0aD09PTEsJzEg5YCLIHBhZ2UnKTsKICAvLyDmjInpiJUgMTYg5a+m5L6LCiAgY29uc3QgYnRuPWZyYW1lcy5maW5kKGY9PmYubmFtZS5zdGFydHNXaXRoKCcwMScpKTsKICBjb25zdCBhbGxLaWRzPVtdOyAoZnVuY3Rpb24gd2FsayhuKXsgKG4uY2hpbGRyZW58fFtdKS5mb3JFYWNoKGM9PnsgYWxsS2lkcy5wdXNoKGMpOyB3YWxrKGMpOyB9KTsgfSkoYnRuKTsKICBjb25zdCBpbnN0PWFsbEtpZHMuZmlsdGVyKGM9PmMudHlwZT09PSdGUkFNRScmJmMubmFtZS5pbmNsdWRlcygnIMK3ICcpKTsKICBjaGsoaW5zdC5sZW5ndGg9PT0xNiwn5oyJ6YiVIDE2IOWvpuS+iycpOwogIGNoayhuZXcgU2V0KGluc3QubWFwKGM9PmMubmFtZS5zcGxpdCgnIMK3ICcpWzBdKSkuc2l6ZT09PTQsJ+aMiemIlSA0IOiuiumrlCcpOwogIGNoayhuZXcgU2V0KGluc3QubWFwKGM9PmMubmFtZS5zcGxpdCgnIMK3ICcpWzFdKSkuc2l6ZT09PTQsJ+aMiemIlSA0IOaFiycpOwogIC8vIOavj+eVq+adv+aomeiouwogIGZyYW1lcy5mb3JFYWNoKGY9PnsKICAgIGNvbnN0IGE9Zi5jaGlsZHJlbi5maW5kKGM9PmMubmFtZT09PSfororph4/mqJnoqLsnKTsKICAgIGNvbnN0IGQ9Zi5jaGlsZHJlbi5maW5kKGM9PmMubmFtZT09PSfoiIcgVERlc2lnbiDpu5joqo3mqKPlvI/nmoTlt67nlbDoqqrmmI4nKTsKICAgIGNoayghIWEmJmEuY2hpbGRyZW4uZmlsdGVyKGM9PmMubmFtZS5zdGFydHNXaXRoKCfororph48gJykpLmxlbmd0aD4wLCBmLm5hbWUrJyDmnInororph4/mqJnoqLsnKTsKICAgIGNoayghIWQmJmQuY2hpbGRyZW4uZmlsdGVyKGM9PmMubmFtZS5zdGFydHNXaXRoKCflt67nlbAgJykpLmxlbmd0aD4wLCBmLm5hbWUrJyDmnInlt67nlbDoqqrmmI4nKTsKICB9KTsKICAvLyDmqJnoqLvlvJXnlKjlmIXororph4/lhajpg6jlrZjlnKgKICBjb25zdCBuYW1lcz1uZXcgU2V0KFYubWFwKHY9PnYubmFtZSkpOwogIGxldCBiYWQ9MDsKICBmcmFtZXMuZm9yRWFjaChmPT57IGNvbnN0IGE9Zi5jaGlsZHJlbi5maW5kKGM9PmMubmFtZT09PSfororph4/mqJnoqLsnKTsgaWYoIWEpIHJldHVybjsKICAgIGEuY2hpbGRyZW4uZmlsdGVyKGM9PmMubmFtZS5zdGFydHNXaXRoKCfororph48gJykpLmZvckVhY2goYz0+eyBjb25zdCBubT1jLmNoYXJhY3RlcnMucmVwbGFjZSgnwrcgJywnJyk7CiAgICAgIGlmKCFuYW1lcy5oYXMobm0pKXtiYWQrKztjb25zb2xlLmxvZygnICDinYwg5byV55So5LiN5a2Y5Zyo6K6K6YePOicsbm0pO30gfSk7IH0pOwogIGNoayhiYWQ9PT0wLCfmqJnoqLvlvJXnlKjlhajpg6jnnJ/lr6blrZjlnKgnKTsKICAvLyDpm7bmnKrntoHlrprvvIjmloflrZflnovmjInpiJXliLvmhI/nlZnnmb3vvIkKICBsZXQgcmF3PTAsIHJhd05hbWVzPXt9OwogIGNvbnN0IHdhbGs9bj0+eyBpZihBcnJheS5pc0FycmF5KG4uZmlsbHMpJiZuLmZpbGxzLmxlbmd0aCkgbi5maWxscy5mb3JFYWNoKHA9PnsgaWYoIXAuYm91bmRWYXJpYWJsZXMpe3JhdysrO3Jhd05hbWVzW24ubmFtZV09KHJhd05hbWVzW24ubmFtZV18fDApKzE7fSB9KTsKICAgIChuLmNoaWxkcmVufHxbXSkuZm9yRWFjaCh3YWxrKTsgfTsKICBmcmFtZXMuZm9yRWFjaCh3YWxrKTsKICBjb25zdCBpbnRlbnRpb25hbD1PYmplY3QuZW50cmllcyhyYXdOYW1lcykuZmlsdGVyKChba10pPT4hay5zdGFydHNXaXRoKCfmloflrZcgwrcgJykpOwogIGNoayhpbnRlbnRpb25hbC5sZW5ndGg9PT0wLCfpmaTmloflrZflnovmjInpiJXlpJblhajpg6jntoHlrprororph48nKTsKICBpZihpbnRlbnRpb25hbC5sZW5ndGgpIGNvbnNvbGUubG9nKCcgIOacque2gTonLEpTT04uc3RyaW5naWZ5KGludGVudGlvbmFsKSk7CgogIGNvbnNvbGUubG9nKCdcbj09PSDmnIDntYLlr6noqIggPT09Jyk7CiAgY29uc29sZS5sb2coJ+mAmumBjicsIHBhc3MsICfpoIUgfCcsIGZhaWwubGVuZ3RoPyAn5aSx5pWXOiAnK2ZhaWwuam9pbignLCAnKSA6ICfinIUg5YWo6YOo6YCa6YGOJyk7CiAgY29uc29sZS5sb2coJ+iuiumHjzonLCBjYWxscy5jcmVhdGVWYXJpYWJsZSwgJ3wg57aB5a6aOicsIGNhbGxzLnNldEJvdW5kVmFyaWFibGUsICcrJywgY2FsbHMuc2V0Qm91bmRWYXJpYWJsZUZvclBhaW50KTsKfSwgOTAwKTsK
+const { calls } = require('./mock2.js');
+const fs=require('fs'), vm=require('vm');
+const figma=global.figma; figma.command='build-skins';
+const ctx={figma,console,setTimeout,Promise,require}; ctx.globalThis=ctx;
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(process.env.HOME+'/clawhunt_figma_skin/plugin/code.js','utf8'),ctx,{filename:'code.js'});
+setTimeout(()=>{
+  const V=figma.variables.vars;
+  const allPages=figma.root.findChildren(()=>true);
+  const frames=[]; allPages.forEach(pg=>(pg.children||[]).forEach(c=>{ if(c.type==='FRAME' && /^\d\d /.test(c.name)) frames.push(c); }));
+  const pages=figma.root.findChildren(()=>true);
+  let pass=0, fail=[];
+  const chk=(c,l)=>{ if(c) pass++; else fail.push(l); };
+
+  chk(V.filter(v=>v.type==='COLOR').length===125,'125 COLOR 變量');
+  chk(V.filter(v=>v.type==='FLOAT').length===64,'64 FLOAT 變量');
+  chk(V.every(v=>Object.keys(v.valuesByMode).length>0),'所有變量有值');
+  // alpha 全部合法
+  let badAlpha=0;
+  V.filter(v=>v.type==='COLOR').forEach(v=>{ const val=v.valuesByMode['M1'];
+    if(val.a!==undefined && (val.a<0||val.a>1)) { badAlpha++; console.log('  ❌ alpha 越界:',v.name,val.a); } });
+  chk(badAlpha===0,'所有 alpha 喺 0-1');
+  chk(frames.length===12,'12 個組件畫板');
+  chk(pages.length===1,'1 個 page');
+  // 按鈕 16 實例
+  const btn=frames.find(f=>f.name.startsWith('01'));
+  const allKids=[]; (function walk(n){ (n.children||[]).forEach(c=>{ allKids.push(c); walk(c); }); })(btn);
+  const inst=allKids.filter(c=>c.type==='FRAME'&&c.name.includes(' · '));
+  chk(inst.length===16,'按鈕 16 實例');
+  chk(new Set(inst.map(c=>c.name.split(' · ')[0])).size===4,'按鈕 4 變體');
+  chk(new Set(inst.map(c=>c.name.split(' · ')[1])).size===4,'按鈕 4 態');
+  // 每畫板標註
+  frames.forEach(f=>{
+    const a=f.children.find(c=>c.name==='變量標註');
+    const d=f.children.find(c=>c.name==='與 TDesign 默認樣式的差異說明');
+    chk(!!a&&a.children.filter(c=>c.name.startsWith('變量 ')).length>0, f.name+' 有變量標註');
+    chk(!!d&&d.children.filter(c=>c.name.startsWith('差異 ')).length>0, f.name+' 有差異說明');
+  });
+  // 標註引用嘅變量全部存在
+  const names=new Set(V.map(v=>v.name));
+  let bad=0;
+  frames.forEach(f=>{ const a=f.children.find(c=>c.name==='變量標註'); if(!a) return;
+    a.children.filter(c=>c.name.startsWith('變量 ')).forEach(c=>{ const nm=c.characters.replace('· ','');
+      if(!names.has(nm)){bad++;console.log('  ❌ 引用不存在變量:',nm);} }); });
+  chk(bad===0,'標註引用全部真實存在');
+  // 零未綁定（文字型按鈕刻意留白）
+  let raw=0, rawNames={};
+  const walk=n=>{ if(Array.isArray(n.fills)&&n.fills.length) n.fills.forEach(p=>{ if(!p.boundVariables){raw++;rawNames[n.name]=(rawNames[n.name]||0)+1;} });
+    (n.children||[]).forEach(walk); };
+  frames.forEach(walk);
+  const intentional=Object.entries(rawNames).filter(([k])=>!k.startsWith('文字 · '));
+  chk(intentional.length===0,'除文字型按鈕外全部綁定變量');
+  if(intentional.length) console.log('  未綁:',JSON.stringify(intentional));
+
+  console.log('\n=== 最終審計 ===');
+  console.log('通過', pass, '項 |', fail.length? '失敗: '+fail.join(', ') : '✅ 全部通過');
+  console.log('變量:', calls.createVariable, '| 綁定:', calls.setBoundVariable, '+', calls.setBoundVariableForPaint);
+}, 900);
