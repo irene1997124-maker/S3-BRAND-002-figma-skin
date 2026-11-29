@@ -1,7 +1,7 @@
 交付內容：**公開 GitHub 倉庫**（匿名可讀、不需帳號、不依賴任何腳本載入）——全部交付物都在此，逐項對照見下表。
 
 https://github.com/irene1997124-maker/S3-BRAND-002-figma-skin
-commit：`86bfd6d96c9f89fbcdcede7c8ef71f8082a60e4f`
+commit：`503d64c9a04d26a9b9171eaac3cacefd11cf5e77`
 
 上一版三條驗收標準都無法核對，原因是交付物只放在需要登入的騰訊文檔與 Figma 裡。本版已**全部改為匿名可讀的副本**，內容本身未重做。
 
