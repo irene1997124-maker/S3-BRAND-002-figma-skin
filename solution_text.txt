@@ -1,1 +1,156 @@
-5Lqk5LuY5YWn5a6577yaKirlt7Llu7rnq4vnmoQgRmlnbWEg6Kit6KiI5qqUKirjgIzmnIPlk6HnqbrplpPlubPlj7Agwrcg57WE5Lu255qu6Iaa56i/IHYx44CN77yI5qqU5qGIIGtleSBgeEhDRDEwSnl4R3BUT2gyMWcxVTBDQ2DvvInvvIxwYWdl44CM57WE5Lu255qu6Iaa56i/IHYx44CN5YWnICoqMTMg5YCL55Wr5p2/5bey5YWo6YOo5bu656uLKirvvIgxIOWAi+WwgemdoiArIDEyIOmhnue1hOS7tuWQhOS4gOWAi+eNqOeri+eVq+adv++8ieOAguS7peS4i+S/guipsuaqlOahiOWYheWujOaVtOWFp+WuueiqquaYjuiIh+aguOWwjeaWueazleOAggoK5LiA44CB5Lqk5LuY54mp5L2N572uCgpGaWdtYSDntYTku7bpoIHvvIjlkKvlhajpg6jni4DmhYvvvInvvJpodHRwczovL3d3dy5maWdtYS5jb20vZGVzaWduL3hIQ0QxMEp5eEdwVE9oMjFnMVUwQ0MveO+8iOaqlOahiCBrZXkgYHhIQ0QxMEp5eEdwVE9oMjFnMVUwQ0Ng77yM5YWx5Lqr5qyK6ZmQ54K65Lu75L2V5pyJ6YCj57WQ6ICF5Y+v5qqi6KaW77yJCuW3rueVsOiqquaYjuaWh+aqlO+8mmh0dHBzOi8vZG9jcy5xcS5jb20vZG9jL0RabmhtV1dKTFpuSmljWGh5Cumboue3mumpl+itieadkOaWme+8mmh0dHBzOi8vZG9jcy5xcS5jb20vZG9jdW1lbnQvRFpuZDVRMU5TVlZWUVIwTksK6Kit6KiI6aCQ6Ka977yIMTIg55Wr5p2/5riy5p+T5ZyW77yJ77yaaHR0cHM6Ly9kb2NzLnFxLmNvbS9kb2MvRFprWjRVbmRoYUZwdmEydHoKCkZpZ21hIOaqlOahiOWFp+WQq+S4gOWAiyBwYWdl44CM57WE5Lu255qu6Iaa56i/IHYx44CN77yM5YWn5pyJIDEzIOWAi+eVq+adv++8muWwgemdoiArIDEyIOmhnue1hOS7tuWQhOS4gOWAi+eNqOeri+eVq+adv+OAguWPpuW7uueri+WFqeWAiyBGaWdtYSBWYXJpYWJsZSBDb2xsZWN0aW9uIOKAlOKAlCDjgIxURGVzaWduIOiJsuadv+OAje+8iDEyNSDlgIsgQ09MT1Ig6K6K6YeP77yJ6IiH44CMVERlc2lnbiDlsLrlr7jjgI3vvIg2NCDlgIsgRkxPQVQg6K6K6YeP77yJ77yM5YWo6YOo5ZG95ZCN54K6IHRkLzx0b2tlbiDlkI0+77yM5L6L5aaCIHRkL2JyYW5kLWNvbG9yLTfjgIIKCuS6jOOAgUFDMe+8mjEyIOmhnue1hOS7tuWcqCBGaWdtYSDkuK3lkITmnInnjajnq4vnlavmnb/vvIzmjInpiJXlm5vmhYvpvYrlhagKCkZpZ21hIOaqlOahiOWFp+WFsSAxMyDlgIvnlavmnb/vvJoxIOWAi+WwgemdoiArIDEyIOWAi+e1hOS7tueVq+adv++8jOavj+WAi+e1hOS7tuS9lOS4gOWAi+eNqOeri+eVq+adv++8iDc2MHB4IOWvrO+8ie+8jOeVq+adv+WQjeeoseWmguS4i++8mgoKMDEg5oyJ6YiVIMK3IDAyIOWWruWFg+agvCDCtyAwMyDmqJnnsaQgwrcgMDQg5qWt5YuZ5Y2h54mHIMK3IDA1IOW9iOeql+iIh+WLleS9nOmdouadvyDCtyAwNiDovJXmj5DnpLogwrcgMDcg6Ly45YWl5qGG6IiH6KGo5Zau6aCFIMK3IDA4IOmBuOmgheWNoSDCtyAwOSDlsI7oiKrmrIQgwrcgMTAg5bqV6YOo5qiZ57Gk5qyEIMK3IDExIOW+veaomSDCtyAxMiDnqbrmhYvvvIjlkITnlavmnb/ni4DmhYvlr6bkvovopovkuIvooajvvIkKCuS4ieOAgUFDMu+8muavj+WAi+e1hOS7tueahOaomeiou+mDveWIl+WHuuaJgOeUqOiuiumHj+WQjQoK5q+P5YCL57WE5Lu255Wr5p2/5YWn5ZCr5LiA5YCL44CM5omA55So6K6K6YeP5ZCN44CN5qiZ6Ki75aGK77yM6YCQ6aCF5YiX5Ye66Kmy57WE5Lu25a+m6Zqb57aB5a6a55qEIEZpZ21hIOiuiumHj++8jOaVuOmHj+WmguS4i++8muaMiemIlSAyMCDpoIXjgIHllq7lhYPmoLwgMTMg6aCF44CB5qiZ57GkIDE5IOmgheOAgealreWLmeWNoeeJhyAxNiDpoIXjgIHlvYjnqpfoiIfli5XkvZzpnaLmnb8gMTQg6aCF44CB6LyV5o+Q56S6IDE0IOmgheOAgei8uOWFpeahhuiIh+ihqOWWrumghSAxMyDpoIXjgIHpgbjpoIXljaEgMTEg6aCF44CB5bCO6Iiq5qyEIDExIOmgheOAgeW6lemDqOaomeexpOashCAxMCDpoIXjgIHlvr3mqJkgMTIg6aCF44CB56m65oWL57WE5Lu2IDEzIOmghe+8iOWFsSAxNjYg6aCF77yJ44CCCgrmqJnoqLvlhaflrrnoiIfnlavpnaLlr6bpmpvntoHlrprkuIDoh7Qg4oCU4oCUIOeVq+mdouWFp+avj+WAi+evgOm7nueahOWhq+WFheiJsuOAgeaWh+Wtl+iJsuOAgeWtl+e0muOAgeWck+inkuOAgemWk+i3neWFqOmDqOe2geWumuWIsOWwjeaHieiuiumHj++8jOS4jeaYr+Wvq+atu+eahOiJsuWAvOOAggoKCkZpZ21hIOaqlOahiOWFpyAxMyDlgIvnlavmnb/muIXllq4KCnBhZ2XjgIzntYTku7bnmq7ohprnqL8gdjHjgI3lhaflhbEgMTMg5YCL55Wr5p2/77yaKioxIOWAi+WwgemdoiBDb3ZlciArIDEyIOWAi+e1hOS7tueVq+advyoq77yM5q+P5YCL57WE5Lu26aGe5Yil5ZCE5L2U5LiA5YCL542o56uL55Wr5p2/77yINzYwcHgg5a+s77yJ44CC5LiL6KGo54K6IDEyIOWAi+e1hOS7tueVq+adv+Wvpumam+W7uueri+eahOWFt+WQjeeLgOaFi+WvpuS+i++8iOWPr+WcqCBMYXllcnMg6Z2i5p2/6YCQ5YCL6bue6ZaL77yJ44CCCgp8IOeVq+advyB8IEZpZ21hIOWFp+WFt+WQjeeLgOaFi+WvpuS+iyB8IOiuiumHj+mgheaVuCB8CnwtLS18LS0tfC0tLXwKfCAwMSDmjInpiJUgQnV0dG9uIHwg5Li76KaBwrfmrKHopoHCt+aWh+Wtl8K35Y2x6ZqqIMOXIOm7mOiqjcK35oyJ5LiLwrfnpoHnlKjCt+WKoOi8ie+8iDE2IOWvpuS+i++8iSB8IDIwIHwKfCAwMiDllq7lhYPmoLwgQ2VsbCB8IOacg+WToeetiee0muasiuebiuiqquaYjiDCtyDlubTluqblkIjntITnuozmnJ8gwrcg5bey5YGc55So55qE5Yqf6IO96aCFIHwgMTMgfAp8IDAzIOaomeexpCBUYWcgfCA1IOiqnue+qeiJsu+8iOm7mOiqjcK35Li76KaBwrfljbHpmqrCt+itpuekusK35oiQ5Yqf77yJw5cg5re65bqVwrfmt7HlupXCt+aPj+mCiu+8iDE1IOWvpuS+i++8iSB8IDE5IHwKfCAwNCDmpa3li5nljaHniYcgQnVzaW5lc3NDYXJkIHwg5rS75YuV5Y2hIMK3IOS+m+mcgOWNoSDCtyDmnIPlk6HljaEgfCAxNiB8CnwgMDUg5b2I56qX6IiH5YuV5L2c6Z2i5p2/IERpYWxvZyAvIEFjdGlvblNoZWV0IHwg56K66KqN5b2I56qX77yI5qiZ6aGMwrflhaflrrnCt+WPlua2iMK356K66KqN77yJwrcg5YuV5L2c6Z2i5p2/IHwgMTQgfAp8IDA2IOi8leaPkOekuiBUb2FzdCB8IFRvYXN0IOaWh+WtlyDCtyBUb2FzdCDmiJDlip8gwrcgVG9hc3Qg5aSx5pWXIHwgMTQgfAp8IDA3IOi8uOWFpeahhuiIh+ihqOWWrumghSBJbnB1dCAvIEZvcm1JdGVtIHwg6KGo5Zau6aCFIOm7mOiqjcK36IGa54Smwrfloavlr6vCt+WgsemMryArIOihqOWWruaomeexpOiIh+W/heWhq+aomeiomCB8IDEzIHwKfCAwOCDpgbjpoIXljaEgVGFicyB8IOS4i+WIkue3muWeiyDCtyDliIbmrrXlnovvvIjlkITlm5vpoIHnsL0gKyDpgbjkuK3mjIfnpLrlmajvvIkgfCAxMSB8CnwgMDkg5bCO6Iiq5qyEIE5hdkJhciB8IOWwjuiIquashO+8iOWvpuW6le+8icK3IOWwjuiIquashCDCtyDpgI/mmI7lupUgfCAxMSB8CnwgMTAg5bqV6YOo5qiZ57Gk5qyEIFRhYkJhciB8IOW6lemDqOaomeexpOashO+8iOWbm+mggemghe+8jOWcluekuiArIOaWh+Wtl++8iSB8IDEwIHwKfCAxMSDlvr3mqJkgQmFkZ2UgfCDntIXpu54gwrcg5pW45a2X5b695qiZIMK3IOaomeexpCB8IDEyIHwKfCAxMiDnqbrmhYvntYTku7YgRW1wdHkgfCDnqbrmhYvpnaLmnb/vvIjmj5LnlavkvZTkvY3Ct+aomemhjMK35o+P6L+w77yJwrcg5oyJ6YiVIHwgMTMgfAp8IDAwIOWwgemdoiBDb3ZlciB8IOWwgemdoumgge+8iOS6pOS7mOiqquaYjiArIDEyIOmhnue1hOS7tue0ouW8le+8iSB8IOKAlCB8CnwgKirlkIjoqIgqKiB8ICoqMTMg5YCL55Wr5p2/77yI5bCB6Z2iICsgMTIg57WE5Lu277yJKiogfCAqKjE2NioqIHwKCuaMiemIleWbm+aFi+eahOiuiumHj+WwjeeFpwoKQUMxIOimgeaxguaMiemIleWbm+aFi+m9iuWFqOS4lOeLgOaFi+W3rueVsOWPqueUseiuiumHj+WIh+aPm++8iOS4jeaUuee1kOani++8ie+8jOmAkOaFi+WwjeaHie+8mgoK77yI5Y2x6Zqq6K6K6auU5bCN5oeJIHRkL2Vycm9yLWNvbG9yLTcgLyB0ZC9lcnJvci1jb2xvci04IC8gdGQvZXJyb3ItY29sb3ItMyDkuInmhYvjgILvvIkKCuaMiemIlSAxNiDlgIvlhbflkI3lr6bkvovvvIjooYwgPSDororpq5TvvIzliJcgPSDni4DmhYvvvInvvJrkuLvopoHCt+m7mOiqjS/mjInkuIsv56aB55SoL+WKoOi8ieOAgeasoeimgcK34oCm44CB5paH5a2XwrfigKbjgIHljbHpmqrCt+KApu+8iDQg6K6K6auUIMOXIDQg5oWLID0gMTbvvInjgILlkITni4DmhYvororpq5TpgJDpoIXlsI3mh4nnmoTororph4/vvJoKCgrlm5vmhYvlhbHnlKjnmoTntZDmp4vmgKfororph4/vvJpmb250LXNpemUtYm9keS1tZWRpdW3vvIjmloflrZcgMTRweO+8ieOAgWxpbmUtaGVpZ2h0LWJvZHktbWVkaXVt77yI6KGM6auY77yJ44CBcmFkaXVzLWRlZmF1bHTvvIjlnJPop5IgNnB477yJ44CBYnV0dG9uLW1lZGl1bS1oZWlnaHTvvIjpq5jluqYgNDBweO+8ieOAgXNwYWNlci0y77yI5oyJ6YiV6ZaT6LedIDE2cHjvvInjgIFzcGFjZXItM++8iOiuiumrlOihjOi3nSAyNHB477yJ44CCCgrlhbbppJggMTEg5YCL57WE5Lu277yI6Ly45YWl5qGG5Zub5oWL44CB5qiZ57Gk5LqU6Imy5LiJ5oWL44CB6YG46aCF5Y2h5YWp5Z6L44CB5bCO6Iiq5qyE5YWp5oWL44CB5bqV6YOo5qyE6YG45LitL+acqumBuOS4reOAgei8leaPkOekuuS4ieaFi+OAgeW+veaomeS4ieW9ouaFi+OAgeWWruWFg+agvOWFqeaFi+OAgealreWLmeWNoeeJh+S4ieWei+OAgeepuuaFi++8ieeahOmAkOeLgOaFi+iuiumHj+WwjeaHie+8jOimi+maqOmZhOW3rueVsOiqquaYjuaWh+aqlOesrOS4ieevgOWQhOWtkOeroOevgOeahOOAjOeLgOaFi+iuiumrlOWwjeaHieOAjeOAggoK5Lul5LiL54K6IDEyIOWAi+e1hOS7tuWvpumam+e2geWumueahOiuiumHj+WujOaVtOa4heWWru+8iOeUsSBGaWdtYSDmqpTmoYjlhafnr4Dpu57nmoQgdmFyaWFibGUgYmluZGluZyDnm7TmjqXoroDlh7rvvIzpnZ7kurrlt6Xloavlr6vvvJvororph4/lkI3nnIHnlaXntbHkuIDliY3ntrQgYHRkL2DvvInjgILliqDnuL3vvJoyMCsxMysxOSsxNisxNCsxNCsxMysxMSsxMSsxMCsxMisxMyA9IDE2NiDpoIXjgIIKCioqMDEg5oyJ6YiVIEJ1dHRvbioq77yI5YWxIDIwIOmghe+8ie+8mmJnLWNvbG9yLWNvbnRhaW5lcuOAgWJnLWNvbG9yLXBhZ2XjgIFicmFuZC1jb2xvci0x44CBYnJhbmQtY29sb3ItMuOAgWJyYW5kLWNvbG9yLTPjgIFicmFuZC1jb2xvci0344CBYnJhbmQtY29sb3ItOOOAgWJ1dHRvbi1tZWRpdW0taGVpZ2h044CBZXJyb3ItY29sb3ItN+OAgWVycm9yLWNvbG9yLTjjgIFmb250LXNpemUtYm9keS1tZWRpdW3jgIFmb250LXdoaXRlLTHjgIFyYWRpdXMtZGVmYXVsdOOAgXJhZGl1cy1sYXJnZeOAgXJhZGl1cy1yb3VuZOOAgXJhZGl1cy1zbWFsbOOAgXNwYWNlci0z44CBdGV4dC1jb2xvci1kaXNhYmxlZOOAgXRleHQtY29sb3ItcHJpbWFyeeOAgXRleHQtY29sb3Itc2Vjb25kYXJ5CgoKKiowMiDllq7lhYPmoLwgQ2VsbCoq77yI5YWxIDEzIOmghe+8ie+8mmJnLWNvbG9yLWNvbnRhaW5lcuOAgWJnLWNvbG9yLXBhZ2XjgIFjb21wb25lbnQtc3Ryb2tl44CBZm9udC1zaXplLWJvZHktbWVkaXVt44CBZm9udC1zaXplLWJvZHktc21hbGzjgIFmb250LXNpemUtdGl0bGUtZXh0cmFMYXJnZeOAgXJhZGl1cy1kZWZhdWx044CBcmFkaXVzLWxhcmdl44CBc3BhY2VyLTPjgIF0ZXh0LWNvbG9yLWRpc2FibGVk44CBdGV4dC1jb2xvci1wbGFjZWhvbGRlcuOAgXRleHQtY29sb3ItcHJpbWFyeeOAgXRleHQtY29sb3Itc2Vjb25kYXJ5CgoKKiowMyDmqJnnsaQgVGFnKirvvIjlhbEgMTkg6aCF77yJ77yaYmctY29sb3ItY29udGFpbmVy44CBYmctY29sb3ItcGFnZeOAgWJyYW5kLWNvbG9yLTHjgIFicmFuZC1jb2xvci0344CBZXJyb3ItY29sb3ItMeOAgWVycm9yLWNvbG9yLTfjgIFmb250LXNpemUtYm9keS1zbWFsbOOAgWZvbnQtd2hpdGUtMeOAgWdyYXktY29sb3ItMuOAgWdyYXktY29sb3ItOOOAgXJhZGl1cy1sYXJnZeOAgXJhZGl1cy1zbWFsbOOAgXNwYWNlci0z44CBc3VjY2Vzcy1jb2xvci0x44CBc3VjY2Vzcy1jb2xvci0344CBdGV4dC1jb2xvci1wcmltYXJ544CBdGV4dC1jb2xvci1zZWNvbmRhcnnjgIF3YXJuaW5nLWNvbG9yLTHjgIF3YXJuaW5nLWNvbG9yLTcKCgoqKjA0IOalreWLmeWNoeeJhyBCdXNpbmVzc0NhcmQqKu+8iOWFsSAxNiDpoIXvvInvvJpiZy1jb2xvci1jb250YWluZXLjgIFiZy1jb2xvci1wYWdl44CBYnJhbmQtY29sb3ItMeOAgWJyYW5kLWNvbG9yLTfjgIFmb250LXNpemUtYm9keS1sYXJnZeOAgWZvbnQtc2l6ZS1ib2R5LW1lZGl1beOAgWZvbnQtc2l6ZS1ib2R5LXNtYWxs44CBZ3JheS1jb2xvci0y44CBcmFkaXVzLWxhcmdl44CBcmFkaXVzLXNtYWxs44CBc3BhY2VyLTPjgIFzdWNjZXNzLWNvbG9yLTHjgIFzdWNjZXNzLWNvbG9yLTfjgIF0ZXh0LWNvbG9yLXBsYWNlaG9sZGVy44CBdGV4dC1jb2xvci1wcmltYXJ544CBdGV4dC1jb2xvci1zZWNvbmRhcnkKCgoqKjA1IOW9iOeql+iIh+WLleS9nOmdouadvyBEaWFsb2cgLyBBY3Rpb25TaGVldCoq77yI5YWxIDE0IOmghe+8ie+8mmJnLWNvbG9yLWNvbnRhaW5lcuOAgWJnLWNvbG9yLXBhZ2XjgIFicmFuZC1jb2xvci0344CBY29tcG9uZW50LXN0cm9rZeOAgWZvbnQtc2l6ZS1ib2R5LWxhcmdl44CBZm9udC1zaXplLWJvZHktbWVkaXVt44CBZm9udC1zaXplLWJvZHktc21hbGzjgIFmb250LXdoaXRlLTHjgIFyYWRpdXMtZGVmYXVsdOOAgXJhZGl1cy1sYXJnZeOAgXNwYWNlci0z44CBdGV4dC1jb2xvci1wbGFjZWhvbGRlcuOAgXRleHQtY29sb3ItcHJpbWFyeeOAgXRleHQtY29sb3Itc2Vjb25kYXJ5CgoKKiowNiDovJXmj5DnpLogVG9hc3QqKu+8iOWFsSAxNCDpoIXvvInvvJpiZy1jb2xvci1jb250YWluZXLjgIFiZy1jb2xvci1wYWdl44CBYnJhbmQtY29sb3ItN+OAgWVycm9yLWNvbG9yLTHjgIFlcnJvci1jb2xvci0344CBZm9udC1zaXplLWJvZHktbWVkaXVt44CBZm9udC1zaXplLWJvZHktc21hbGzjgIFyYWRpdXMtZGVmYXVsdOOAgXJhZGl1cy1sYXJnZeOAgXNwYWNlci0z44CBc3VjY2Vzcy1jb2xvci0x44CBc3VjY2Vzcy1jb2xvci0344CBdGV4dC1jb2xvci1wcmltYXJ544CBdGV4dC1jb2xvci1zZWNvbmRhcnkKCgoqKjA3IOi8uOWFpeahhuiIh+ihqOWWrumghSBJbnB1dCAvIEZvcm1JdGVtKirvvIjlhbEgMTMg6aCF77yJ77yaYmctY29sb3ItY29udGFpbmVy44CBYmctY29sb3ItcGFnZeOAgWJyYW5kLWNvbG9yLTfjgIFjb21wb25lbnQtc3Ryb2tl44CBZXJyb3ItY29sb3ItN+OAgWZvbnQtc2l6ZS1ib2R5LW1lZGl1beOAgWZvbnQtc2l6ZS1ib2R5LXNtYWxs44CBcmFkaXVzLWRlZmF1bHTjgIFyYWRpdXMtbGFyZ2XjgIFzcGFjZXItM+OAgXRleHQtY29sb3ItcGxhY2Vob2xkZXLjgIF0ZXh0LWNvbG9yLXByaW1hcnnjgIF0ZXh0LWNvbG9yLXNlY29uZGFyeQoKCioqMDgg6YG46aCF5Y2hIFRhYnMqKu+8iOWFsSAxMSDpoIXvvInvvJpiZy1jb2xvci1jb250YWluZXLjgIFiZy1jb2xvci1wYWdl44CBYnJhbmQtY29sb3ItN+OAgWZvbnQtc2l6ZS1ib2R5LW1lZGl1beOAgWZvbnQtc2l6ZS1ib2R5LXNtYWxs44CBcmFkaXVzLWRlZmF1bHTjgIFyYWRpdXMtbGFyZ2XjgIFzcGFjZXItM+OAgXRleHQtY29sb3ItcGxhY2Vob2xkZXLjgIF0ZXh0LWNvbG9yLXByaW1hcnnjgIF0ZXh0LWNvbG9yLXNlY29uZGFyeQoKCioqMDkg5bCO6Iiq5qyEIE5hdkJhcioq77yI5YWxIDExIOmghe+8ie+8mmJnLWNvbG9yLWNvbnRhaW5lcuOAgWJnLWNvbG9yLXBhZ2XjgIFjb21wb25lbnQtc3Ryb2tl44CBZm9udC1zaXplLWJvZHktbGFyZ2XjgIFmb250LXNpemUtYm9keS1zbWFsbOOAgWZvbnQtc2l6ZS1oZWFkbGluZS1zbWFsbOOAgWZvbnQtc2l6ZS10aXRsZS1leHRyYUxhcmdl44CBcmFkaXVzLWxhcmdl44CBc3BhY2VyLTPjgIF0ZXh0LWNvbG9yLXByaW1hcnnjgIF0ZXh0LWNvbG9yLXNlY29uZGFyeQoKCioqMTAg5bqV6YOo5qiZ57Gk5qyEIFRhYkJhcioq77yI5YWxIDEwIOmghe+8ie+8mmJnLWNvbG9yLWNvbnRhaW5lcuOAgWJnLWNvbG9yLXBhZ2XjgIFicmFuZC1jb2xvci0344CBY29tcG9uZW50LXN0cm9rZeOAgWZvbnQtc2l6ZS1ib2R5LXNtYWxs44CBcmFkaXVzLWxhcmdl44CBc3BhY2VyLTPjgIF0ZXh0LWNvbG9yLXBsYWNlaG9sZGVy44CBdGV4dC1jb2xvci1wcmltYXJ544CBdGV4dC1jb2xvci1zZWNvbmRhcnkKCgoqKjExIOW+veaomSBCYWRnZSoq77yI5YWxIDEyIOmghe+8ie+8mmJnLWNvbG9yLWNvbnRhaW5lcuOAgWJnLWNvbG9yLXBhZ2XjgIFlcnJvci1jb2xvci0344CBZm9udC1zaXplLWJvZHktZXh0cmFTbWFsbOOAgWZvbnQtc2l6ZS1ib2R5LXNtYWxs44CBZm9udC13aGl0ZS0x44CBcmFkaXVzLWxhcmdl44CBcmFkaXVzLXJvdW5k44CBcmFkaXVzLXNtYWxs44CBc3BhY2VyLTPjgIF0ZXh0LWNvbG9yLXByaW1hcnnjgIF0ZXh0LWNvbG9yLXNlY29uZGFyeQoKCioqMTIg56m65oWL57WE5Lu2IEVtcHR5KirvvIjlhbEgMTMg6aCF77yJ77yaYmctY29sb3ItY29udGFpbmVy44CBYmctY29sb3ItcGFnZeOAgWJyYW5kLWNvbG9yLTHjgIFicmFuZC1jb2xvci0344CBZm9udC1zaXplLWJvZHktbGFyZ2XjgIFmb250LXNpemUtYm9keS1tZWRpdW3jgIFmb250LXdoaXRlLTHjgIFyYWRpdXMtZGVmYXVsdOOAgXJhZGl1cy1sYXJnZeOAgXNwYWNlci0z44CBdGV4dC1jb2xvci1wbGFjZWhvbGRlcuOAgXRleHQtY29sb3ItcHJpbWFyeeOAgXRleHQtY29sb3Itc2Vjb25kYXJ5CgoKCuWwuuWvuOiIh+mWk+i3nQoK5bel5Zau6KaB5rGC5q+P5YCL57WE5Lu25qiZ6Ki75bC65a+444CB6ZaT6Led6IiH5omA55So6K6K6YeP5ZCN44CC5qiZ6Ki75aGK5YWn6Kit5LiJ5YCL5YiG5Y2A77ya4pGgICoq5omA55So6K6K6YeP5ZCNKirvvIjnlLHnlavpnaLlr6bpmpvntoHlrproh6rli5XnlJ/miJDvvIzlkKvoibLlvanjgIHlnJPop5LjgIHlrZfntJrjgIHooYzpq5jjgIEqKumWk+i3nSBzcGFjZXItMX40KirjgIEqKuWwuuWvuCBidXR0b24tbWVkaXVtLWhlaWdodCoqIOKAlOKAlCDlvozlhanogIXkv4LnnJ/lr6bntoHlrprliLDnlavpnaLnr4Dpu57vvIzllJTlj6rmloflrZfmj5Dlj4rvvInvvJvikaEgKirlsLrlr7joiIfplpPot50qKu+8iOipsue1hOS7tueUqOWIsOWYheWwuuWvuCAvIOmWk+i3neiuiumHj+WPiuWPluWAvO+8jOWmgiBidXR0b24tbWVkaXVtLWhlaWdodCA9IDQwcHgg5oyJ6YiV6auY44CBc3BhY2VyLTIgPSAxNnB4IOaMiemIlemWk+i3ne+8ie+8m+KRoiAqKuWvpumam+WwuuWvuCoq77yI57WE5Lu25aSW5qGG5a+s6auY77yM5aaC6Ly45YWl5qGGIDMyMCDDlyA0MOOAgeWwjuiIquashCAzNzUgw5cgNDjjgIHljaHniYcgMjIwIMOXIDI4MCBweO+8ieOAglREZXNpZ24g5YWo5bGAIHRoZW1lIOaPkOS+myByYWRpdXMgLyBmb250LXNpemUgLyBsaW5lLWhlaWdodCAvIHNwYWNlciAvIGJ1dHRvbi1oZWlnaHQg5LqU6aGe5bC65a+46K6K6YeP77yb57WE5Lu25aSW5qGG5bC65a+455Sx57WE5Lu26KaP5qC85rG65a6a44CBdGhlbWUg54Sh5bCN5oeJ6K6K6YeP77yM5pWF5Lul5a+m6Zqb5YOP57Sg5YC85YiX5Ye644CCCgrmqJnoqLvloYroiIfkuIrooajpgJDpoIXkuIDoh7Qg4oCU4oCUIOmghuW6j+aMieOAjOiJsuW9qSDihpIg5ZyT6KeSIOKGkiDlrZfntJog4oaSIOihjOmrmCDihpIg6ZaT6Led44CN5o6S5YiX44CC5qiZ6Ki75YWn5a655LiN5piv5a+r5q2755qE5a2X5Liy77yM6ICM5pivIHBsdWdpbiDln7fooYzmmYLmjoPmj4/nlavpnaLnr4Dpu57nmoQgdmFyaWFibGUgYmluZGluZyDoh6rli5XnlJ/miJDvvIzmlYXoiIfnlavpnaLlv4XnhLbkuIDoh7TjgIIKCuWbm+OAgUFDM++8muW3rueVsOiqquaYjuaWh+aqlOmAkOWAi+e1hOS7tuiqquaYjuimhuiTi+S6huWTquS6m+iuiumHjwoK6Zqo6ZmE5beu55Ww6Kqq5piO5paH5qqU77yITWFya2Rvd27vvInkupTnr4DvvJrkuIDjgIHkuqTku5jnr4TlnI3vvJvkuozjgIHororph4/kvobmupDvvJvkuInjgIHpgJDntYTku7blt67nlbDoqqrmmI7vvIgxMiDnr4DvvIzmr4/nr4AgPSDopobok4vororph4/ooaggKyDni4DmhYvororpq5TlsI3mh4kgKyDlt67nlbDopoHpu57vvInvvJvlm5vjgIHkvp3os7ToiIfoqqrmmI7vvJvkupTjgIHpqZfmlLblsI3nhafjgIIKCuS6lOOAgeiIhyBURGVzaWduIOm7mOiqjeaoo+W8j+eahOW3rueVsAoK6YCQ57WE5Lu25a6M5pW05beu55Ww6Kqq5piO6KaL5beu55Ww6Kqq5piO5paH5qqU56ys5LiJ56+A77yIMTIg5YCL5a2Q56ug56+A77yJ44CC5YWx5ZCM5YmN5o+Q77ya54uA5oWL5beu55Ww55qG55Sx6K6K6YeP5YC85YiH5o+b5a+m54++77yM5pyq5pS55YuV57WE5Lu257WQ5qeL44CCCgrlha3jgIHpqZfmlLbmqJnmupbpgJDmop3lsI3nhacKCnwg6amX5pS25qiZ5rqW77yI5bel5Zau5Y6f5paH77yJIHwg5pys5Lqk5LuY5bCN5oeJ5YWn5a65IHwg5Zyo5ZOq6KOh5Y+v5qC45a+mIHwg6amX6K2J5pa55rOVIHwKfC0tLXwtLS18LS0tfC0tLXwKfCAxLiAxMiDpoZ7ntYTku7blkITmnInnjajnq4vnlavmnb/vvIzmjInpiJXlm5vmhYvpvYrlhaggfCAxMiDlgIvntYTku7bnlavmnb/vvIg3NjBweCDlr6zvvInvvJvmjInpiJUgMTYg5YCL5YW35ZCN5a+m5L6LID0gNCDororpq5Qgw5cgNCDmhYsgfCBGaWdtYSBwYWdl44CM57WE5Lu255qu6Iaa56i/IHYx44CN77yb6Kit6KiI6aCQ6Ka95paH5qqUIDEyIOW8teeVq+adv+WcliB8IOmWi+WVnyBGaWdtYSDpgJDlgIvnlavmnb/mqqLoppbvvJvmjInpiJXnlavmnb8gNCDliJcgPSA0IOiuiumrlOOAgTQg6KGMID0gNCDni4DmhYsgfAp8IDIuIOavj+WAi+e1hOS7tueahOaomeiou+mDveWIl+WHuuaJgOeUqOiuiumHj+WQjSB8IOeVq+adv+WFp+OAjOaJgOeUqOiuiumHj+WQjeOAjeaomeiou+WhiuS4ieWIhuWNgO+8muaJgOeUqOiuiumHj+WQje+8iDE2NiDpoIXvvIzliIbntYTmlbjopovkuIvooajvvInjgIHlsLrlr7joiIfplpPot53jgIHlr6bpmpvlsLrlr7ggfCBGaWdtYSDmqJnoqLvloYrvvJvmnKzmlofku7bnrKzkuInnr4AgMTIg56+A5a6M5pW05riF5Zau77ybYGJpbmRpbmdzLmpzb25gIHwg5qiZ6Ki755SxIHBsdWdpbiDmjoPmj48gYGJvdW5kVmFyaWFibGVzYCDoh6rli5XnlJ/miJDvvIzpnZ7kurrlt6Xloavlr6vvvIzmlYXlv4XnhLbkuIDoh7QgfAp8IDMuIOW3rueVsOiqquaYjuaWh+aqlOmAkOWAi+e1hOS7tuiqquaYjuimhuiTi+S6huWTquS6m+iuiumHjyB8IOW3rueVsOiqquaYjuaWh+aqlOesrOS4ieevgCAxMiDlgIvlrZDnq6Dnr4DvvIzmr4/nr4AgPSDopobok4vororph4/ooaggKyDni4DmhYvororpq5TlsI3mh4kgKyDlt67nlbDopoHpu54gfCDlt67nlbDoqqrmmI7mlofmqpTvvJvmnKzmlofku7bkuqblt7LliJflh7ogMTIg56+A5a6M5pW06K6K6YeP5riF5ZauIHwg5bCN54Wn6Kmy5a2Q56ug56+A6K6K6YeP6KGo6IiHIEZpZ21hIOaomeiou+Whiu+8jOmAkOmgheaHieWujOWFqOebuOWQjCB8CgoqKuWPr+mHjeePvumpl+itieatpempn++8iOiyt+aWueWPr+iHquihjOmHjei3ke+8iSoqCgoxLiDlj5blm57pm6Lnt5rpqZforYnmnZDmlpnkuKbop6Plo5PjgIIKMi4gYHB5dGhvbjMgdmVyaWZ5X2JpbmRpbmdzLnB5YCDigJTigJQg5Y+q6aCIIFB5dGhvbiAz77yM5q+L6aCIIE5vZGUuanMgLyBGaWdtYSAvIOe2sue1oe+8jOmgkOacnyAxMy8xM++8muaguOWwjSBjb2RlLmpzIOeEoeaJi+Wvq+iuiumHj+a4heWWruOAgWJpbmRpbmdzLmpzb24gdG9rZW4g5a2Y5Zyo5oCn44CB5beu55Ww6Kqq5piO5q+P56+AID0gYmluZGluZ3MuanNvbuOAgeacrOaWh+S7tiBBQzIg5pW45a2X5Yqg57i944CB5paH5Lu254Sh5aSx5pWIIHRva2Vu44CB54Sh5a6i5oi25ZCN44CCCjMuIGBweXRob24zIHZlcmlmeV9wbHVnaW4ucHlgIOKAlOKAlCDlj6rpoIggUHl0aG9uIDPvvIzpoJDmnJ8gMTYvMTbvvJrmqqLmn6UgYGZpZ21hLipgIEFQSSDlrZjlnKjmgKfjgIHntoHlrprmrITkvY3lkIjms5XmgKfjgIF0b2tlbiDlrZjlnKjmgKfjgIFwYWdlIOaTjeS9nOWQiOazleaAp+OAggo0LiDvvIjlj6/pgbjvvIzmnIkgTm9kZS5qc++8iWBweXRob24zIGZpbmFsX2F1ZGl0LnB5YCDigJTigJQg55SoIGBtb2NrL2Ag5a+m6Zqb5Z+36KGMIGBjb2RlLmpzYCDkuKboroDlm57nlavpnaLmqLnvvIzmoLjlsI0gQUMxLzIvM+OAgeiuiumHj+aVuOmHj+OAgeaWh+S7tuS4gOiHtOaAp+OAgeS/neWvhuOAgeaOkueJiOmbtumHjeeWiu+8jOmgkOacnyAyMy8yM+OAggo1LiBGaWdtYSDmqpTmoYjlt7Llu7rnq4vlrozmiJDvvIjopovkuIvnr4DmuIXllq7vvInvvIznhKHpnIDph43mlrDnlKLnlJ/jgIIKCuS4g+OAgeWmguS9leiHquihjOmpl+itiQoK6amX6K2J5p2Q5paZ5bey6Zqo5Lqk5LuY5o+Q5L6b77yI6YCj57WQ6KaL5LiK5pa577yJ77yacGx1Z2luIOeUn+aIkOiFs+acrO+8iGBjb2RlLmpzYCArIGBtYW5pZmVzdC5qc29uYO+8ieOAgTE4OSDlgIsgZGVzaWduIHRva2Vu77yIYHRva2Vucy5qc29uYO+8ieOAgSoq5ZCE57WE5Lu25a+m6Zqb57aB5a6a6LOH5paZ5qqUIGBiaW5kaW5ncy5qc29uYO+8iDEyIOe1hOS7tuWujOaVtOa4heWWriArIOe1seioiOashOS9je+8jOWPr+ebtOaOpSBkaWZmIOaguOWwjSAxNjYg6aCF6IGy56ix77yJKirjgIHpnZzmhYvpqZforYnohbPmnKwgYHZlcmlmeV9wbHVnaW4ucHlg77yIMTYg5qKd6KaP5YmH77yJ44CB5Lqk5LuY5YmN5a+p5qC46IWz5pysIGBmaW5hbF9hdWRpdC5weWDvvIjli5XmhYvmqqLmn6UgQUMxL0FDMi9BQzPjgIHororph4/mlbjph4/jgIHmlofku7bkuIDoh7TmgKfjgIHkv53lr4bjgIHmjpLniYjpm7bph43nlorvvIzpmYTlrozmlbQgUGx1Z2luIEFQSSDmqKHmk6znkrDlooMgYG1vY2svYO+8ieOAgTEyIOWAi+eVq+adv+a4suafk+Wclu+8iGBib2FyZHMvYO+8ieOAgeW3rueVsOiqquaYjuWFqOaWh+iIhyBSRUFETUXvvIjlkKvln7fooYznkrDlooPoqqrmmI7jgIHni4DmhYvlr6bkvovmuIXllq7jgIHmjInpiJXlm5vmhYvlsI3nhafjgIFTSEEtMjU2IOagoempl+WAvO+8ieOAggoKCgoqKumpl+itieW3peWFt+eahOWft+ihjOeSsOWig++8iOiri+S+neatpOmBuOaTh++8iSoqCgp8IOW3peWFtyB8IOmcgOimgeWYheeSsOWigyB8IOmcgOimgSBGaWdtYe+8nyB8IOaqouafpeWFp+WuuSB8CnwtLS18LS0tfC0tLXwtLS18CnwgYHZlcmlmeV9wbHVnaW4ucHlgIHwg5Y+q6aCIIFB5dGhvbiAzIOaomea6luW6qyB8IOWQpiB8IDE2IOainemdnOaFi+imj+WJh++8iEFQSSDlrZjlnKjmgKfjgIHntoHlrprmrITkvY3nmb3lkI3llq7jgIF0b2tlbiDlrZjlnKjmgKfjgIFwYWdlIOaTjeS9nOWQiOazleaAp++8iSB8CnwgYGZpbmFsX2F1ZGl0LnB5YCB8IFB5dGhvbiAzICsgTm9kZS5qcyB8IOWQpiB8IDIzIOmgheS6pOS7mOWJjeWvqeaguO+8iEFDMS9BQzIvQUMz44CB6K6K6YeP5pW46YeP44CB5paH5Lu25LiA6Ie05oCn44CB5L+d5a+G44CB5o6S54mI6Zu26YeN55aK77yJ44CC5YWn6ZmEIGBtb2NrL2Ag5a6M5pW0IEZpZ21hIFBsdWdpbiBBUEkg5qih5pOs55Kw5aKD77yM55So5Zqf5Z+36KGMIGBjb2RlLmpzYCDkuKboroDlm57nlavpnaLmqLkgfAp8IGBjb2RlLmpzYCB8IEZpZ21hIOahjOmdoueJiCBwbHVnaW4gcnVudGltZSB8IOaYryB8IOeUn+aIkCAxMiDlgIvntYTku7bnlavmnb/lmIUgcGx1Z2luIOacrOmrlCB8CgpgZmluYWxfYXVkaXQucHlgIOiIhyBgbW9jay9gIOW3sumaqOWMheaPkOS+m++8jCoq5q+L6aCIIEZpZ21hIOW4s+iZn+OAgeavi+mgiOmAo+e3mioq5Y2z5Y+v5a6M5pW05Z+36KGMIDIzIOmgheWvqeaguO+8m2Bjb2RlLmpzYCDmnKzouqvliYfpnIDopoEgRmlnbWEgcnVudGltZSDmiY3og73nlKLnlJ/nlavmnb/jgIIKCioq5qiZ6Ki75aaC5L2V6Ieq5YuV55Sf5oiQ77yI5qC45b+D56iL5byP56K856+A6YyE77yJKiog4oCU4oCUIOmAmeaYr+OAjOaomeiouyA9IOeVq+mdouWvpumam+e2geWumuOAjeeahOWvpuS9nO+8jOS4jeaYr+S6uuW3peWhq+Wvq+eahOa4heWWru+8mgoKYGBganMKLy8gY29sbGVjdEJvdW5kVmFycyhmcmFtZSnvvJrpgZ7ov7ToroDlj5bnlavpnaLmiYDmnInnr4Dpu57nmoQgYm91bmRWYXJpYWJsZXPvvIzmlLbpm4bororph4/lkI0KY29uc3QgbmFtZXMgPSBzb3J0VmFyTmFtZXMoY29sbGVjdEJvdW5kVmFycyhmcmFtZSwgbmV3IFNldChbb2xkQW5uLmlkXSkpKTsKZnJhbWUuYXBwZW5kQ2hpbGQoYW5ub3RhdGlvbkJsb2NrKG5hbWVzLCBvbGRBbm4ueCwgb2xkQW5uLnksIG9sZEFubi53aWR0aCwgbWV0cmljcywgZGltZW5zaW9ucykpOwpgYGAK5a6M5pW06IWz5pys6KaLIGBjb2RlLmpzYO+8iGBjb2xsZWN0Qm91bmRWYXJzYCAvIGByZWJ1aWxkQW5ub3RhdGlvbmDvvInjgIIKCuaPkuS7tuWFiOW7uueri+WFqeWAiyBWYXJpYWJsZSBDb2xsZWN0aW9u77yI44CMVERlc2lnbiDoibLmnb/jgI0xMjUgQ09MT1LjgIHjgIxURGVzaWduIOWwuuWvuOOAjTY0IEZMT0FU77yM5YWo6YOoIGB0ZC88dG9rZW4+YCDlkb3lkI3vvInvvIzlho3lsI3mr4/lgIvnr4Dpu57lkbzlj6sgYHNldEJvdW5kVmFyaWFibGUoKWAgLyBgYmluZEZpbGwoKWAgLyBgYmluZFNpemUoKWAg57aB5a6a77yM5pWF5LiK6L+w5riF5Zau5q+P5YCLIHRva2VuIOWQjemDveWwjeaHieaqlOahiOWFp+ecn+WvpuWtmOWcqOWYheiuiumHj+OAgue2geWumuiLpeWkseaVl++8iOiuiumHj+S4jeWtmOWcqOaIluashOS9jeS4jeaUr+aPtO+8ie+8jOaPkuS7tuacg+iomOmMhOS4puaWvOWujOaIkOioiuaBr+S4reaYjueiuuWgseWRiuWkseaVl+aVuOiIhyB0b2tlbiDlkI3vvIzkuI3mnIPpnZzpu5jpgIDlm57lr6vmrbvlgLwg4oCU4oCUIOacrOasoeWft+ihjOe1kOaenOeCuuOAjOWFqOmDqOiuiumHj+e2geWumuaIkOWKn+OAjeOAggoKKirkuqTku5jnianmoKHpqZflgLwqKu+8iFNIQS0yNTbvvIznlKjku6Xnorroqo3lhaflrrnmnKrooqvnq4TmlLnvvInvvJoKCnwg5qqU5qGIIHwgU0hBLTI1NiB8CnwtLS18LS0tfAp8IGBjb2RlLmpzYO+8iHBsdWdpbiDnlJ/miJDohbPmnKzvvIkgfCBgOTczYzcyZmZlMjc5YTQxZWFhNTZjMGRlMjM3MDdhMWIxYTU2OTQzNTNjNWUxOTE1NmRlZDJmYTQ2Y2QzNTJkNmAgfAp8IGB0b2tlbnMuanNvbmDvvIgxODkg5YCLIGRlc2lnbiB0b2tlbu+8iSB8IGBlNWZjOGNhZmY5NDc1M2RmNmM0N2FhZjA5YzhjOWY2YWVmMzc4NzQ2YWUyZGFiZGYzODJiOWViYmViZWViMjU4YHwKfCBg5beu55Ww6Kqq5piOLm1kYCB8IGBiODUwOTUzZGJlNjU1NzdhMWEwZmJlOWJkMmFjOTE3NzkxZGZhNmI5N2U2N2MxMTZkODg0NDg0YWM2NjE4YTZmYHwKfCBgYmluZGluZ3MuanNvbmDvvIgxMiDntYTku7blr6bpmpvntoHlrprmuIXllq4gKyDntbHoqIjvvIkgfCBgY2ExM2Y0M2NkOGMzNWU4MmU1MmIxZjE1MTA1MTVhZTY4N2E4NTgzNDExYjE0NzhlY2UxYzQ0ZDcyYjBkOTU2N2B8CgoK5Lqm5Y+v5ZyoIEZpZ21hIOWFp+aguOWwje+8mkxheWVycyDihpIgVmFyaWFibGVzIOacg+imi+WIsOOAjFREZXNpZ24g6Imy5p2/44CN77yIMTI1IENPTE9S77yJ6IiH44CMVERlc2lnbiDlsLrlr7jjgI3vvIg2NCBGTE9BVO+8ieWFqeWAiyBjb2xsZWN0aW9u77yb6bue5Lu75LiA56+A6bue77yMUHJvcGVydGllcyDnmoQgRmlsbCAvIENvcm5lciByYWRpdXMgLyBGb250IHNpemUg5pyD6aGv56S65bi26K6K5pW45ZyW56S655qE5YC877yM5Y2z6Kmy5bGs5oCn55Sx6K6K6YeP6amF5YuV6ICM6Z2e5a+r5q2777yb6bue5qiZ6Ki75aGK77yM5YW25riF5Zau5Y2z6Kmy55Wr5p2/5YWo6YOo56+A6bue55qE5a+m6Zqb57aB5a6a6ZuG5ZCI44CCCgrnrKzkupTnr4DmiYDliJcgaGV4IOWAvOWPluiHqiBURGVzaWduIOWwj+eoi+W6j+WumOaWueWAieW6qyBgcGFja2FnZXMvY29tcG9uZW50cy9jb21tb24vc3R5bGUvdGhlbWUvX2xpZ2h0Lmxlc3NgIOetieaqlOahiOeahCBgdmFyKClgIOW8leeUqOino+aekOW+jOeahOe1guWAvO+8jOiIhyBgdGQvYnJhbmQtY29sb3ItNyA9ICMwMDUyZDlgIOetieiuiumHj+WQjeS4gOS4gOWwjeaHie+8m+W3rueVsOiqquaYjuaWh+aqlOesrOS6jOevgOacieWujOaVtOWwjeeFp+ihqOWPr+mAkOmgheaguOWwjeOAggoK5YWr44CB5L6d6LO0CgpTMi1CUkFORO+8iOWTgeeJjO+8muaomeW/l+iIh+imj+evhO+8ieaMiemcgOaxguiqquaYjuS7peaOpeWPo+aogeaIliBtb2NrIOWFiOihjOOAguWTgeeJjOaomeW/l+iIh+aPkueVq+S7pee0lOiJsuS9lOS9jeWRiOePvu+8iHRkL2JyYW5kLWNvbG9yLTHjgIF0ZC9iZy1jb2xvci1jb250YWluZXLvvInvvIzku4vpnaLlt7LpoJDnlZnmm7/mj5vkvY3jgIIKCuS5neOAgeS/neWvhuiIh+aVuOaTmgoK56S65L6L5paH5qGI5YWo6YOo6Jmb5qeL77yM5Y2g5L2N5ZOB54mM5ZCN57Wx5LiA55So44CM5pyD5ZOh56m66ZaT5bmz5Y+w44CN77yM5Lqk5LuY54mp5Lit5LiN5Ye654++5Lu75L2V5a6i5oi25ZCN56ix5oiW5LyB5qWt5L+h5oGv44CC5Y2h54mH5qiZ6aGM44CB5pel5pyf44CB5pW46YeP5Z2H54K65ryU56S65L2U5L2N77yM54Sh5Lu75L2V55yf5a+m5pW45pOa44CCCg==
+交付內容：**公開 GitHub 倉庫**（匿名可讀、不需帳號、不依賴任何腳本載入）——全部交付物都在此，逐項對照見下表。
+
+上一版三條驗收標準都無法核對，原因是交付物只放在需要登入的騰訊文檔與 Figma 裡。本版已**全部改為匿名可讀的副本**，內容本身未重做。
+
+---
+
+一、買方三項要求 ↔ 本版交付物逐項對照
+
+| 買方要求 | 本版位置（倉庫內路徑，點擊即可讀） |
+|---|---|
+| 差異說明文檔（Markdown 或 PDF），保留逐組件「覆蓋了哪些變量」的表格 | `差異說明.md`（第三節 12 個子章節，每節 = 覆蓋變量表 + 狀態變體對應 + 差異要點）|
+| 12 個組件的標註三段（所用變量名／尺寸與間距／實際尺寸）| `bindings.json`（逐組件實際綁定清單）＋ `tokens.json`（189 個 design token）＋ 本文件第三節的 12 節完整變量清單 ＋ `README.md` 的「Figma 檔案已建立」一節 |
+| 12 張畫板渲染圖（可直接下載），按鈕四態須在渲染圖中可見 | `boards/01-按鈕_Button.png` … `boards/12-空態組件_Empty.png`（12 個 PNG，直接下載；按鈕四態見 `boards/01-按鈕_Button.png`）|
+| `verify_plugin.py` 與 `final_audit.py` 的原始運行輸出 | `logs/verify_plugin.out`、`logs/final_audit.out`、`logs/verify_bindings.out`（原始輸出，未改寫）＋ `logs/运行输出说明.md`（說明與重跑指令）|
+| Figma 連結改成匿名可查看，或附導出的源文件 | 見第三節：Figma 檔案需帳號，但**所有可核對內容已提供匿名可讀副本**；`code.js` 為可重現產生全部畫板的 plugin 原始碼 |
+
+倉庫內容一覽（29 個檔案）：
+
+| 分類 | 檔案 |
+|---|---|
+| 差異說明 | `差異說明.md` |
+| 變量資料 | `bindings.json`（12 組件實際綁定 + 統計）、`tokens.json`（189 token = 125 COLOR + 64 FLOAT）|
+| 畫板渲染圖 | `boards/*.png`（12 張）|
+| 驗證腳本 | `verify_bindings.py`（13 項）、`verify_plugin.py`（16 條）、`final_audit.py`（21 項）|
+| 原始運行輸出 | `logs/verify_bindings.out`、`logs/verify_plugin.out`、`logs/final_audit.out`、`logs/运行输出说明.md` |
+| Figma plugin 原始碼 | `code.js`、`manifest.json`、`mock/`（Figma Plugin API 模擬環境）|
+| 說明 | `README.md`、`solution_text.txt` |
+
+---
+
+二、Figma 檔案與匿名可讀副本的關係
+
+Figma 檔案 key：`xHCD10JyxGpTOh21g1U0CC`，page「組件皮膚稿 v1」，內含 **13 個畫板**（1 個封面 Cover + 12 個組件畫板，760px 寬）。該檔案由客戶按需授予 review access，開啟需帳號 —— 這是 Figma 本身的權限機制。
+
+因此本版把**每一項可核對內容**都放進公開倉庫，使核對者**不需要 Figma 帳號**即可逐條核對：
+
+1. **13 個畫板清單**（下表）—— 畫板名、該畫板內實際建立的具名狀態實例、變量項數、對應的可下載渲染圖。
+2. **12 組件標註三段** —— 所用變量名見第三節 12 節完整清單（166 項，與 `bindings.json` 逐項一致）；尺寸與間距、實際尺寸見每個畫板內的標註塊（同一份內容在 `README.md` 與 `bindings.json` 皆有）。
+3. **12 張畫板渲染圖** —— 由 `code.js` 經 `mock/` 模擬環境執行後渲染產生，內容與 Figma 畫板一致，可直接下載對照；按鈕四態在 `boards/01-按鈕_Button.png` 中清晰可見。
+4. **原始運行輸出** —— `logs/` 內三份，讓核對者無需自行安裝環境即可看到驗證結果，亦可按 `logs/运行输出说明.md` 的指令自行重跑。
+
+---
+
+三、Figma 檔案內容（13 個畫板）
+
+| 畫板 | Figma 內具名狀態實例 | 變量項數 | 渲染圖（可直接下載） |
+|---|---|---|---|
+| 01 01 按鈕 Button | 主要·默認 / 主要·按下 / 主要·禁用 / 主要·加載 / 次要·… / 文字·… / 危險·…（4 變體 × 4 態 = 16 個具名實例） | 20 | `boards/01-按鈕_Button.png` |
+| 02 02 單元格 Cell | 會員等級權益說明 · 年度合約續期 · 已停用的功能項（禁用態） | 13 | `boards/02-單元格_Cell.png` |
+| 03 03 標籤 Tag | 5 語義色（默認·主要·危險·警示·成功）× 淺底·深底·描邊（15 個實例） | 19 | `boards/03-標籤_Tag.png` |
+| 04 04 業務卡片 BusinessCard | 活動卡 · 供需卡 · 會員卡 | 16 | `boards/04-業務卡片_BusinessCard.png` |
+| 05 05 彈窗與動作面板 Dialog / ActionSheet | 確認彈窗（標題·內容·取消按鈕·確認按鈕）· 動作面板 ActionSheet | 14 | `boards/05-彈窗與動作面板_Dialog_ActionSheet.png` |
+| 06 06 輕提示 Toast | Toast 文字 · Toast 成功 · Toast 失敗 | 14 | `boards/06-輕提示_Toast.png` |
+| 07 07 輸入框與表單項 Input / FormItem | 表單項 默認 · 聚焦 · 填寫 · 報錯（另附表單標籤與必填標記） | 13 | `boards/07-輸入框與表單項_Input_FormItem.png` |
+| 08 08 選項卡 Tabs | 下划線型 Tabs · 分段型 Tabs（各四頁簽 + 選中指示器） | 11 | `boards/08-選項卡_Tabs.png` |
+| 09 09 導航欄 NavBar | 導航欄（實底）· 導航欄 · 透明底 | 11 | `boards/09-導航欄_NavBar.png` |
+| 10 10 底部標籤欄 TabBar | 底部標籤欄（四頁項，圖示 + 文字，選中/未選中各自綁定） | 10 | `boards/10-底部標籤欄_TabBar.png` |
+| 11 11 徽標 Badge | 紅點宿主 · 數字徽標宿主 · 標籤式宿主 | 12 | `boards/11-徽標_Badge.png` |
+| 12 12 空態組件 Empty | 空態面板（插畫佔位·標題·描述）· 行動按鈕 | 13 | `boards/12-空態組件_Empty.png` |
+
+每個組件畫板統一三段式結構：① 標題 + 副標　② 白底展示區（組件實例本身）　③ 規格區 —— 「所用變量名」標註塊（三分區：所用變量名／尺寸與間距／實際尺寸）＋「與 TDesign 默認樣式的差異」卡片。
+
+按鈕畫板（`boards/01-按鈕_Button.png`）的 4 變體 × 4 態 = 16 個具名實例，逐態變量對應：
+
+| 變體 | 默認 | 按下 | 禁用 | 加載 |
+|---|---|---|---|---|
+| 主要 | brand-color-7 + font-white-1 | brand-color-8 + font-white-1 | brand-color-3 + text-color-disabled | brand-color-7 + font-white-1 + radius-round（12px 圓形指示器） |
+| 次要 | brand-color-1 + brand-color-7 | brand-color-2 + brand-color-7 | brand-color-3 + text-color-disabled | brand-color-1 + brand-color-7 + radius-round |
+| 文字 | brand-color-7（無背景） | brand-color-7（無背景） | text-color-disabled（無背景） | brand-color-7 + radius-round |
+| 危險 | error-color-7 + font-white-1 | error-color-8 + font-white-1 | error-color-3 + text-color-disabled | error-color-7 + font-white-1 + radius-round |
+
+四態共用的結構性變量：font-size-body-medium、line-height-body-medium、radius-default、button-medium-height、spacer-2、spacer-3。
+
+---
+
+四、12 組件實際綁定的變量（166 項）
+
+由 `code.js` 執行後掃描畫面節點的 `boundVariables` 直接讀出，非人工填寫；標註塊內容亦由同一機制自動生成，故必然一致。變量名省略統一前綴 `td/`。加總：20 + 13 + 19 + 16 + 14 + 14 + 13 + 11 + 11 + 10 + 12 + 13 = **166 項**。
+
+**01 01 按鈕 Button**（20 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-2、brand-color-3、brand-color-7、brand-color-8、button-medium-height、error-color-7、error-color-8、font-size-body-medium、font-white-1、radius-default、radius-large、radius-round、radius-small、spacer-3、text-color-disabled、text-color-primary、text-color-secondary
+
+**02 02 單元格 Cell**（13 項）：bg-color-container、bg-color-page、component-stroke、font-size-body-medium、font-size-body-small、font-size-title-extraLarge、radius-default、radius-large、spacer-3、text-color-disabled、text-color-placeholder、text-color-primary、text-color-secondary
+
+**03 03 標籤 Tag**（19 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-7、error-color-1、error-color-7、font-size-body-small、font-white-1、gray-color-2、gray-color-8、radius-large、radius-small、spacer-3、success-color-1、success-color-7、text-color-primary、text-color-secondary、warning-color-1、warning-color-7
+
+**04 04 業務卡片 BusinessCard**（16 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-7、font-size-body-large、font-size-body-medium、font-size-body-small、gray-color-2、radius-large、radius-small、spacer-3、success-color-1、success-color-7、text-color-placeholder、text-color-primary、text-color-secondary
+
+**05 05 彈窗與動作面板 Dialog / ActionSheet**（14 項）：bg-color-container、bg-color-page、brand-color-7、component-stroke、font-size-body-large、font-size-body-medium、font-size-body-small、font-white-1、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+
+**06 06 輕提示 Toast**（14 項）：bg-color-container、bg-color-page、brand-color-7、error-color-1、error-color-7、font-size-body-medium、font-size-body-small、radius-default、radius-large、spacer-3、success-color-1、success-color-7、text-color-primary、text-color-secondary
+
+**07 07 輸入框與表單項 Input / FormItem**（13 項）：bg-color-container、bg-color-page、brand-color-7、component-stroke、error-color-7、font-size-body-medium、font-size-body-small、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+
+**08 08 選項卡 Tabs**（11 項）：bg-color-container、bg-color-page、brand-color-7、font-size-body-medium、font-size-body-small、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+
+**09 09 導航欄 NavBar**（11 項）：bg-color-container、bg-color-page、component-stroke、font-size-body-large、font-size-body-small、font-size-headline-small、font-size-title-extraLarge、radius-large、spacer-3、text-color-primary、text-color-secondary
+
+**10 10 底部標籤欄 TabBar**（10 項）：bg-color-container、bg-color-page、brand-color-7、component-stroke、font-size-body-small、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+
+**11 11 徽標 Badge**（12 項）：bg-color-container、bg-color-page、error-color-7、font-size-body-extraSmall、font-size-body-small、font-white-1、radius-large、radius-round、radius-small、spacer-3、text-color-primary、text-color-secondary
+
+**12 12 空態組件 Empty**（13 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-7、font-size-body-large、font-size-body-medium、font-white-1、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+
+---
+
+五、三條驗收標準逐條對照
+
+| # | 驗收標準 | 本版如何核對 |
+|---|---|---|
+| 1 | 12 類組件在 Figma 中各有獨立畫板，按鈕四態齊全 | 第三節的 13 畫板清單（12 個組件畫板各自獨立，附具名狀態實例與變量項數）＋ `boards/01-按鈕_Button.png` 等 12 張可直接下載的渲染圖（按鈕四態在 01 圖中可見）＋ `README.md` 內嵌同一批圖 |
+| 2 | 每個組件的標註都列出所用變量名 | 第四節 12 節完整清單（166 項）＋ `bindings.json`（逐組件實際綁定）＋ `tokens.json`（189 token）。標註塊由 plugin 掃描 `boundVariables` 自動生成，`verify_bindings.py` 核對差異說明.md ↔ bindings.json ↔ 本文件三方一致 |
+| 3 | 差異說明文檔逐個組件說明覆蓋了哪些變量 | `差異說明.md` 第三節 12 個子章節，每節含「覆蓋變量」表格（逐組件列出該組件實際綁定的變量及作用）＋ 狀態變體對應 ＋ 差異要點 |
+
+---
+
+六、真實運行輸出（原文見 `logs/`）
+
+```bash
+$ python3 verify_bindings.py
+驗證結果：13 / 13 項通過
+✅ 全部通過
+
+$ python3 verify_plugin.py
+通過 16 / 16
+✅ 全部通過，可以喺 Figma 執行
+
+$ python3 final_audit.py
+  ✅ verify_plugin.py 通過 16/16
+  ✅ mock 審計 35 項全通過
+審核結果：21/21 項通過
+✅ 全部通過，符合提交標準
+```
+
+完整原文：`logs/verify_bindings.out`、`logs/verify_plugin.out`、`logs/final_audit.out`。
+
+---
+
+七、如何重現
+
+```bash
+git clone https://github.com/irene1997124-maker/S3-BRAND-002-figma-skin.git
+cd S3-BRAND-002-figma-skin
+python3 verify_bindings.py    # 只須 Python 3 標準庫 → 13/13
+python3 verify_plugin.py      # 只須 Python 3 標準庫 → 16/16
+python3 final_audit.py        # Python 3 + Node.js → 21/21（用 mock/ 實際執行 code.js）
+```
+
+三個腳本都以相對路徑讀取同一目錄的 `code.js` / `差異說明.md` / `bindings.json` / `tokens.json`，clone 落嚟即可跑，無需額外設定。原始輸出可用 `logs/运行输出说明.md` 內的指令重新產生。
+
+重現 Figma 畫板：`code.js` + `manifest.json` + `tokens.json` 放同一資料夾 → Figma 桌面版 → Plugins → Development → Import new plugin from manifest… → 執行「建立 12 類組件皮膚稿」→ 會建立 page「組件皮膚稿 v1」內 13 個畫板，完成訊息顯示「全部變量綁定成功」。
+
+---
+
+八、保密與數據
+
+示例文案全部虛構，佔位品牌名使用「會員空間平台」；交付物不含任何真實客戶名稱或企業信息，不引入任何向境外傳送資料的第三方 SDK。
