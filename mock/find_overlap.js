@@ -1,1 +1,30 @@
-Y29uc3QgeyBjYWxscyB9ID0gcmVxdWlyZSgnLi9tb2NrMi5qcycpOwpjb25zdCBmcz1yZXF1aXJlKCdmcycpLCB2bT1yZXF1aXJlKCd2bScpOwpjb25zdCBmaWdtYT1nbG9iYWwuZmlnbWE7IGZpZ21hLmNvbW1hbmQ9J2J1aWxkLXNraW5zJzsKY29uc3QgY3R4PXtmaWdtYSxjb25zb2xlLHNldFRpbWVvdXQsUHJvbWlzZSxyZXF1aXJlfTsgY3R4Lmdsb2JhbFRoaXM9Y3R4Owp2bS5jcmVhdGVDb250ZXh0KGN0eCk7CmxldCBjb2RlID0gZnMucmVhZEZpbGVTeW5jKHByb2Nlc3MuZW52LkhPTUUrJy9jbGF3aHVudF9maWdtYV9za2luL3BsdWdpbi9jb2RlLmpzJywndXRmOCcpOwpjb2RlID0gY29kZS5yZXBsYWNlKCdhc3luYyBmdW5jdGlvbiBidWlsZCgpIHsnLCAnZ2xvYmFsVGhpcy5fX2J1aWxkID0gYXN5bmMgZnVuY3Rpb24gYnVpbGQoKSB7Jyk7CmNvZGUgPSBjb2RlLnJlcGxhY2UoL2lmIFwoZmlnbWFcLmNvbW1hbmQgPT09ICJidWlsZC1za2lucyJcKSBce1tcc1xTXSokLywgJycpOwp2bS5ydW5JbkNvbnRleHQoY29kZSwgY3R4LCB7ZmlsZW5hbWU6J2NvZGUuanMnfSk7Cihhc3luYyAoKT0+ewogIGF3YWl0IGN0eC5fX2J1aWxkKCk7CiAgYXdhaXQgbmV3IFByb21pc2Uocj0+c2V0VGltZW91dChyLDMwMCkpOwogIGNvbnN0IHBhZ2UgPSBmaWdtYS5yb290LmZpbmRDaGlsZHJlbihuPT5uLm5hbWU9PT0n57WE5Lu255qu6Iaa56i/IHYxJylbMF07CiAgY29uc29sZS5sb2coJz09PSDmiYDmnInnlavmnb8geSDluqfmqJkgPT09Jyk7CiAgcGFnZS5jaGlsZHJlbi5mb3JFYWNoKGY9PmNvbnNvbGUubG9nKGAgICR7Zi5uYW1lLnBhZEVuZCg0MCl9IHk9JHtmLnl9IGg9JHtmLmhlaWdodH0gYm90dG9tPSR7Zi55K2YuaGVpZ2h0fWApKTsKICAvLyDmkLXmiYDmnIkgdGV4dCDnr4Dpu57vvIzph43nlormqqLmn6XvvIjlkIzkuIAgcGFnZSDkuIrvvIzot6jnlavmnb/vvIkKICBjb25zdCBhbGw9W107CiAgY29uc3Qgd2Fsaz0obixveCxveSxvd25lcik9PnsKICAgIGNvbnN0IHg9b3grKG4ueHx8MCksIHk9b3krKG4ueXx8MCk7CiAgICBpZihuLnR5cGU9PT0nVEVYVCcpIGFsbC5wdXNoKHtuYW1lOm4ubmFtZSwgdGV4dDoobi5jaGFyYWN0ZXJzfHwnJykuc2xpY2UoMCwyOCksIHgsIHksIHc6bi53aWR0aCwgaDpuLmhlaWdodCwgb3duZXJ9KTsKICAgIChuLmNoaWxkcmVufHxbXSkuZm9yRWFjaChjPT53YWxrKGMseCx5LG93bmVyKSk7CiAgfTsKICBwYWdlLmNoaWxkcmVuLmZvckVhY2goZj0+d2FsayhmLDAsMCxmLm5hbWUpKTsKICBjb25zb2xlLmxvZygnXG49PT0g5paH5a2X6YeN55aK77yI6Leo55Wr5p2/ICsg5ZCM55Wr5p2/77yJPT09Jyk7CiAgZm9yKGxldCBpPTA7aTxhbGwubGVuZ3RoO2krKykgZm9yKGxldCBqPWkrMTtqPGFsbC5sZW5ndGg7aisrKXsKICAgIGNvbnN0IGE9YWxsW2ldLCBiPWFsbFtqXTsKICAgIGNvbnN0IG92ID0gYS54IDwgYi54K2Iudy0yICYmIGIueCA8IGEueCthLnctMiAmJiBhLnkgPCBiLnkrYi5oLTIgJiYgYi55IDwgYS55K2EuaC0yOwogICAgaWYob3YpIGNvbnNvbGUubG9nKGAgIOKdjCAiJHthLnRleHR9IiBbJHthLm93bmVyfV0g4oaUICIke2IudGV4dH0iIFske2Iub3duZXJ9XWApOwogIH0KfSkoKTsK
+const { calls } = require('./mock2.js');
+const fs=require('fs'), vm=require('vm');
+const figma=global.figma; figma.command='build-skins';
+const ctx={figma,console,setTimeout,Promise,require}; ctx.globalThis=ctx;
+vm.createContext(ctx);
+let code = fs.readFileSync(process.env.HOME+'/clawhunt_figma_skin/plugin/code.js','utf8');
+code = code.replace('async function build() {', 'globalThis.__build = async function build() {');
+code = code.replace(/if \(figma\.command === "build-skins"\) \{[\s\S]*$/, '');
+vm.runInContext(code, ctx, {filename:'code.js'});
+(async ()=>{
+  await ctx.__build();
+  await new Promise(r=>setTimeout(r,300));
+  const page = figma.root.findChildren(n=>n.name==='組件皮膚稿 v1')[0];
+  console.log('=== 所有畫板 y 座標 ===');
+  page.children.forEach(f=>console.log(`  ${f.name.padEnd(40)} y=${f.y} h=${f.height} bottom=${f.y+f.height}`));
+  // 搵所有 text 節點，重疊檢查（同一 page 上，跨畫板）
+  const all=[];
+  const walk=(n,ox,oy,owner)=>{
+    const x=ox+(n.x||0), y=oy+(n.y||0);
+    if(n.type==='TEXT') all.push({name:n.name, text:(n.characters||'').slice(0,28), x, y, w:n.width, h:n.height, owner});
+    (n.children||[]).forEach(c=>walk(c,x,y,owner));
+  };
+  page.children.forEach(f=>walk(f,0,0,f.name));
+  console.log('\n=== 文字重疊（跨畫板 + 同畫板）===');
+  for(let i=0;i<all.length;i++) for(let j=i+1;j<all.length;j++){
+    const a=all[i], b=all[j];
+    const ov = a.x < b.x+b.w-2 && b.x < a.x+a.w-2 && a.y < b.y+b.h-2 && b.y < a.y+a.h-2;
+    if(ov) console.log(`  ❌ "${a.text}" [${a.owner}] ↔ "${b.text}" [${b.owner}]`);
+  }
+})();
