@@ -23,10 +23,10 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CODE = os.path.join(HERE, 'code.js')
-TOKENS = os.path.join(HERE, 'tokens.json')
-BINDINGS = os.path.join(HERE, 'bindings.json')
-DIFF = os.path.join(HERE, '差異說明.md')
-SOLUTION = os.path.join(HERE, 'solution_text.txt')
+TOKENS = os.path.join(HERE, '03-tokens.json')
+BINDINGS = os.path.join(HERE, '02-bindings.json')
+DIFF = os.path.join(HERE, '01-difference-spec.md')
+SOLUTION = os.path.join(HERE, '08-solution-text.txt')
 
 BANNED = ['g1s', 'banitore', '便利妥', 'manuela', 'diamant', 'wandola', '搵到啦', 'fiyaa']
 
@@ -119,20 +119,23 @@ def main():
     check('bindings.json 總變量項數 = %d' % total,
           bindings['_meta']['總變量項數'] == total)
     if solution:
-        m = re.search(r'共 (\d+) 項', solution)
-        check('標書聲明 AC2 總數 = %d' % total, bool(m) and int(m.group(1)) == total,
-              '' if m else '未搵到')
-        # 對照表加總
-        t = 0
+        # 標書內逐組件變量項數（`**NN 名稱**（N 項）：…`）
+        doc_counts = {}
         for l in solution.split('\n'):
-            mm = re.match(r'^\| \d\d [^|]+\| [^|]+\| (\d+) \|$', l)
+            mm = re.match(r'^\*\*(\d\d) [^\*]+\*\*（(\d+) 項）', l)
             if mm:
-                t += int(mm.group(1))
-        check('標書狀態實例對照表加總 = %d' % total, t == total, '實際 %d' % t)
+                doc_counts[mm.group(1)] = int(mm.group(2))
+        check('標書列出 12 個組件的變量項數', len(doc_counts) == 12, '實際 %d' % len(doc_counts))
+        doc_total = sum(doc_counts.values())
+        check('標書 12 組件變量項數加總 = %d' % total, doc_total == total, '實際 %d' % doc_total)
+        # 逐組件同 bindings.json 交叉核對
+        mism = [k for k, c in doc_counts.items()
+                if k in comps and c != len(comps[k]['變量'])]
+        check('標書每組件項數 = bindings.json 記錄', not mism, str(mism))
 
     # ---- 6. 無失效 token 引用 ----
     print("\n【6】交付文件 token 引用有效性")
-    for name, content in [('差異說明.md', diff), ('solution_text.txt', solution)]:
+    for name, content in [('01-difference-spec.md', diff), ('08-solution-text.txt', solution)]:
         if content is None:
             continue
         refs = set(re.findall(r'`?((?:td|bd)/[a-zA-Z0-9\-/]+)`?', content))
@@ -142,7 +145,7 @@ def main():
     # ---- 7. 保密 ----
     print("\n【7】保密檢查")
     leaks = []
-    for name, content in [('差異說明.md', diff), ('solution_text.txt', solution)]:
+    for name, content in [('01-difference-spec.md', diff), ('08-solution-text.txt', solution)]:
         if content is None:
             continue
         low = content.lower()
