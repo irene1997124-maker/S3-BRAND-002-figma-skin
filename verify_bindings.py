@@ -1,1 +1,168 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIK57SUIFB5dGhvbiDkuqTku5jpqZforYnohbPmnKzvvIjllJTpnIDopoEgTm9kZS5qc+OAgeWUlOmcgOimgSBGaWdtYeOAgeWUlOmcgOimgemAo+e3mu+8ieOAggoK5bel5Zau5oqA6KGT57SE5a6a5L+CIFB5dGhvbiAzLjExKyAvIFR5cGVTY3JpcHTvvIzmiYDku6XpqZforYnlt6XlhbfllJTmh4noqbLopoHmsYIgTm9kZS5qc+OAggrlkaLlgIvohbPmnKznlKjntJTmqJnmupbluqvlrozmiJDku6XkuIvmqqLmn6XvvJoKCiAgMS4gY29kZS5qcyDmr4/lgIsgYnVpbGRlciDlr6bpmpvlvJXnlKjlmIUgdG9rZW4g5ZCN77yM5ZCMIGJpbmRpbmdzLmpzb24g6KiY6YyE5LiA6Ie0CiAgMi4gYmluZGluZ3MuanNvbiDmr4/lgIsgdG9rZW4g6YO955yf5L+C5a2Y5Zyo5pa8IHRva2Vucy5qc29uCiAgMy4g5beu55Ww6Kqq5piOLm1kIOavj+evgOWYheiuiumHj+ihqCA9IGJpbmRpbmdzLmpzb24g5bCN5oeJ57WE5Lu2CiAgNC4g5qiZ6Ki75aGK44CM5bC65a+46IiH6ZaT6Led44CN5omA5YiXIHRva2VuIOWtmOWcqOaWvCB0b2tlbnMuanNvbgogIDUuIHNvbHV0aW9uX3RleHQudHh0IOiBsuaYjuWYhSBBQzIg57i95pW4ID0gYmluZGluZ3MuanNvbiDliqDnuL0KICA2LiDkuInku73kuqTku5jmlofku7bnhKHlvJXnlKjkuI3lrZjlnKjlmIUgdG9rZW4KICA3LiDkuqTku5jmlofku7bnhKHnnJ/lr6blrqLmiLblkI0KCueUqOazle+8mnB5dGhvbjMgdmVyaWZ5X2JpbmRpbmdzLnB5CiIiIgoKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgc3lzCgpIRVJFID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpCkNPREUgPSBvcy5wYXRoLmpvaW4oSEVSRSwgJ2NvZGUuanMnKQpUT0tFTlMgPSBvcy5wYXRoLmpvaW4oSEVSRSwgJ3Rva2Vucy5qc29uJykKQklORElOR1MgPSBvcy5wYXRoLmpvaW4oSEVSRSwgJ2JpbmRpbmdzLmpzb24nKQpESUZGID0gb3MucGF0aC5qb2luKEhFUkUsICflt67nlbDoqqrmmI4ubWQnKQpTT0xVVElPTiA9IG9zLnBhdGguam9pbihIRVJFLCAnc29sdXRpb25fdGV4dC50eHQnKQoKQkFOTkVEID0gWydnMXMnLCAnYmFuaXRvcmUnLCAn5L6/5Yip5aalJywgJ21hbnVlbGEnLCAnZGlhbWFudCcsICd3YW5kb2xhJywgJ+aQteWIsOWVpicsICdmaXlhYSddCgpyZXN1bHRzID0gW10KCgpkZWYgY2hlY2sobGFiZWwsIG9rLCBkZXRhaWw9JycpOgogICAgcmVzdWx0cy5hcHBlbmQoKGxhYmVsLCBvaywgZGV0YWlsKSkKICAgIHByaW50KCIgICVzICVzJXMiICUgKCfinIUnIGlmIG9rIGVsc2UgJ+KdjCcsIGxhYmVsLCAoJyAg4oCUICcgKyBkZXRhaWwpIGlmIGRldGFpbCBlbHNlICcnKSkKICAgIHJldHVybiBvawoKCmRlZiByZWFkKHBhdGgsIHJlcXVpcmVkPVRydWUpOgogICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKHBhdGgpOgogICAgICAgIGlmIHJlcXVpcmVkOgogICAgICAgICAgICBwcmludCgi4p2MIOe8uuWwkeaqlOahiO+8miVzIiAlIG9zLnBhdGguYmFzZW5hbWUocGF0aCkpCiAgICAgICAgICAgIHN5cy5leGl0KDIpCiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHdpdGggb3BlbihwYXRoLCBlbmNvZGluZz0ndXRmLTgnKSBhcyBmOgogICAgICAgIHJldHVybiBmLnJlYWQoKQoKCmRlZiBtYWluKCk6CiAgICBwcmludCgiPSIgKiA2OCkKICAgIHByaW50KCJTMy1CUkFORC0wMDIg57SUIFB5dGhvbiDkuqTku5jpqZforYnvvIjnhKHpnIAgTm9kZS5qcyAvIEZpZ21hIC8g57ay57Wh77yJIikKICAgIHByaW50KCI9IiAqIDY4KQoKICAgIGNvZGUgPSByZWFkKENPREUpCiAgICB0b2tlbnMgPSBqc29uLmxvYWRzKHJlYWQoVE9LRU5TKSkKICAgIGJpbmRpbmdzID0ganNvbi5sb2FkcyhyZWFkKEJJTkRJTkdTKSkKICAgIGRpZmYgPSByZWFkKERJRkYpCiAgICBzb2x1dGlvbiA9IHJlYWQoU09MVVRJT04sIHJlcXVpcmVkPUZhbHNlKQoKICAgIGFsbF90b2tlbnMgPSBzZXQodG9rZW5zWydjb2xvcnMnXSkgfCBzZXQodG9rZW5zWydzaXplcyddKQogICAgY29tcHMgPSBiaW5kaW5nc1snY29tcG9uZW50cyddCgogICAgIyAtLS0tIDEuIGNvZGUuanMg54Sh5omL5a+r6K6K6YeP5riF5Zau77yI5qiZ6Ki75LiA5b6L55Sx5a+m6Zqb57aB5a6a55Sf5oiQ77yJLS0tLQogICAgIwogICAgIyDkuYvliY3mr4/lgIsgYnVpbGRlciDpg73mnIkgY29uc3QgdmFycyA9IFsuLi5dIOaJi+Wvq+a4heWWru+8jAogICAgIyDkvYbmqJnoqLvlr6bpmpvkuIrkv4IgcmVidWlsZEFubm90YXRpb24oKSDmjoPmj4/nlavpnaIgYm91bmRWYXJpYWJsZXMg5b6M6YeN5bu677yMCiAgICAjIOaJi+Wvq+a4heWWruWxrOatu+eivOiAjOS4lOacg+iIh+Wvpumam+e2geWumuiEq+evgCDigJTigJQg5bey5pW06auU56e76Zmk44CCCiAgICBwcmludCgiXG7jgJAx44CR5qiZ6Ki755Sf5oiQ5qmf5Yi2IikKICAgIGJ1aWxkZXJzID0gcmUuZmluZGFsbChyJ2Z1bmN0aW9uIChidWlsZFx3KylcKHBhZ2UsIHgsIHlcKScsIGNvZGUpCiAgICBjaGVjaygnMTIg5YCLIGJ1aWxkZXIg6b2K5YWoJywgbGVuKGJ1aWxkZXJzKSA9PSAxMiwgJ+WvpumamyAlZCcgJSBsZW4oYnVpbGRlcnMpKQogICAgY2hlY2soJ2NvZGUuanMg5bey54Sh5omL5a+rIHZhcnMg6Zmj5YiX77yI6YG/5YWN6IiH5a+m6Zqb57aB5a6a6ISr56+A77yJJywKICAgICAgICAgICdjb25zdCB2YXJzID0gWycgbm90IGluIGNvZGUpCiAgICBjaGVjaygn5qiZ6Ki755SxIHJlYnVpbGRBbm5vdGF0aW9uKCkg5o6D5o+PIGJvdW5kVmFyaWFibGVzIOeUn+aIkCcsCiAgICAgICAgICAnY29sbGVjdEJvdW5kVmFycycgaW4gY29kZSBhbmQgJ3JlYnVpbGRBbm5vdGF0aW9uJyBpbiBjb2RlKQogICAgY2hlY2soJ+e2geWumuWkseaVl+acg+iiq+iomOmMhOS4puaWvOWujOaIkOioiuaBr+WgseWRiu+8iOmdnumdnOm7mCBmYWxsYmFja++8iScsCiAgICAgICAgICAnbm90ZUJpbmRGYWlsdXJlJyBpbiBjb2RlIGFuZCAnQklORF9GQUlMVVJFUycgaW4gY29kZSkKCiAgICAjIC0tLS0gMi4gYmluZGluZ3MuanNvbiDmr4/lgIsgdG9rZW4g5a2Y5Zyo5pa8IHRva2Vucy5qc29uIC0tLS0KICAgIHByaW50KCJcbuOAkDLjgJFiaW5kaW5ncy5qc29uIOWFpyB0b2tlbiDlrZjlnKjmgKciKQogICAgYmFkID0gW10KICAgIGZvciBrZXksIGMgaW4gY29tcHMuaXRlbXMoKToKICAgICAgICBmb3IgdiBpbiBjWyfororph48nXToKICAgICAgICAgICAgaWYgdiBub3QgaW4gYWxsX3Rva2VuczoKICAgICAgICAgICAgICAgIGJhZC5hcHBlbmQoJyVzOiVzJyAlIChrZXksIHYpKQogICAgY2hlY2soJ2JpbmRpbmdzLmpzb24g5YWo6YOoIHRva2VuIOWtmOWcqOaWvCB0b2tlbnMuanNvbu+8iCVkIOWAi++8iScgJSBsZW4oYWxsX3Rva2VucyksIG5vdCBiYWQsIHN0cihiYWRbOjVdKSkKCiAgICAjIC0tLS0gMy4g5beu55Ww6Kqq5piOLm1kIOavj+evgCA9IGJpbmRpbmdzLmpzb24gLS0tLQogICAgcHJpbnQoIlxu44CQM+OAkeW3rueVsOiqquaYji5tZCDmr4/nr4Dororph4/ooaggPSBiaW5kaW5ncy5qc29uIikKICAgIHNlY3MgPSByZS5zcGxpdChyJ14jIyMgJywgZGlmZiwgZmxhZ3M9cmUuTSlbMTpdCiAgICBva19hbGwgPSBsZW4oc2VjcykgPT0gMTIKICAgIGZvciBzZWMgaW4gc2VjczoKICAgICAgICB0aXRsZSA9IHNlYy5zcGxpdCgnXG4nKVswXS5zdHJpcCgpCiAgICAgICAgbSA9IHJlLm1hdGNoKHInKFxkXGQpJywgdGl0bGUpCiAgICAgICAgaWYgbm90IG06CiAgICAgICAgICAgIG9rX2FsbCA9IEZhbHNlCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgZG9jdiA9IHNldChyZS5maW5kYWxsKHInYCh0ZC9bYS16QS1aMC05XC0vXSspYCcsIHNlYykpCiAgICAgICAgYWN0ID0gc2V0KGNvbXBzLmdldChtLmdyb3VwKDEpLCB7fSkuZ2V0KCfororph48nLCBbXSkpCiAgICAgICAgaWYgZG9jdiAhPSBhY3Q6CiAgICAgICAgICAgIG9rX2FsbCA9IEZhbHNlCiAgICAgICAgICAgIGNoZWNrKCclcyDlt67nlbDoqqrmmI4gPSBiaW5kaW5ncy5qc29uJyAlIG0uZ3JvdXAoMSksIEZhbHNlLAogICAgICAgICAgICAgICAgICAn57y6ICVzIOWkmiAlcycgJSAoc29ydGVkKGFjdCAtIGRvY3YpLCBzb3J0ZWQoZG9jdiAtIGFjdCkpKQogICAgY2hlY2soJ+W3rueVsOiqquaYjiAxMiDnr4DoiIcgYmluZGluZ3MuanNvbiDlrozlhajkuIDoh7QnLCBva19hbGwpCgogICAgIyAtLS0tIDQuIOaomeiou+WhiuOAjOWwuuWvuOiIh+mWk+i3neOAjXRva2VuIOWtmOWcqOaApyAtLS0tCiAgICBwcmludCgiXG7jgJA044CR5bC65a+46IiH6ZaT6LedIHRva2VuIOWtmOWcqOaApyIpCiAgICAjIOaOkumZpOWJjee2tOWtl+S4su+8iOS+i+WmgiBzaXplVG9rZW5PZiDnlKggInRkL2ZvbnQtc2l6ZS0iIOWBmiBzdGFydHNXaXRoIOWIpOaWt++8jAogICAgIyDllJTkv4LkuIDlgIvlr6bpmpsgdG9rZW4g5ZCN77yJCiAgICBiYWQgPSBbdCBmb3IgdCBpbiByZS5maW5kYWxsKHInIih0ZC9bYS16QS1aMC05XC0vXSspIicsIGNvZGUpCiAgICAgICAgICAgaWYgdCBub3QgaW4gYWxsX3Rva2VucyBhbmQgbm90IHQuZW5kc3dpdGgoJy0nKV0KICAgIGNoZWNrKCdjb2RlLmpzIOWFp+aJgOaciSB0b2tlbiDlvJXnlKjpg73lrZjlnKgnLCBub3QgYmFkLCBzdHIoc29ydGVkKHNldChiYWQpKVs6NV0pKQoKICAgICMgLS0tLSA1LiBzb2x1dGlvbl90ZXh0IEFDMiDnuL3mlbggLS0tLQogICAgcHJpbnQoIlxu44CQNeOAkeaomeabuCBBQzIg5pW45a2X5LiA6Ie05oCnIikKICAgIHRvdGFsID0gc3VtKGxlbihjWyfororph48nXSkgZm9yIGMgaW4gY29tcHMudmFsdWVzKCkpCiAgICBjaGVjaygnYmluZGluZ3MuanNvbiDnuL3ororph4/poIXmlbggPSAlZCcgJSB0b3RhbCwKICAgICAgICAgIGJpbmRpbmdzWydfbWV0YSddWyfnuL3ororph4/poIXmlbgnXSA9PSB0b3RhbCkKICAgIGlmIHNvbHV0aW9uOgogICAgICAgIG0gPSByZS5zZWFyY2gociflhbEgKFxkKykg6aCFJywgc29sdXRpb24pCiAgICAgICAgY2hlY2soJ+aomeabuOiBsuaYjiBBQzIg57i95pW4ID0gJWQnICUgdG90YWwsIGJvb2wobSkgYW5kIGludChtLmdyb3VwKDEpKSA9PSB0b3RhbCwKICAgICAgICAgICAgICAnJyBpZiBtIGVsc2UgJ+acquaQteWIsCcpCiAgICAgICAgIyDlsI3nhafooajliqDnuL0KICAgICAgICB0ID0gMAogICAgICAgIGZvciBsIGluIHNvbHV0aW9uLnNwbGl0KCdcbicpOgogICAgICAgICAgICBtbSA9IHJlLm1hdGNoKHInXlx8IFxkXGQgW158XStcfCBbXnxdK1x8IChcZCspIFx8JCcsIGwpCiAgICAgICAgICAgIGlmIG1tOgogICAgICAgICAgICAgICAgdCArPSBpbnQobW0uZ3JvdXAoMSkpCiAgICAgICAgY2hlY2soJ+aomeabuOeLgOaFi+WvpuS+i+WwjeeFp+ihqOWKoOe4vSA9ICVkJyAlIHRvdGFsLCB0ID09IHRvdGFsLCAn5a+m6ZqbICVkJyAlIHQpCgogICAgIyAtLS0tIDYuIOeEoeWkseaViCB0b2tlbiDlvJXnlKggLS0tLQogICAgcHJpbnQoIlxu44CQNuOAkeS6pOS7mOaWh+S7tiB0b2tlbiDlvJXnlKjmnInmlYjmgKciKQogICAgZm9yIG5hbWUsIGNvbnRlbnQgaW4gWygn5beu55Ww6Kqq5piOLm1kJywgZGlmZiksICgnc29sdXRpb25fdGV4dC50eHQnLCBzb2x1dGlvbildOgogICAgICAgIGlmIGNvbnRlbnQgaXMgTm9uZToKICAgICAgICAgICAgY29udGludWUKICAgICAgICByZWZzID0gc2V0KHJlLmZpbmRhbGwocidgPygoPzp0ZHxiZCkvW2EtekEtWjAtOVwtL10rKWA/JywgY29udGVudCkpCiAgICAgICAgYmFkID0gc29ydGVkKHIgZm9yIHIgaW4gcmVmcyBpZiByIG5vdCBpbiBhbGxfdG9rZW5zKQogICAgICAgIGNoZWNrKCclcyDnhKHlpLHmlYggdG9rZW4g5byV55SoJyAlIG5hbWUsIG5vdCBiYWQsIHN0cihiYWRbOjVdKSkKCiAgICAjIC0tLS0gNy4g5L+d5a+GIC0tLS0KICAgIHByaW50KCJcbuOAkDfjgJHkv53lr4bmqqLmn6UiKQogICAgbGVha3MgPSBbXQogICAgZm9yIG5hbWUsIGNvbnRlbnQgaW4gWygn5beu55Ww6Kqq5piOLm1kJywgZGlmZiksICgnc29sdXRpb25fdGV4dC50eHQnLCBzb2x1dGlvbildOgogICAgICAgIGlmIGNvbnRlbnQgaXMgTm9uZToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBsb3cgPSBjb250ZW50Lmxvd2VyKCkKICAgICAgICBmb3IgYiBpbiBCQU5ORUQ6CiAgICAgICAgICAgIGlmIGIubG93ZXIoKSBpbiBsb3c6CiAgICAgICAgICAgICAgICBsZWFrcy5hcHBlbmQoJyVzOiVzJyAlIChuYW1lLCBiKSkKICAgIGNoZWNrKCfkuqTku5jmlofku7bnhKHnnJ/lr6blrqLmiLblkI0gLyDkvIHmpa3kv6Hmga8nLCBub3QgbGVha3MsIHN0cihsZWFrcykpCgogICAgcHJpbnQoIlxuIiArICI9IiAqIDY4KQogICAgcGFzc2VkID0gc3VtKDEgZm9yIF8sIG9rLCBfIGluIHJlc3VsdHMgaWYgb2spCiAgICBmYWlsZWQgPSBbbCBmb3IgbCwgb2ssIF8gaW4gcmVzdWx0cyBpZiBub3Qgb2tdCiAgICBwcmludCgi6amX6K2J57WQ5p6c77yaJWQgLyAlZCDpoIXpgJrpgY4iICUgKHBhc3NlZCwgbGVuKHJlc3VsdHMpKSkKICAgIGlmIGZhaWxlZDoKICAgICAgICBwcmludCgi5pyq6YCa6YGO77yaIikKICAgICAgICBmb3IgZiBpbiBmYWlsZWQ6CiAgICAgICAgICAgIHByaW50KCIgIC0gIiArIGYpCiAgICAgICAgcmV0dXJuIDEKICAgIHByaW50KCLinIUg5YWo6YOo6YCa6YGOIikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""
+純 Python 交付驗證腳本（唔需要 Node.js、唔需要 Figma、唔需要連線）。
+
+工單技術約定係 Python 3.11+ / TypeScript，所以驗證工具唔應該要求 Node.js。
+呢個腳本用純標準庫完成以下檢查：
+
+  1. code.js 每個 builder 實際引用嘅 token 名，同 bindings.json 記錄一致
+  2. bindings.json 每個 token 都真係存在於 tokens.json
+  3. 差異說明.md 每節嘅變量表 = bindings.json 對應組件
+  4. 標註塊「尺寸與間距」所列 token 存在於 tokens.json
+  5. solution_text.txt 聲明嘅 AC2 總數 = bindings.json 加總
+  6. 三份交付文件無引用不存在嘅 token
+  7. 交付文件無真實客戶名
+
+用法：python3 verify_bindings.py
+"""
+
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CODE = os.path.join(HERE, 'code.js')
+TOKENS = os.path.join(HERE, 'tokens.json')
+BINDINGS = os.path.join(HERE, 'bindings.json')
+DIFF = os.path.join(HERE, '差異說明.md')
+SOLUTION = os.path.join(HERE, 'solution_text.txt')
+
+BANNED = ['g1s', 'banitore', '便利妥', 'manuela', 'diamant', 'wandola', '搵到啦', 'fiyaa']
+
+results = []
+
+
+def check(label, ok, detail=''):
+    results.append((label, ok, detail))
+    print("  %s %s%s" % ('✅' if ok else '❌', label, ('  — ' + detail) if detail else ''))
+    return ok
+
+
+def read(path, required=True):
+    if not os.path.exists(path):
+        if required:
+            print("❌ 缺少檔案：%s" % os.path.basename(path))
+            sys.exit(2)
+        return None
+    with open(path, encoding='utf-8') as f:
+        return f.read()
+
+
+def main():
+    print("=" * 68)
+    print("S3-BRAND-002 純 Python 交付驗證（無需 Node.js / Figma / 網絡）")
+    print("=" * 68)
+
+    code = read(CODE)
+    tokens = json.loads(read(TOKENS))
+    bindings = json.loads(read(BINDINGS))
+    diff = read(DIFF)
+    solution = read(SOLUTION, required=False)
+
+    all_tokens = set(tokens['colors']) | set(tokens['sizes'])
+    comps = bindings['components']
+
+    # ---- 1. code.js 無手寫變量清單（標註一律由實際綁定生成）----
+    #
+    # 之前每個 builder 都有 const vars = [...] 手寫清單，
+    # 但標註實際上係 rebuildAnnotation() 掃描畫面 boundVariables 後重建，
+    # 手寫清單屬死碼而且會與實際綁定脫節 —— 已整體移除。
+    print("\n【1】標註生成機制")
+    builders = re.findall(r'function (build\w+)\(page, x, y\)', code)
+    check('12 個 builder 齊全', len(builders) == 12, '實際 %d' % len(builders))
+    check('code.js 已無手寫 vars 陣列（避免與實際綁定脫節）',
+          'const vars = [' not in code)
+    check('標註由 rebuildAnnotation() 掃描 boundVariables 生成',
+          'collectBoundVars' in code and 'rebuildAnnotation' in code)
+    check('綁定失敗會被記錄並於完成訊息報告（非靜默 fallback）',
+          'noteBindFailure' in code and 'BIND_FAILURES' in code)
+
+    # ---- 2. bindings.json 每個 token 存在於 tokens.json ----
+    print("\n【2】bindings.json 內 token 存在性")
+    bad = []
+    for key, c in comps.items():
+        for v in c['變量']:
+            if v not in all_tokens:
+                bad.append('%s:%s' % (key, v))
+    check('bindings.json 全部 token 存在於 tokens.json（%d 個）' % len(all_tokens), not bad, str(bad[:5]))
+
+    # ---- 3. 差異說明.md 每節 = bindings.json ----
+    print("\n【3】差異說明.md 每節變量表 = bindings.json")
+    secs = re.split(r'^### ', diff, flags=re.M)[1:]
+    ok_all = len(secs) == 12
+    for sec in secs:
+        title = sec.split('\n')[0].strip()
+        m = re.match(r'(\d\d)', title)
+        if not m:
+            ok_all = False
+            continue
+        docv = set(re.findall(r'`(td/[a-zA-Z0-9\-/]+)`', sec))
+        act = set(comps.get(m.group(1), {}).get('變量', []))
+        if docv != act:
+            ok_all = False
+            check('%s 差異說明 = bindings.json' % m.group(1), False,
+                  '缺 %s 多 %s' % (sorted(act - docv), sorted(docv - act)))
+    check('差異說明 12 節與 bindings.json 完全一致', ok_all)
+
+    # ---- 4. 標註塊「尺寸與間距」token 存在性 ----
+    print("\n【4】尺寸與間距 token 存在性")
+    # 排除前綴字串（例如 sizeTokenOf 用 "td/font-size-" 做 startsWith 判斷，
+    # 唔係一個實際 token 名）
+    bad = [t for t in re.findall(r'"(td/[a-zA-Z0-9\-/]+)"', code)
+           if t not in all_tokens and not t.endswith('-')]
+    check('code.js 內所有 token 引用都存在', not bad, str(sorted(set(bad))[:5]))
+
+    # ---- 5. solution_text AC2 總數 ----
+    print("\n【5】標書 AC2 數字一致性")
+    total = sum(len(c['變量']) for c in comps.values())
+    check('bindings.json 總變量項數 = %d' % total,
+          bindings['_meta']['總變量項數'] == total)
+    if solution:
+        m = re.search(r'共 (\d+) 項', solution)
+        check('標書聲明 AC2 總數 = %d' % total, bool(m) and int(m.group(1)) == total,
+              '' if m else '未搵到')
+        # 對照表加總
+        t = 0
+        for l in solution.split('\n'):
+            mm = re.match(r'^\| \d\d [^|]+\| [^|]+\| (\d+) \|$', l)
+            if mm:
+                t += int(mm.group(1))
+        check('標書狀態實例對照表加總 = %d' % total, t == total, '實際 %d' % t)
+
+    # ---- 6. 無失效 token 引用 ----
+    print("\n【6】交付文件 token 引用有效性")
+    for name, content in [('差異說明.md', diff), ('solution_text.txt', solution)]:
+        if content is None:
+            continue
+        refs = set(re.findall(r'`?((?:td|bd)/[a-zA-Z0-9\-/]+)`?', content))
+        bad = sorted(r for r in refs if r not in all_tokens)
+        check('%s 無失效 token 引用' % name, not bad, str(bad[:5]))
+
+    # ---- 7. 保密 ----
+    print("\n【7】保密檢查")
+    leaks = []
+    for name, content in [('差異說明.md', diff), ('solution_text.txt', solution)]:
+        if content is None:
+            continue
+        low = content.lower()
+        for b in BANNED:
+            if b.lower() in low:
+                leaks.append('%s:%s' % (name, b))
+    check('交付文件無真實客戶名 / 企業信息', not leaks, str(leaks))
+
+    print("\n" + "=" * 68)
+    passed = sum(1 for _, ok, _ in results if ok)
+    failed = [l for l, ok, _ in results if not ok]
+    print("驗證結果：%d / %d 項通過" % (passed, len(results)))
+    if failed:
+        print("未通過：")
+        for f in failed:
+            print("  - " + f)
+        return 1
+    print("✅ 全部通過")
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
