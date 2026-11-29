@@ -1,0 +1,23 @@
+================================================================
+Figma Plugin API 靜態驗證：/private/tmp/s3repo/code.js
+================================================================
+  ✅ dynamic-page 禁用 API
+  ✅ paint.color 內冇 alpha
+  ✅ setBoundVariableForPaint 有接返回值
+  ✅ 綁定後無寫 opacity
+  ✅ setValueForMode 格式
+  ✅ 有 loadFontAsync
+  ✅ 變數層級 try/catch
+  ✅ buildVariables 外層保護
+  ✅ boundPaint fallback
+  ✅ 引用的 token 全部存在
+  ✅ 無 figma.currentPage 同步賦值
+  ✅ 無移除 page 嘅操作
+  ✅ alphaOf 支援百分比寫法
+  ✅ setBoundVariable 欄位全部合法
+  ✅ 用到的 figma.* API 全部存在
+  ✅ 引用嘅 figma.* 屬性全部存在
+
+通過 16 / 16
+
+✅ 全部通過，可以喺 Figma 執行
