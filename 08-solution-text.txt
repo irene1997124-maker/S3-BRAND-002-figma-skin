@@ -1,7 +1,7 @@
 交付內容：**公開 GitHub 倉庫**（匿名可讀、不需帳號、不依賴任何腳本載入）——全部交付物都在此，逐項對照見下表。
 
 https://github.com/irene1997124-maker/S3-BRAND-002-figma-skin
-commit：`fcdc9f81206ce698f41f7a298b55b611c3705c4b`
+commit：`5e13244f8cb71dc6709e18f78e2006fc3ca5fa87`
 
 上一版三條驗收標準都無法核對，原因是交付物只放在需要登入的騰訊文檔與 Figma 裡。本版已**全部改為匿名可讀的副本**，內容本身未重做。
 
@@ -38,7 +38,7 @@ Figma 連結同時保留於第四節，可與源檔案交叉核對。
 | 買方要求 | 本版位置（倉庫內路徑，點擊即可讀） |
 |---|---|
 | 差異說明文檔（Markdown 或 PDF），保留逐組件「覆蓋了哪些變量」的表格 | `01-difference-spec.md`（第三節 12 個子章節，每節 = 覆蓋變量表 + 狀態變體對應 + 差異要點）|
-| 12 個組件的標註三段（所用變量名／尺寸與間距／實際尺寸）| `02-bindings.json`（逐組件實際綁定清單）＋ `03-tokens.json`（189 個 design token）＋ 本文件第三節的 12 節完整變量清單 ＋ `README.md` 的「Figma 檔案已建立」一節 |
+| 12 個組件的標註三段（所用變量名／尺寸與間距／實際尺寸）| `02-bindings.json`（逐組件實際綁定清單）＋ `03-tokens.json`（189 個 design token）＋ 本文件第四節的加總與逐組件索引 ＋ `README.md` 的「Figma 檔案已建立」一節 |
 | 12 張畫板渲染圖（可直接下載），按鈕四態須在渲染圖中可見 | `boards/01-按鈕_Button.png` … `boards/12-空態組件_Empty.png`（12 個 PNG，直接下載；按鈕四態見 `boards/01-按鈕_Button.png`）|
 | `verify_plugin.py` 與 `final_audit.py` 的原始運行輸出 | `04-logs/05-verify-plugin.out`、`04-logs/06-final-audit.out`、`04-logs/04-verify-bindings.out`（原始輸出，未改寫）＋ `04-logs/07-verification-outputs.md`（說明與重跑指令）|
 | Figma 連結改成匿名可查看，或附導出的源文件 | **見第零節：`015-figma-source.fig`（真實 Figma 本地副本，含 13 個獨立畫板，附 SHA-256 與匯出時間，無需帳號即可開啟核對）**；同時提供 `code.js` 為可重現產生全部畫板的 plugin 原始碼 |
@@ -107,31 +107,15 @@ Figma 檔案 key：`xHCD10JyxGpTOh21g1U0CC`，page「組件皮膚稿 v1」，內
 
 四、12 組件實際綁定的變量（166 項）
 
-由 `code.js` 執行後掃描畫面節點的 `boundVariables` 直接讀出，非人工填寫；標註塊內容亦由同一機制自動生成，故必然一致。變量名省略統一前綴 `td/`。加總：20 + 13 + 19 + 16 + 14 + 14 + 13 + 11 + 11 + 10 + 12 + 13 = **166 項**。
+由 `code.js` 執行後掃描畫面節點的 `boundVariables` 直接讀出，非人工填寫；Figma 畫板內的標註塊內容亦由同一機制自動生成，故兩者必然一致。變量名省略統一前綴 `td/`。
 
-**01 01 按鈕 Button**（20 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-2、brand-color-3、brand-color-7、brand-color-8、button-medium-height、error-color-7、error-color-8、font-size-body-medium、font-white-1、radius-default、radius-large、radius-round、radius-small、spacer-3、text-color-disabled、text-color-primary、text-color-secondary
+**加總：20 + 13 + 19 + 16 + 14 + 14 + 13 + 11 + 11 + 10 + 12 + 13 = 166 項**（按 01 按鈕 → 12 空態組件順序）。
 
-**02 02 單元格 Cell**（13 項）：bg-color-container、bg-color-page、component-stroke、font-size-body-medium、font-size-body-small、font-size-title-extraLarge、radius-default、radius-large、spacer-3、text-color-disabled、text-color-placeholder、text-color-primary、text-color-secondary
+逐組件的完整 166 項清單見兩處（同一份資料、兩種呈現）：
+- `02-bindings.json` —— 機器可讀，逐組件逐項列出實際綁定的變量名與統計；
+- `01-difference-spec.md` 第三節 —— 逐組件的人讀版覆蓋變量表（含狀態變體對應與差異要點）。
 
-**03 03 標籤 Tag**（19 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-7、error-color-1、error-color-7、font-size-body-small、font-white-1、gray-color-2、gray-color-8、radius-large、radius-small、spacer-3、success-color-1、success-color-7、text-color-primary、text-color-secondary、warning-color-1、warning-color-7
-
-**04 04 業務卡片 BusinessCard**（16 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-7、font-size-body-large、font-size-body-medium、font-size-body-small、gray-color-2、radius-large、radius-small、spacer-3、success-color-1、success-color-7、text-color-placeholder、text-color-primary、text-color-secondary
-
-**05 05 彈窗與動作面板 Dialog / ActionSheet**（14 項）：bg-color-container、bg-color-page、brand-color-7、component-stroke、font-size-body-large、font-size-body-medium、font-size-body-small、font-white-1、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
-
-**06 06 輕提示 Toast**（14 項）：bg-color-container、bg-color-page、brand-color-7、error-color-1、error-color-7、font-size-body-medium、font-size-body-small、radius-default、radius-large、spacer-3、success-color-1、success-color-7、text-color-primary、text-color-secondary
-
-**07 07 輸入框與表單項 Input / FormItem**（13 項）：bg-color-container、bg-color-page、brand-color-7、component-stroke、error-color-7、font-size-body-medium、font-size-body-small、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
-
-**08 08 選項卡 Tabs**（11 項）：bg-color-container、bg-color-page、brand-color-7、font-size-body-medium、font-size-body-small、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
-
-**09 09 導航欄 NavBar**（11 項）：bg-color-container、bg-color-page、component-stroke、font-size-body-large、font-size-body-small、font-size-headline-small、font-size-title-extraLarge、radius-large、spacer-3、text-color-primary、text-color-secondary
-
-**10 10 底部標籤欄 TabBar**（10 項）：bg-color-container、bg-color-page、brand-color-7、component-stroke、font-size-body-small、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
-
-**11 11 徽標 Badge**（12 項）：bg-color-container、bg-color-page、error-color-7、font-size-body-extraSmall、font-size-body-small、font-white-1、radius-large、radius-round、radius-small、spacer-3、text-color-primary、text-color-secondary
-
-**12 12 空態組件 Empty**（13 項）：bg-color-container、bg-color-page、brand-color-1、brand-color-7、font-size-body-large、font-size-body-medium、font-white-1、radius-default、radius-large、spacer-3、text-color-placeholder、text-color-primary、text-color-secondary
+按鈕一組的逐項實例（20 項，畫面內標註塊與此完全一致）：`bg-color-container`、`bg-color-page`、`brand-color-1`、`brand-color-2`、`brand-color-3`、`brand-color-7`、`brand-color-8`、`button-medium-height`、`error-color-7`、`error-color-8`、`font-size-body-medium`、`font-white-1`、`radius-default`、`radius-large`、`radius-round`、`radius-small`、`spacer-3`、`text-color-disabled`、`text-color-primary`、`text-color-secondary`。
 
 ---
 
