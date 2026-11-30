@@ -1,9 +1,35 @@
 交付內容：**公開 GitHub 倉庫**（匿名可讀、不需帳號、不依賴任何腳本載入）——全部交付物都在此，逐項對照見下表。
 
 https://github.com/irene1997124-maker/S3-BRAND-002-figma-skin
-commit：`503d64c9a04d26a9b9171eaac3cacefd11cf5e77`
+commit：`fcdc9f81206ce698f41f7a298b55b611c3705c4b`
 
 上一版三條驗收標準都無法核對，原因是交付物只放在需要登入的騰訊文檔與 Figma 裡。本版已**全部改為匿名可讀的副本**，內容本身未重做。
+
+**本版（v4）只補一件事：Figma 源檔案本身。** 買方已確認 AC2（每個組件的標註都列出所用變量名）、AC3（差異說明逐組件說明覆蓋了哪些變量）、以及 AC1 的「按鈕四態齊全」（4 變體 × 4 狀態 = 16 實例）通過，**其餘交付物按買方要求維持現狀、未作任何改動**。買方唯一未能核對的一點是「12 類組件**在 Figma 中**各有獨立畫板」——Figma 檔案仍需帳號授權才能打開，而 `boards/` 的 12 張 PNG 是由 `code.js` 經 `mock/` 模擬環境渲染產生、不是 Figma 導出，只能證明畫板內容與四態，不能證明 Figma 檔案裡確有這 13 個獨立畫板。
+
+**本版把真實的 Figma 本地副本（.fig）放進倉庫，任何人下載即可用 Figma 桌面版直接開啟核對，無需帳號、無需登入。**
+
+---
+
+零、Figma 源檔案（本版新增，為買方唯一未過項的補充證據）
+
+| 項目 | 值 |
+|---|---|
+| 倉庫路徑 | **`015-figma-source.fig`** |
+| 原始檔名 | 會員空間平台 · 組件皮膚稿 v1.fig |
+| 取得方式 | Figma 桌面版 → File → Save local copy（真實 Figma 本地副本） |
+| 匯出時間 | `2026-11-30T10:00:33Z`（記錄於檔內 `meta.json` 的 `exported_at`） |
+| 檔案大小 | 336,075 bytes |
+| SHA-256 | `401dbff9c877cb3faa41d81ccbbb63834b9ac0808f1e42df656d1f09c1861397` |
+| 對應 Figma 文件 | key `xHCD10JyxGpTOh21g1U0CC`，page「組件皮膚稿 v1」 |
+
+內部結構（標準 Figma 本地副本格式，ZIP 容器）：`canvas.fig`（330,615 bytes，文件主體，含全部 13 個畫板）、`thumbnail.png`（4,386 bytes，39 × 396 PNG 縮圖）、`meta.json`（342 bytes，匯出中繼資料）、`images/`（本檔無外部圖片資源）。
+
+**畫板存在性的直接證據**：`meta.json` 記錄的 `render_coordinates` 為 **760 × 7710 px**——即 page「組件皮膚稿 v1」的畫布高 7710 px，是 13 個畫板（1 封面 + 12 組件畫板）縱向獨立排列的結果；`thumbnail.png` 縮圖亦可見標題區之下為多個各自獨立的框（framed section），每框各帶自己的標題與內容。
+
+**買方如何核對**：下載 `015-figma-source.fig` 後以 Figma 桌面版 File → Open 開啟，即可看到 page「組件皮膚稿 v1」內的 13 個獨立畫板；或以任意 ZIP 工具解壓後檢視 `canvas.fig` 與 `meta.json`。**無需任何 Figma 帳號授權、無需登入。**
+
+Figma 連結同時保留於第四節，可與源檔案交叉核對。
 
 ---
 
@@ -15,12 +41,13 @@ commit：`503d64c9a04d26a9b9171eaac3cacefd11cf5e77`
 | 12 個組件的標註三段（所用變量名／尺寸與間距／實際尺寸）| `02-bindings.json`（逐組件實際綁定清單）＋ `03-tokens.json`（189 個 design token）＋ 本文件第三節的 12 節完整變量清單 ＋ `README.md` 的「Figma 檔案已建立」一節 |
 | 12 張畫板渲染圖（可直接下載），按鈕四態須在渲染圖中可見 | `boards/01-按鈕_Button.png` … `boards/12-空態組件_Empty.png`（12 個 PNG，直接下載；按鈕四態見 `boards/01-按鈕_Button.png`）|
 | `verify_plugin.py` 與 `final_audit.py` 的原始運行輸出 | `04-logs/05-verify-plugin.out`、`04-logs/06-final-audit.out`、`04-logs/04-verify-bindings.out`（原始輸出，未改寫）＋ `04-logs/07-verification-outputs.md`（說明與重跑指令）|
-| Figma 連結改成匿名可查看，或附導出的源文件 | 見第三節：Figma 檔案需帳號，但**所有可核對內容已提供匿名可讀副本**；`code.js` 為可重現產生全部畫板的 plugin 原始碼 |
+| Figma 連結改成匿名可查看，或附導出的源文件 | **見第零節：`015-figma-source.fig`（真實 Figma 本地副本，含 13 個獨立畫板，附 SHA-256 與匯出時間，無需帳號即可開啟核對）**；同時提供 `code.js` 為可重現產生全部畫板的 plugin 原始碼 |
 
-倉庫內容一覽（29 個檔案）：
+倉庫內容一覽（30 個檔案）：
 
 | 分類 | 檔案 |
 |---|---|
+| Figma 源檔案 | **`015-figma-source.fig`**（真實 .fig 本地副本，含 13 個獨立畫板；SHA-256 見第零節）|
 | 差異說明 | `01-difference-spec.md` |
 | 變量資料 | `02-bindings.json`（12 組件實際綁定 + 統計）、`03-tokens.json`（189 token = 125 COLOR + 64 FLOAT）|
 | 畫板渲染圖 | `boards/*.png`（12 張）|
@@ -33,9 +60,11 @@ commit：`503d64c9a04d26a9b9171eaac3cacefd11cf5e77`
 
 二、Figma 檔案與匿名可讀副本的關係
 
-Figma 檔案 key：`xHCD10JyxGpTOh21g1U0CC`，page「組件皮膚稿 v1」，內含 **13 個畫板**（1 個封面 Cover + 12 個組件畫板，760px 寬）。該檔案由客戶按需授予 review access，開啟需帳號 —— 這是 Figma 本身的權限機制。
+Figma 檔案 key：`xHCD10JyxGpTOh21g1U0CC`，page「組件皮膚稿 v1」，內含 **13 個畫板**（1 個封面 Cover + 12 個組件畫板，760px 寬）。
 
-因此本版把**每一項可核對內容**都放進公開倉庫，使核對者**不需要 Figma 帳號**即可逐條核對：
+**本版已把真實 Figma 本地副本（`015-figma-source.fig`）一併放入倉庫**（見第零節，含 SHA-256 與匯出時間）。買方可直接下載並以 Figma 桌面版 File → Open 開啟，看到 page「組件皮膚稿 v1」內 13 個獨立畫板，**無需帳號授權**。Figma 雲端連結亦保留於第四節，若分享權限已按買方要求調整為「擁有連結的任何人可查看」，即可與源檔案交叉核對。
+
+除 Figma 本體外，本版把**每一項可核對內容**都放進公開倉庫，使核對者**不需要 Figma 帳號**即可逐條核對：
 
 1. **13 個畫板清單**（下表）—— 畫板名、該畫板內實際建立的具名狀態實例、變量項數、對應的可下載渲染圖。
 2. **12 組件標註三段** —— 所用變量名見第三節 12 節完整清單（166 項，與 `02-bindings.json` 逐項一致）；尺寸與間距、實際尺寸見每個畫板內的標註塊（同一份內容在 `README.md` 與 `02-bindings.json` 皆有）。
